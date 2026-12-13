@@ -65,48 +65,56 @@ def cell(text):
     return text or "—"
 
 
+# Short labels for the "Type" column so the table stays narrow.
+SHORT = {
+    "Software Development": "💻 Software",
+    "QA & Testing": "🧪 QA",
+    "Data & Databases": "📊 Data",
+    "Cloud, DevOps & IT": "☁️ Cloud/IT",
+    "Business Systems & Tech Analyst": "📋 Biz Systems",
+    "AI & ML": "🤖 AI/ML",
+}
+
+
 def row(x):
     link = f"[Apply]({x['url']})" if x["status"] == "open" else "🔒"
     posted = date.fromisoformat(x["date_posted"]).strftime("%b %d")
     return "| " + " | ".join([
-        cell(x["company"]), cell(x["role"]), cell(x["location"]),
-        cell(x.get("work_mode")), cell(x.get("term")), cell(x.get("pay")),
-        link, posted,
+        cell(x["company"]), cell(x["role"]), SHORT.get(x["category"], cell(x["category"])),
+        cell(x["location"]), posted, cell(x.get("term")),
+        cell(x.get("work_mode")), cell(x.get("pay")), link,
     ]) + " |"
 
 
 def make_tables(listings):
-    header = ("| Company | Role | Location | Mode | Term | Pay | Apply | Posted |\n"
-              "| --- | --- | --- | --- | --- | --- | :---: | --- |")
+    """One table, newest first. Closed postings go to the bottom."""
+    header = ("| Company | Role | Type | Location | Posted | Term | Mode | Pay | Apply |\n"
+              "| --- | --- | --- | --- | --- | --- | --- | --- | :---: |")
     total_open = sum(1 for x in listings if x["status"] == "open")
     total_closed = len(listings) - total_open
     changes = [d for x in listings for d in (x.get("date_found"), x.get("date_closed")) if d]
     updated = max(changes) if changes else date.today().isoformat()
 
+    counts = " · ".join(
+        f"{SHORT[c]} {sum(1 for x in listings if x['category'] == c and x['status'] == 'open')}"
+        for c in CATEGORIES)
+
+    items = sorted(listings, key=lambda x: (x["date_posted"], x["id"]), reverse=True)
+    items.sort(key=lambda x: x["status"] != "open")  # stable: open first, still newest first
+
     lines = [
         f"**{total_open} open** · {total_closed} closed in the last 30 days · "
         f"updated {date.fromisoformat(updated):%B %d, %Y}",
         "",
-        "Jump to: " + " · ".join(
-            f"[{c}](#{re.sub(r'[^a-z0-9 -]', '', c.lower()).replace(' ', '-')})"
-            for c in CATEGORIES),
+        counts,
         "",
     ]
-    for category in CATEGORIES:
-        items = [x for x in listings if x["category"] == category]
-        items.sort(key=lambda x: (x["date_posted"], x["id"]), reverse=True)
-        items.sort(key=lambda x: x["status"] != "open")  # stable: open first
-        count = sum(1 for x in items if x["status"] == "open")
-        lines.append(f"### {category}")
-        lines.append("")
-        lines.append(f"{count} open")
-        lines.append("")
-        if items:
-            lines.append(header)
-            lines.extend(row(x) for x in items)
-        else:
-            lines.append("_Nothing here yet._")
-        lines.append("")
+    if items:
+        lines.append(header)
+        lines.extend(row(x) for x in items)
+    else:
+        lines.append("_Nothing here yet._")
+    lines.append("")
     return "\n".join(lines)
 
 

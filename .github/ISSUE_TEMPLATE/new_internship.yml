@@ -1,0 +1,58 @@
+name: New internship
+description: Suggest a Canadian tech internship to add
+title: "[New] <Company> – <Role>"
+labels: ["new listing"]
+body:
+  - type: input
+    id: company
+    attributes:
+      label: Company
+    validations:
+      required: true
+  - type: input
+    id: role
+    attributes:
+      label: Role title
+      placeholder: Software Engineer Intern
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Location
+      placeholder: Toronto, ON
+    validations:
+      required: true
+  - type: dropdown
+    id: work_mode
+    attributes:
+      label: Work mode
+      options: [On-site, Hybrid, Remote]
+    validations:
+      required: true
+  - type: input
+    id: term
+    attributes:
+      label: Term
+      placeholder: Summer 2027 (May–Aug), 12–16 months, etc.
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: ["Software Development", "QA & Testing", "Data & Databases", "Cloud, DevOps & IT", "Business Systems & Tech Analyst", "AI & ML"]
+    validations:
+      required: true
+  - type: input
+    id: pay
+    attributes:
+      label: Pay (if listed)
+      placeholder: CA$40–45/hr
+  - type: input
+    id: url
+    attributes:
+      label: Link to the posting
+      placeholder: https://...
+    validations:
+      required: true

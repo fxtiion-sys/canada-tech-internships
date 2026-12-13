@@ -1,0 +1,1 @@
+"""Canada tech internship tracker."""

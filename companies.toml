@@ -1,0 +1,211 @@
+# Settings and the list of company job boards the tracker checks every hour.
+#
+# To add a company, find its job board link and copy the slug:
+#   greenhouse: https://job-boards.greenhouse.io/<slug>
+#   lever:      https://jobs.lever.co/<slug>
+#   ashby:      https://jobs.ashbyhq.com/<slug>
+
+[settings]
+# Internships that START in this range are kept (Summer 2027 ... Winter 2029).
+term_start = "2027-05"
+term_end = "2029-02"
+
+# Closed postings stay in the README this many days, then move to archive.json.
+archive_after_days = 30
+
+# Safety stop: if one run would close more than this share of open postings,
+# nothing is saved (usually it means a source returned broken data).
+max_close_ratio = 0.5
+
+# Community data from SimplifyJobs (credited in the README).
+simplify_urls = [
+  "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json",
+]
+
+# ---------- Greenhouse ----------
+[[boards]]
+name = "A Thinking Ape"
+ats = "greenhouse"
+slug = "athinkingape"
+
+[[boards]]
+name = "Apera AI"
+ats = "greenhouse"
+slug = "aperaaiinc"
+
+[[boards]]
+name = "DoorDash"
+ats = "greenhouse"
+slug = "doordashcanada"
+
+[[boards]]
+name = "Geotab"
+ats = "greenhouse"
+slug = "internshiplist2000"
+
+[[boards]]
+name = "HeyGen"
+ats = "greenhouse"
+slug = "heygen"
+
+[[boards]]
+name = "Hootsuite"
+ats = "greenhouse"
+slug = "hootsuite"
+
+[[boards]]
+name = "Khan Academy"
+ats = "greenhouse"
+slug = "khanacademy"
+
+[[boards]]
+name = "Later"
+ats = "greenhouse"
+slug = "later"
+
+[[boards]]
+name = "Lyft"
+ats = "greenhouse"
+slug = "lyft"
+
+[[boards]]
+name = "Mercury"
+ats = "greenhouse"
+slug = "mercury"
+
+[[boards]]
+name = "Moment Energy"
+ats = "greenhouse"
+slug = "momentenergy"
+
+[[boards]]
+name = "Robinhood"
+ats = "greenhouse"
+slug = "robinhood"
+
+[[boards]]
+name = "Stripe"
+ats = "greenhouse"
+slug = "stripe"
+
+[[boards]]
+name = "Visier"
+ats = "greenhouse"
+slug = "visiersolutionsinc"
+
+[[boards]]
+name = "Zynga"
+ats = "greenhouse"
+slug = "zyngaearlycareers"
+
+# ---------- Ashby ----------
+[[boards]]
+name = "1Password"
+ats = "ashby"
+slug = "1password"
+
+[[boards]]
+name = "Bree"
+ats = "ashby"
+slug = "bree"
+
+[[boards]]
+name = "Georgian"
+ats = "ashby"
+slug = "georgian"
+
+[[boards]]
+name = "Harvey"
+ats = "ashby"
+slug = "harvey"
+
+[[boards]]
+name = "NationGraph"
+ats = "ashby"
+slug = "nationgraph"
+
+[[boards]]
+name = "Remarcable"
+ats = "ashby"
+slug = "remarcable-inc"
+
+[[boards]]
+name = "Rivian and Volkswagen Group Technologies"
+ats = "ashby"
+slug = "rivianvw.tech"
+
+[[boards]]
+name = "Solink"
+ats = "ashby"
+slug = "solink"
+
+[[boards]]
+name = "Steel"
+ats = "ashby"
+slug = "steel"
+
+[[boards]]
+name = "Super"
+ats = "ashby"
+slug = "super.com"
+
+[[boards]]
+name = "Superhuman"
+ats = "ashby"
+slug = "Superhuman Platform Inc"
+
+[[boards]]
+name = "TELUS Digital"
+ats = "ashby"
+slug = "telus-digital"
+
+[[boards]]
+name = "Terminal"
+ats = "ashby"
+slug = "terminal"
+
+[[boards]]
+name = "Wayve"
+ats = "ashby"
+slug = "wayve"
+
+[[boards]]
+name = "Wealthsimple"
+ats = "ashby"
+slug = "wealthsimple"
+
+[[boards]]
+name = "Zip"
+ats = "ashby"
+slug = "zip"
+
+# ---------- Lever ----------
+[[boards]]
+name = "Achievers"
+ats = "lever"
+slug = "achievers"
+
+[[boards]]
+name = "Boson AI"
+ats = "lever"
+slug = "bosonai"
+
+[[boards]]
+name = "EQ Bank"
+ats = "lever"
+slug = "eqbank"
+
+[[boards]]
+name = "Kepler Communications"
+ats = "lever"
+slug = "kepler"
+
+[[boards]]
+name = "Magnet Forensics"
+ats = "lever"
+slug = "magnetforensics"
+
+[[boards]]
+name = "Waabi"
+ats = "lever"
+slug = "waabi"

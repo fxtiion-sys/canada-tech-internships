@@ -23,13 +23,13 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 ## Internships
 
 <!-- TABLE_START -->
-**158 open** · 0 closed in the last 30 days · updated December 13, 2026
+**174 open** · 0 closed in the last 30 days · updated December 13, 2026
 
 Jump to: [Software Development](#software-development) · [QA & Testing](#qa--testing) · [Data & Databases](#data--databases) · [Cloud, DevOps & IT](#cloud-devops--it) · [Business Systems & Tech Analyst](#business-systems--tech-analyst) · [AI & ML](#ai--ml)
 
 ### Software Development
 
-76 open
+85 open
 
 | Company | Role | Location | Mode | Term | Pay | Apply | Posted |
 | --- | --- | --- | --- | --- | --- | :---: | --- |
@@ -63,6 +63,7 @@ Jump to: [Software Development](#software-development) · [QA & Testing](#qa--te
 | Roblox | Software Engineer Intern - Engine | Vancouver, BC | — | Summer 2027 | — | [Apply](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) | Nov 18 |
 | SSI | Software Developer Co-op | Victoria, BC | — | — | — | [Apply](https://ssicorporate.bamboohr.com/careers/101/) | Nov 18 |
 | Birdseye Security Solutions | Software Developer Intern | Mississauga, ON | — | — | — | [Apply](https://birdseyeaccount.bamboohr.com/careers/286/) | Nov 17 |
+| Steel | Software Engineer Intern (Summer 2027) | Toronto | On-site | Summer 2027 | — | [Apply](https://jobs.ashbyhq.com/steel/5fbdbebf-ddb2-4264-a941-3ab6d475208c) | Nov 15 |
 | Qualcomm | Firmware Engineering Intern | Toronto, ON | — | Summer 2027 | — | [Apply](https://qualcomm.eightfold.ai/careers/job/446722038614) | Nov 09 |
 | Qualcomm | Driver and Tools Developer Intern - Telemetry Firmware | Markham, ON | — | Summer 2027 | — | [Apply](https://qualcomm.eightfold.ai/careers/job/446721989047) | Nov 05 |
 | BiblioCommons | Junior Full-Stack Engineer Intern | Ontario | — | — | — | [Apply](https://volarisgroup.wd3.myworkdayjobs.com/BiblioCommons/job/Canada---Ontario/PEY---Junior-Fullstack-Engineer_R72454) | Nov 04 |
@@ -71,11 +72,17 @@ Jump to: [Software Development](#software-development) · [QA & Testing](#qa--te
 | SOTI | Software Developer Intern | Mississauga, ON | — | Summer 2027 | — | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10611) | Oct 28 |
 | Uber | Software Engineer Intern | Toronto, ON | — | — | — | [Apply](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304178) | Oct 27 |
 | John Deere | Software Engineer Intern - Product Engineering | Waterloo, IA | — | — | — | [Apply](https://johndeere.eightfold.ai/careers/job/137483990265) | Oct 23 |
+| TELUS Digital | Software Engineering Intern/Co-op (Canada) - Summer 2027 | Vancouver | Hybrid | Summer 2027 | CA$33 per hour | [Apply](https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2) | Oct 23 |
 | Qualcomm | AI and DSP Applications Engineer Intern | Markham, ON | — | Summer 2027 | — | [Apply](https://qualcomm.eightfold.ai/careers/job/446721686396) | Oct 22 |
 | Rivian and Volkswagen Group Technologies | Software Engineer Intern - Connected Systems | Vancouver, BC | — | Fall 2027 | — | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/eebfb0d2-b4d7-407b-941e-51f53f5412ec/application?embed=true) | Oct 22 |
 | TELUS Digital | Software Engineering Intern Co-op | Vancouver, BC | — | Summer 2027 | — | [Apply](https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2/application?embed=true) | Oct 22 |
 | Aptiv | Engineering Intern | Kanata, Ottawa, ON | — | — | — | [Apply](https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Engineering-Intern_J000704367) | Oct 22 |
 | Veeda AI | Software Engineering Intern | Toronto, ON | — | — | — | [Apply](https://jobs.ashbyhq.com/veeda-ai/84dfad5c-d790-4c4a-9411-40b676b1abbb/application?embed=true) | Oct 22 |
+| Rivian and Volkswagen Group Technologies | Software Engineering Intern - Connected Systems (May - December 2027) | Vancouver, British Columbia | Hybrid | — | CA$30.00 – CA$33.75 per hour • Eligible for housing stipend | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/eebfb0d2-b4d7-407b-941e-51f53f5412ec) | Oct 22 |
+| Rivian and Volkswagen Group Technologies | Electromechanical Design Engineering Intern (May - December 2027) | Vancouver, British Columbia | Hybrid | — | CA$30.00 – CA$33.75 per hour • Eligible for housing stipend | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/d7645387-e536-453b-9b15-61f071a8135b) | Oct 22 |
+| Rivian and Volkswagen Group Technologies | Software Engineering Intern - Embedded Platforms (May - December 2027) | Vancouver, British Columbia | Hybrid | — | CA$30.00 – CA$33.75 per hour • Eligible for housing stipend | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/c6ae5fc4-ac16-450c-ac07-3efd6f0411a1) | Oct 22 |
+| Rivian and Volkswagen Group Technologies | Software Engineering Intern - Applications, Infotainment & Mobile (May - December 2027) | Vancouver, British Columbia / Toronto, Ontario | Hybrid | — | CA$30.00 – CA$33.75 per hour • Multiple Ranges | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/b142f138-e300-4e84-8aa5-50ed506d288b) | Oct 22 |
+| Rivian and Volkswagen Group Technologies | Software Engineering Intern - Vehicle Controls (May - December 2027) | Vancouver, British Columbia | Hybrid | — | CA$30.00 – CA$33.75 per hour • Eligible for housing stipend | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/a4e49f0a-7e3c-40b1-95a1-28fd907526d0) | Oct 22 |
 | Aptiv | Linux Intern | Kanata, Ottawa, ON | — | — | — | [Apply](https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Linux-Intern_J000704370) | Oct 21 |
 | Aptiv | Linux Engineer Intern | Kanata, Ottawa, ON | — | — | — | [Apply](https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Linux-Engineering-Intern_J000704371) | Oct 21 |
 | Hewlett Packard Enterprise | Software Development Intern - AI-Assisted Development | Saint-Laurent, Montreal, QC | — | Summer 2027 | — | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/St-Laurent-Quebec-Canada/Software-Development-Intern--AI-Assisted-Development--Summer-2027------Stagiaire-en-dveloppement-de--logiciel--dveloppement-assist-par-l-IA--t-2027-_1214294-1) | Oct 20 |
@@ -87,6 +94,7 @@ Jump to: [Software Development](#software-development) · [QA & Testing](#qa--te
 | Aptiv | HVP/Certification Engineer Intern | Kanata, Ottawa, ON | — | — | — | [Apply](https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/HVP-Cert-Engineering-Intern_J000704377) | Oct 11 |
 | Aptiv | Cloud Software Engineer Intern | Kanata, Ottawa, ON | — | — | — | [Apply](https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Engineering-Intern_J000704381) | Oct 11 |
 | Tenstorrent | AI Software Intern | Toronto, ON | — | — | — | [Apply](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5259347007) | Oct 08 |
+| Lyft | Industrialization Engineer Intern (Summer 2027) | Longueuil | — | Summer 2027 | — | [Apply](https://app.careerpuck.com/job-board/lyft/job/8817930002?gh_jid=8817930002) | Sep 28 |
 | Qualcomm | Firmware Development Intern - PAL | Markham, ON | — | Summer 2027 | — | [Apply](https://qualcomm.eightfold.ai/careers/job/446721229661) | Sep 23 |
 | Analog Devices | Embedded Software Engineer Intern | Toronto, ON / Vancouver, BC | — | — | — | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Embedded-Software-Engineer_R266615) | Sep 22 |
 | Multimatic | Application Engineering Co-op | East Gwillimbury, ON | — | — | — | [Apply](https://multimatic.wd10.myworkdayjobs.com/MMEC/job/East-Gwillimbury-Ontario/Application-Engineering-Co-op_JR103259) | Sep 20 |
@@ -94,15 +102,16 @@ Jump to: [Software Development](#software-development) · [QA & Testing](#qa--te
 | Qualcomm | Firmware Engineer Intern - Embedded Software Engineering - Embedded Firmware and SDK Development | Toronto, ON | — | Summer 2027 | — | [Apply](https://qualcomm.eightfold.ai/careers/job/446721141411) | Sep 17 |
 | Tower Research Capital | Software Developer Intern | Montreal, QC | — | Summer 2027 | — | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8212179) | Sep 17 |
 | Capital de Recherche Tower | Software Developer Intern | Montreal, QC | — | Summer 2027 | — | [Apply](https://www.tower-research.ca/postes-vacants/?gh_jid=8212194) | Sep 17 |
-| DoorDash | Software Engineer Intern | Toronto, ON | — | Summer 2027 | — | [Apply](https://job-boards.greenhouse.io/doordashcanada/jobs/8170944) | Sep 14 |
-| Lyft | Software Engineer Intern | Toronto, ON | — | Summer 2027 | — | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767710002?gh_jid=8767710002) | Sep 11 |
+| DoorDash | Software Engineer, Intern (Summer 2027) - TOR | Toronto, ON | — | Summer 2027 | — | [Apply](https://job-boards.greenhouse.io/doordashcanada/jobs/8170944) | Sep 14 |
 | Amazon | Machine Learning Systems Software Development Engineer Intern - Annapurna Labs | Toronto, ON | — | Summer 2027 / Fall 2027 | — | [Apply](https://amazon.jobs/en/jobs/10538066/ml-systems-software-development-engineer-intern-annapurna-labs-2027) | Sep 11 |
-| Lyft | Software Engineer Intern - Machine Learning | Toronto, ON | — | Summer 2027 | — | [Apply](https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002) | Sep 11 |
-| Lyft | Software Engineer Intern - Fullstack | Toronto, ON | — | Summer 2027 | — | [Apply](https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002) | Sep 11 |
+| Lyft | Software Engineer Intern, Machine Learning (Summer 2027 - Toronto) | Toronto | — | Summer 2027 | — | [Apply](https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002) | Sep 11 |
+| Lyft | Software Engineer Intern, Fullstack (Summer 2027 - Toronto) | Toronto | — | Summer 2027 | — | [Apply](https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002) | Sep 11 |
+| Lyft | Software Engineer Intern, Backend (Summer 2027 - Toronto) | Toronto | — | Summer 2027 | — | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767710002?gh_jid=8767710002) | Sep 11 |
 | Atlassian | Software Engineer Intern, 2027 Canada | Vancouver, BC | Hybrid | Summer 2027 / Fall 2027 | CA$40–45/hr | [Apply](https://www.atlassian.com/company/careers/details/26275) | Sep 03 |
 | John Deere | Application Engineering Intern - JDPS Application Engineering - Product Engineering | Waterloo, IA | — | — | — | [Apply](https://johndeere.eightfold.ai/careers/job/137483157846) | Sep 02 |
 | Atlassian | Software Engineer Intern | Burnaby, BC / Vancouver, BC +1 more | — | Summer 2027 / Fall 2027 | — | [Apply](https://campus-globalcareers-atlassian.icims.com/jobs/26275/software-engineer-intern%2c-2027-canada/job) | Sep 02 |
 | Trane Technologies | AI Intern - AI Product Management - AI Controls Integration | Montreal, QC | — | Summer 2027 | — | [Apply](https://careers.tranetechnologies.com/global/en/job/JR-7608) | Sep 01 |
+| Stripe | Software Engineer, Intern (Summer) | Toronto | — | — | — | [Apply](https://stripe.com/jobs/search?gh_jid=8130805) | Aug 31 |
 | NVIDIA | Software Engineering Intern | Canada | — | Summer 2027 | — | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495) | Aug 18 |
 | Huawei | Engineer Distributed Agent System Co-op | Markham, ON | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/co-op-engineer-distributed-agent-system-1) | Jul 13 |
 | Huawei | Software Engineer Co-op - AI Software Engineering | Markham, ON | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/co-op-engineer-ai-software-engineering) | Jun 17 |
@@ -112,13 +121,15 @@ Jump to: [Software Development](#software-development) · [QA & Testing](#qa--te
 
 ### QA & Testing
 
-0 open
+1 open
 
-_Nothing here yet._
+| Company | Role | Location | Mode | Term | Pay | Apply | Posted |
+| --- | --- | --- | --- | --- | --- | :---: | --- |
+| Moment Energy | Test Engineering Co-op | Surrey, BC | — | — | — | [Apply](https://job-boards.greenhouse.io/momentenergy/jobs/4455115009) | Oct 15 |
 
 ### Data & Databases
 
-26 open
+27 open
 
 | Company | Role | Location | Mode | Term | Pay | Apply | Posted |
 | --- | --- | --- | --- | --- | --- | :---: | --- |
@@ -145,9 +156,10 @@ _Nothing here yet._
 | AtkinsRéalis | Business Intelligence Intern - Digital | Montreal, QC | — | Summer 2027 | — | [Apply](https://slihrms.wd3.myworkdayjobs.com/careers/job/CAQCMontral455-boul-Ren-Lvesque-Ouest/Stagiaire-en-intelligence-d-affaires--Digital_R-166691) | Oct 25 |
 | CAE | Data Specialist Intern | Montreal, QC | — | — | — | [Apply](https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/Stagiaire---Spcialiste-de-donnes_123901) | Oct 05 |
 | Capital One | Data Scientist Intern | Toronto, ON | — | Summer 2027 | — | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Scientist---Summer-2027_R1002165-1) | Oct 04 |
-| Stripe | Data Analyst Intern | Toronto, ON | — | Summer 2028 | — | [Apply](https://stripe.com/jobs/search?gh_jid=8194287) | Oct 01 |
+| Stripe | Data Analyst, Intern | Toronto | — | — | — | [Apply](https://stripe.com/jobs/search?gh_jid=8194287) | Oct 01 |
 | The Brattle Group | Energy Analyst Intern - Economics - Multiple Teams | Toronto, ON | — | Summer 2027 | — | [Apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4736066005) | Sep 18 |
-| Lyft | Data Engineer Intern | Toronto, ON | — | Summer 2027 | — | [Apply](https://app.careerpuck.com/job-board/lyft/job/8797376002?gh_jid=8797376002) | Sep 11 |
+| Lyft | Data Engineer Intern (Summer 2027) | Toronto | — | Summer 2027 | — | [Apply](https://app.careerpuck.com/job-board/lyft/job/8797376002?gh_jid=8797376002) | Sep 11 |
+| Lyft | Data Science Intern, Algorithms (Summer 2027 - Toronto) | Toronto | — | Summer 2027 | — | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002) | Sep 11 |
 
 ### Cloud, DevOps & IT
 
@@ -168,7 +180,7 @@ _Nothing here yet._
 
 ### AI & ML
 
-53 open
+58 open
 
 | Company | Role | Location | Mode | Term | Pay | Apply | Posted |
 | --- | --- | --- | --- | --- | --- | :---: | --- |
@@ -185,6 +197,8 @@ _Nothing here yet._
 | Huawei | Engineer Intern - Research | Markham, ON | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-research) | Dec 04 |
 | Huawei | Researcher Intern - Physical AI | Montreal, QC | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai-1) | Dec 03 |
 | Qualcomm | AI/ML Research Intern - Autonomous Agents | Markham, ON | — | Summer 2027 | — | [Apply](https://qualcomm.eightfold.ai/careers/job/446722470696) | Dec 02 |
+| Rivian and Volkswagen Group Technologies | Data Engineering Intern - AI & Analytics (May - December 2027) | Toronto, Ontario | Hybrid | — | CA$30.00 – CA$33.75 per hour • Eligible for housing stipend | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083) | Dec 02 |
+| Wayve | Intern, Spatial AI | Vancouver | Hybrid | — | CA$190K | [Apply](https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d) | Dec 01 |
 | KPMG | AI Builder Intern/Co-op | Montreal, QC / Toronto, ON +2 more | — | Summer 2027 | — | [Apply](https://careers.kpmg.ca/jobs/38679?icims=1&lang=en-us) | Nov 30 |
 | Bank of Montreal | Data Science Analyst Co-op Intern - Audit AI & Analytics | Toronto, ON | — | Summer 2027 | — | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932) | Nov 29 |
 | Bank of Montreal | Agile Center of Excellence Co-op Intern - 4 Months | Toronto, ON | — | Summer 2027 · 4 mo | — | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148-3) | Nov 26 |
@@ -192,11 +206,13 @@ _Nothing here yet._
 | NVIDIA | Accounting AI Solution Engineer Intern | Canada | — | Summer 2027 | — | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2029155-1) | Nov 24 |
 | Honeywell Aerospace | Artificial Intelligence Engineer Intern | Kanata, Ottawa, ON | — | — | — | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/127878) | Nov 20 |
 | Huawei | Researcher Intern - Mathematical Foundations of Differentiable World Models | Ottawa, ON | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-mathematical-foundations-of-differentiable-world-models) | Nov 20 |
+| Georgian | Physical AI & Robotics Intern (2027) | Toronto Headquarters | Hybrid | — | — | [Apply](https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228) | Nov 19 |
 | Huawei | Researcher Intern - Recursive Self-Improvement | Montreal, QC | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-recursive-self-improvement-rsi) | Nov 18 |
 | W.W. Grainger | Customer Experience Intern | Thornhill, Vaughan, ON | — | Summer 2027 | — | [Apply](https://jobs.grainger.com/Canada/job/THORNHILL-GCAN-Customer-Experience-Intern-ON-L3T-7W8/1450621700/?ats=successfactors) | Nov 13 |
 | Huawei | Researcher Intern - Embodied AI | Edmonton, AB | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-3) | Nov 12 |
 | Huawei | Researcher Computer Vision Intern | Markham, ON | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-computer-vision-3) | Nov 03 |
 | Qualcomm | Deep Learning Research Intern | Markham, ON | — | Summer 2027 | — | [Apply](https://qualcomm.eightfold.ai/careers/job/446721913898) | Nov 02 |
+| Stripe | Master's Machine Learning Engineer, Intern | Toronto | — | — | — | [Apply](https://stripe.com/jobs/search?gh_jid=8333122) | Oct 30 |
 | Huawei | Intern Researcher - AI Agents | Montreal, QC | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-ai-agents-1) | Oct 29 |
 | Qualcomm | Deep Learning Research Intern - Embodied AI - Interim Engineering Intern - Systems | Markham, ON | — | Summer 2027 | — | [Apply](https://qualcomm.eightfold.ai/careers/job/446721858024) | Oct 29 |
 | Qualcomm | Applied AI Engineering Intern - Hardware Systems | Vancouver, BC | — | Summer 2027 | — | [Apply](https://qualcomm.eightfold.ai/careers/job/446721678733) | Oct 22 |
@@ -217,6 +233,7 @@ _Nothing here yet._
 | Huawei | Researcher Co-op - Physical AI | Markham, ON | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/co-op-researcher-physical-ai) | Aug 21 |
 | Huawei | Researcher Co-op - Large Language Models - Computer Vision | Markham, ON | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/co-op-researcher-llms-computer-vision-1) | Aug 21 |
 | Huawei | Researcher Co-op - LLM - Computer Vision | Markham, ON | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/co-op-researcher-llms-computer-vision) | Aug 21 |
+| Georgian | AI/ML Engineer Intern (2027) | Toronto Headquarters | Hybrid | — | — | [Apply](https://jobs.ashbyhq.com/georgian/2ae71a4b-dd9d-4068-8ef2-81351ee74cab) | Jul 14 |
 | Huawei | Embodied AI Researcher Intern - Embodied AI | Markham, ON | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-1) | Jun 23 |
 | Huawei | Engineer Intern - AI | Vancouver, BC | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-ai) | Jun 22 |
 | Huawei | Researcher Intern - AI/ML Technology Insight and Planning | Vancouver, BC | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-aiml-technology-insight-and-planning) | Jun 15 |

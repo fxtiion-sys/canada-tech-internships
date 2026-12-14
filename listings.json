@@ -319,8 +319,8 @@
     "board": "simplify",
     "date_posted": "2026-12-09",
     "date_found": "2026-12-12",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-14"
   },
   {
     "id": "simplify:b12caac7-b4c2-497a-bb15-6677b68c256b",
@@ -438,8 +438,8 @@
     "board": "simplify",
     "date_posted": "2026-12-09",
     "date_found": "2026-12-12",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-14"
   },
   {
     "id": "simplify:4d7bf680-4d9c-42a0-b068-0036f3403b5d",
@@ -455,8 +455,8 @@
     "board": "simplify",
     "date_posted": "2026-12-09",
     "date_found": "2026-12-12",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-14"
   },
   {
     "id": "simplify:3a86732d-0760-4bd6-87f0-0f63ecff786f",
@@ -489,8 +489,8 @@
     "board": "simplify",
     "date_posted": "2026-12-09",
     "date_found": "2026-12-12",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-14"
   },
   {
     "id": "simplify:b4b127c6-573a-4f6b-9e57-cedf81bdf037",
@@ -523,8 +523,8 @@
     "board": "simplify",
     "date_posted": "2026-12-08",
     "date_found": "2026-12-12",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-14"
   },
   {
     "id": "simplify:64faa377-3c54-4b1f-98a4-fab552172394",

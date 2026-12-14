@@ -23,9 +23,9 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 ## Internships
 
 <!-- TABLE_START -->
-**174 open** · 0 closed in the last 30 days · updated December 13, 2026
+**169 open** · 5 closed in the last 30 days · updated December 14, 2026
 
-💻 Software 85 · 🧪 QA 1 · 📊 Data 27 · ☁️ Cloud/IT 1 · 📋 Biz Systems 2 · 🤖 AI/ML 58
+💻 Software 83 · 🧪 QA 1 · 📊 Data 26 · ☁️ Cloud/IT 1 · 📋 Biz Systems 1 · 🤖 AI/ML 57
 
 | Company | Role | Type | Location | Posted | Term | Mode | Pay | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | :---: |
@@ -47,19 +47,14 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Capital One | Data Analytics Engineering Intern - Summer 2027 | 📊 Data | Toronto, ON | Dec 09 | Summer 2027 | — | — | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Analytics-Engineering---Summer-2027_R1006563-1) |
 | Standard Aero | Data Analyst Intern | 📊 Data | Winnipeg, MB | Dec 09 | Summer 2027 | — | — | [Apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10361) |
 | Rockwell Automation | Robotics Research Co-op - Computer Vision | 🤖 AI/ML | Waterloo, ON | Dec 09 | Summer 2027 | — | — | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Computer-Vision--Summer-2027-_R26-9111) |
-| Royal Bank of Canada | Machine Learning Software Engineer Co-op | 💻 Software | Toronto, ON / Vancouver, BC | Dec 09 | Summer 2027 | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837) |
 | Mackenzie Investments | Data Engineer Intern - Pod Data Enablement | 📊 Data | Toronto, ON | Dec 09 | Summer 2027 | — | — | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6750/job?mobile=true&needsRedirect=false) |
 | Mackenzie Investments | Data Science Intern | 📊 Data | Toronto, ON | Dec 09 | Summer 2027 | — | — | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6746/job?mobile=true&needsRedirect=false) |
 | Proofpoint | AI Integration Intern | 💻 Software | Toronto, ON | Dec 09 | Summer 2027 | — | — | [Apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Toronto-Canada/AI-Integration-Intern_R15131) |
 | Amazon | Robotics Software Development Engineer Intern | 💻 Software | Toronto, ON | Dec 09 | — | — | — | [Apply](https://amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern) |
 | DFX5 | AI Engineer Intern | 🤖 AI/ML | Toronto, ON | Dec 09 | — | — | — | [Apply](https://dfx5hq.bamboohr.com/careers/67/) |
 | Royal Bank of Canada | Wealth Management Technology/Developer Intern | 💻 Software | Toronto, ON / Vancouver, BC | Dec 09 | Summer 2027 | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752) |
-| Royal Bank of Canada | Technology & Operations Co-op - Technical Systems Analyst | 📋 Biz Systems | Toronto, ON | Dec 09 | Summer 2027 | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814) |
-| Royal Bank of Canada | Software Developer Co-op | 💻 Software | Montreal, QC / Toronto, ON +3 more | Dec 09 | Summer 2027 | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627) |
 | Royal Bank of Canada | Wealth Management Data Analyst Intern | 📊 Data | Toronto, ON / Vancouver, BC | Dec 09 | Summer 2027 | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759) |
-| Royal Bank of Canada | Technology & Operations Intern | 🤖 AI/ML | Toronto, ON / Halifax Regional Municipality, NS | Dec 09 | Summer 2027 | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764) |
 | World Mechanics | Fellow | 🤖 AI/ML | Montreal, QC | Dec 08 | — | — | — | [Apply](https://jobs.ashbyhq.com/worldmechanics/3c632989-dcdc-49dc-881b-2b5b73ba71c8/application?embed=true) |
-| Royal Bank of Canada | Data Analyst Intern - Personal Banking | 📊 Data | Toronto, ON | Dec 08 | Summer 2027 | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713) |
 | Huawei | Researcher Intern - Embodied AI | 🤖 AI/ML | Montreal, QC | Dec 07 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-4) |
 | Royal Bank of Canada | Data Team Co-op | 📊 Data | Vancouver, BC | Dec 06 | Summer 2027 | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/VANCOUVER-British-Columbia-Canada/XMLNAME-2027-PH-N-Institutional--Summer-Data-Team-Co-Op--4-months-_R-0000194267) |
 | Saputo | Business Intelligence Analyst Intern - Finance & HR Solutions | 📊 Data | Montreal, QC | Dec 06 | — | — | — | [Apply](https://saputo.wd5.myworkdayjobs.com/saputo_external_careers/job/Montral-QC/Intern--Business-Intelligence-Analyst-Finance---HR-Solutions_JR68380) |
@@ -203,6 +198,11 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Huawei | Physical AI Researcher Intern | 🤖 AI/ML | Markham, ON | May 08 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai) |
 | Huawei | Engineer-Mobile AI Co-op | 💻 Software | Markham, ON | May 08 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/co-op-engineer-mobile-ai) |
 | Huawei | Intern Researcher - AI Foundation Model Training | 🤖 AI/ML | Markham, ON | Apr 28 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-ai-foundation-model-training) |
+| Royal Bank of Canada | Machine Learning Software Engineer Co-op | 💻 Software | Toronto, ON / Vancouver, BC | Dec 09 | Summer 2027 | — | — | 🔒 |
+| Royal Bank of Canada | Technology & Operations Co-op - Technical Systems Analyst | 📋 Biz Systems | Toronto, ON | Dec 09 | Summer 2027 | — | — | 🔒 |
+| Royal Bank of Canada | Software Developer Co-op | 💻 Software | Montreal, QC / Toronto, ON +3 more | Dec 09 | Summer 2027 | — | — | 🔒 |
+| Royal Bank of Canada | Technology & Operations Intern | 🤖 AI/ML | Toronto, ON / Halifax Regional Municipality, NS | Dec 09 | Summer 2027 | — | — | 🔒 |
+| Royal Bank of Canada | Data Analyst Intern - Personal Banking | 📊 Data | Toronto, ON | Dec 08 | Summer 2027 | — | — | 🔒 |
 
 <!-- TABLE_END -->
 

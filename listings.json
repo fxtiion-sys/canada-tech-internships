@@ -1,5 +1,22 @@
 [
   {
+    "id": "simplify:6c20b20c-144c-45dc-9bab-e5546b386766",
+    "company": "Scotiabank",
+    "role": "GBM Trade Floor Technology Consultant Full Stack Developer Co-op Intern",
+    "location": "Toronto, ON",
+    "term": "Summer 2027",
+    "category": "Software Development",
+    "work_mode": "",
+    "pay": "",
+    "url": "https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-(12-16-Months)-ON/605898017/?ats=successfactors",
+    "source": "simplify",
+    "board": "simplify",
+    "date_posted": "2026-12-15",
+    "date_found": "2026-12-15",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "id": "simplify:de16fa30-e19a-479b-bde7-82f303ea9dd2",
     "company": "City of Woodstock",
     "role": "GIS Co-op",
@@ -13,6 +30,40 @@
     "board": "simplify",
     "date_posted": "2026-12-14",
     "date_found": "2026-12-14",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "id": "simplify:dacce7e1-d114-4ace-b468-00953f57f4c0",
+    "company": "Royal Bank of Canada",
+    "role": "Procurement Analyst Intern",
+    "location": "Toronto, ON",
+    "term": "Summer 2027",
+    "category": "Data & Databases",
+    "work_mode": "",
+    "pay": "",
+    "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer_R-0000194533-1",
+    "source": "simplify",
+    "board": "simplify",
+    "date_posted": "2026-12-14",
+    "date_found": "2026-12-15",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "id": "simplify:cc8ced05-c150-4083-9a2b-5c205d0fa6a1",
+    "company": "PricewaterhouseCoopers (PwC)",
+    "role": "Tax Technology Enabled Delivery Co-op - Non-Cpa",
+    "location": "Toronto, ON",
+    "term": "Summer 2027",
+    "category": "Software Development",
+    "work_mode": "",
+    "pay": "",
+    "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD",
+    "source": "simplify",
+    "board": "simplify",
+    "date_posted": "2026-12-14",
+    "date_found": "2026-12-15",
     "status": "open",
     "date_closed": null
   },
@@ -81,8 +132,8 @@
     "board": "simplify",
     "date_posted": "2026-12-14",
     "date_found": "2026-12-14",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-15"
   },
   {
     "id": "simplify:499a77d3-294b-4b79-a346-5ef12c0d627d",
@@ -132,6 +183,23 @@
     "board": "simplify",
     "date_posted": "2026-12-14",
     "date_found": "2026-12-14",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "id": "simplify:1dec050c-73b4-4cb1-bdb1-d8f939eca3ae",
+    "company": "Mackenzie Investments",
+    "role": "Investment Management Intern - AI Fixed Income",
+    "location": "Montreal, QC",
+    "term": "Summer 2027",
+    "category": "AI & ML",
+    "work_mode": "",
+    "pay": "",
+    "url": "https://careersen-mackenzieinvestments.icims.com/jobs/6844/job?mobile=true&needsRedirect=false",
+    "source": "simplify",
+    "board": "simplify",
+    "date_posted": "2026-12-14",
+    "date_found": "2026-12-15",
     "status": "open",
     "date_closed": null
   },
@@ -846,8 +914,8 @@
     "board": "simplify",
     "date_posted": "2026-12-10",
     "date_found": "2026-12-12",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-15"
   },
   {
     "id": "simplify:13b25bb9-c043-488d-bf92-dee6acd1ef7a",
@@ -3260,8 +3328,8 @@
     "board": "simplify",
     "date_posted": "2026-09-02",
     "date_found": "2026-12-14",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-15"
   },
   {
     "id": "simplify:7a0bdcf4-53bf-4783-b4b4-4c79dd8fa54a",
@@ -3294,8 +3362,8 @@
     "board": "simplify",
     "date_posted": "2026-09-02",
     "date_found": "2026-12-12",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-15"
   },
   {
     "id": "simplify:98540e92-9f57-4fcc-9005-6dc6593e8205",

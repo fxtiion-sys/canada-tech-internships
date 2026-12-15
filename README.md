@@ -23,20 +23,23 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 ## Internships
 
 <!-- TABLE_START -->
-**208 open** · 10 closed in the last 30 days · updated December 14, 2026
+**208 open** · 14 closed in the last 30 days · updated December 15, 2026
 
-💻 Software 100 · 🧪 QA 0 · 📊 Data 43 · ☁️ Cloud/IT 1 · 📋 Biz Systems 1 · 🤖 AI/ML 63
+💻 Software 100 · 🧪 QA 0 · 📊 Data 42 · ☁️ Cloud/IT 1 · 📋 Biz Systems 1 · 🤖 AI/ML 64
 
 | Company | Role | Type | Location | Posted | Term | Mode | Pay | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | :---: |
+| Scotiabank | GBM Trade Floor Technology Consultant Full Stack Developer Co-op Intern | 💻 Software | Toronto, ON | Dec 15 | Summer 2027 | — | — | [Apply](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-(12-16-Months)-ON/605898017/?ats=successfactors) |
 | City of Woodstock | GIS Co-op | 🤖 AI/ML | Woodstock, ON | Dec 14 | Summer 2027 | — | — | [Apply](https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies) |
+| Royal Bank of Canada | Procurement Analyst Intern | 📊 Data | Toronto, ON | Dec 14 | Summer 2027 | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer_R-0000194533-1) |
+| PricewaterhouseCoopers (PwC) | Tax Technology Enabled Delivery Co-op - Non-Cpa | 💻 Software | Toronto, ON | Dec 14 | Summer 2027 | — | — | [Apply](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD) |
 | Orennia | Analytics Intern | 📊 Data | Calgary, AB | Dec 14 | — | — | — | [Apply](https://boards.greenhouse.io/orennia/jobs/5510007008) |
 | Scotiabank | Canadian Banking – Technology & Analysis Co-op Intern | 🤖 AI/ML | Toronto, ON | Dec 14 | Summer 2027 | — | — | [Apply](https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Technology-&-Analysis-InternshipCo-op-Summer-2027-ON/608957617/?ats=successfactors) |
 | Scotiabank | Wealth Management Data Analytics Internship/Co-op | 📊 Data | Toronto, ON | Dec 14 | Summer 2027 | — | — | [Apply](https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Data-Analytics-InternshipCo-op-Summer-2027-ON/608855217/?ats=successfactors) |
-| Celestica | Supply Chain Management Data Analyst Intern | 📊 Data | Toronto, ON | Dec 14 | Summer 2027 | — | — | [Apply](https://careers.celestica.com/job/Toronto-Student-Intern,-SCM-Data-Analyst-ON/1449998233/?ats=successfactors) |
 | Celestica | AI Agent Developer and Sales Enablement Intern - Growth Enablement / Commercial Excellence | 💻 Software | Ontario | Dec 14 | Summer 2027 | — | — | [Apply](https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern,-AI-Agent-Developer-and-Sales-Enablement-ON/1460765233/?ats=successfactors) |
 | Celestica | Engineering Data Analytics Intern | 📊 Data | Toronto, ON | Dec 14 | Summer 2027 | — | — | [Apply](https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-Data-Analytics-ON/1460684533/?ats=successfactors) |
 | Scotiabank | Analyst Intern Co-op - GWO | 📊 Data | Toronto, ON | Dec 14 | Fall 2027 | — | — | [Apply](https://jobs.scotiabank.com/job/Toronto-Velocity-GWO-Analyst-InternshipCo-op-(12-Month)-Fall-2027-ON/608919017/?ats=successfactors) |
+| Mackenzie Investments | Investment Management Intern - AI Fixed Income | 🤖 AI/ML | Montreal, QC | Dec 14 | Summer 2027 | — | — | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6844/job?mobile=true&needsRedirect=false) |
 | Celestica | Student Intern - Analytics Centre of Excellence | 📊 Data | Toronto, ON | Dec 14 | Summer 2027 | — | — | [Apply](https://careers.celestica.com/job/Toronto-Student-Intern,-Analytics-Centre-of-Excellence-ON/1456506333/?ats=successfactors) |
 | Royal Bank of Canada | AI Engineer Intern | 🤖 AI/ML | Toronto, ON | Dec 13 | Summer 2027 | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607) |
 | Royal Bank of Canada | Developer Co-op - Software Developer | 💻 Software | Toronto, ON | Dec 13 | Summer 2027 | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Software-Developer--4-8-Months_R-0000194849-1) |
@@ -76,7 +79,6 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | University of Ottawa | Assistant Intern - Au développement d'outils pédagogiques interactifs et d'IA | 💻 Software | Ottawa, ON | Dec 10 | — | — | — | [Apply](https://uottawa.wd3.myworkdayjobs.com/uOttawa_External_Career_Site/job/Ottawa-ON/Assistant-e--au-dveloppement-d-outils-pdagogiques-interactifs-et-d-IA_JR41657) |
 | Elk Valley Resources | Business Administration Co-op - Maintenance Excellence | 🤖 AI/ML | Sparwood, BC | Dec 10 | Summer 2027 | — | — | [Apply](https://jobs.lever.co/evr/8abe681c-83b1-4652-a2fe-b2a7c0c9d0b6/apply) |
 | Mastercard | Software Engineer Intern | 💻 Software | Toronto, ON | Dec 10 | Summer 2027 | — | — | [Apply](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619) |
-| Royal Bank of Canada | Data Analyst Intern - Commercial Banking | 📊 Data | Toronto, ON | Dec 10 | Summer 2027 | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Commercial-Banking_R-0000195011) |
 | Asana | Software Engineer Intern | 💻 Software | Vancouver, BC | Dec 10 | Summer 2027 | — | — | [Apply](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) |
 | Mackenzie Investments | Summer Intern - Multiple Teams | 🤖 AI/ML | Winnipeg, MB / Toronto, ON | Dec 09 | Summer 2027 | — | — | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6759/job?mobile=true&needsRedirect=false) |
 | DFX5 | AWS Developer Intern | 💻 Software | Toronto, ON | Dec 09 | — | — | — | [Apply](https://dfx5hq.bamboohr.com/careers/69/) |
@@ -210,9 +212,7 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Lyft | Data Science Intern, Algorithms (Summer 2027 - Toronto) | 📊 Data | Toronto | Sep 11 | Summer 2027 | — | — | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002) |
 | Huawei | Researcher Intern - Multimodal AI & Interaction | 🤖 AI/ML | Markham, ON | Sep 04 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-multimodal-ai-interaction) |
 | Atlassian | Software Engineer Intern, 2027 Canada | 💻 Software | Vancouver, BC | Sep 03 | Summer 2027 / Fall 2027 | Hybrid | CA$40–45/hr | [Apply](https://www.atlassian.com/company/careers/details/26275) |
-| Sun Life | Associate Software Engineer | 💻 Software | Waterloo, ON | Sep 02 | — | — | — | [Apply](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Associate-Software-Engineer--Winter-2027-_JR00127614) |
 | John Deere | Application Engineering Intern - JDPS Application Engineering - Product Engineering | 💻 Software | Waterloo, IA | Sep 02 | — | — | — | [Apply](https://johndeere.eightfold.ai/careers/job/137483157846) |
-| Atlassian | Software Engineer Intern | 💻 Software | Burnaby, BC / Vancouver, BC +1 more | Sep 02 | Summer 2027 / Fall 2027 | — | — | [Apply](https://campus-globalcareers-atlassian.icims.com/jobs/26275/software-engineer-intern%2c-2027-canada/job) |
 | Trane Technologies | AI Intern - AI Product Management - AI Controls Integration | 💻 Software | Montreal, QC | Sep 01 | Summer 2027 | — | — | [Apply](https://careers.tranetechnologies.com/global/en/job/JR-7608) |
 | Stripe | Software Engineer, Intern (Summer) | 💻 Software | Toronto | Aug 31 | — | — | — | [Apply](https://stripe.com/jobs/search?gh_jid=8130805) |
 | Huawei | Researcher Co-op - Agentic AI | 🤖 AI/ML | Markham, ON | Aug 27 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/co-op-researcher-agentic-ai) |
@@ -237,8 +237,10 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Huawei | Physical AI Researcher Intern | 🤖 AI/ML | Markham, ON | May 08 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai) |
 | Huawei | Engineer-Mobile AI Co-op | 💻 Software | Markham, ON | May 08 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/co-op-engineer-mobile-ai) |
 | Huawei | Intern Researcher - AI Foundation Model Training | 🤖 AI/ML | Markham, ON | Apr 28 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-ai-foundation-model-training) |
+| Celestica | Supply Chain Management Data Analyst Intern | 📊 Data | Toronto, ON | Dec 14 | Summer 2027 | — | — | 🔒 |
 | Dana | Electrical Design and Embedded Software Engineer Intern | 💻 Software | Boucherville, QC | Dec 11 | — | — | — | 🔒 |
 | Dana | Electrical Design and Embedded Software Intern | 💻 Software | Boucherville, QC | Dec 11 | — | — | — | 🔒 |
+| Royal Bank of Canada | Data Analyst Intern - Commercial Banking | 📊 Data | Toronto, ON | Dec 10 | Summer 2027 | — | — | 🔒 |
 | Royal Bank of Canada | Technology & Operations Co-op - Technical Systems Analyst | 📋 Biz Systems | Toronto, ON | Dec 09 | Summer 2027 | — | — | 🔒 |
 | Royal Bank of Canada | Software Developer Co-op | 💻 Software | Montreal, QC / Toronto, ON +3 more | Dec 09 | Summer 2027 | — | — | 🔒 |
 | Royal Bank of Canada | Technology & Operations Intern | 🤖 AI/ML | Toronto, ON / Halifax Regional Municipality, NS | Dec 09 | Summer 2027 | — | — | 🔒 |
@@ -247,6 +249,8 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Qualcomm | AI and DSP Applications Engineer Intern | 💻 Software | Markham, ON | Oct 22 | Summer 2027 | — | — | 🔒 |
 | Moment Energy | Test Engineering Co-op | 🧪 QA | Surrey, BC | Oct 15 | — | — | — | 🔒 |
 | Lyft | Data Engineer Intern (Summer 2027) | 📊 Data | Toronto | Sep 11 | Summer 2027 | — | — | 🔒 |
+| Sun Life | Associate Software Engineer | 💻 Software | Waterloo, ON | Sep 02 | — | — | — | 🔒 |
+| Atlassian | Software Engineer Intern | 💻 Software | Burnaby, BC / Vancouver, BC +1 more | Sep 02 | Summer 2027 / Fall 2027 | — | — | 🔒 |
 
 <!-- TABLE_END -->
 

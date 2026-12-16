@@ -23,9 +23,9 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 ## Internships
 
 <!-- TABLE_START -->
-**208 open** · 14 closed in the last 30 days · updated December 15, 2026
+**206 open** · 17 closed in the last 30 days · updated December 16, 2026
 
-💻 Software 100 · 🧪 QA 0 · 📊 Data 42 · ☁️ Cloud/IT 1 · 📋 Biz Systems 1 · 🤖 AI/ML 64
+💻 Software 98 · 🧪 QA 0 · 📊 Data 42 · ☁️ Cloud/IT 1 · 📋 Biz Systems 1 · 🤖 AI/ML 64
 
 | Company | Role | Type | Location | Posted | Term | Mode | Pay | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | :---: |
@@ -124,7 +124,6 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Bank of Montreal | Business Analyst Co-op Intern | 📋 Biz Systems | Toronto, ON | Nov 26 | Summer 2027 | — | — | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168-3) |
 | Bank of Montreal | Agile Center of Excellence Co-op Intern - 4 Months | 🤖 AI/ML | Toronto, ON | Nov 26 | Summer 2027 · 4 mo | — | — | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148-3) |
 | KPMG | Junior Risk Analyst Intern | 📊 Data | Toronto, ON / Victoria, BC +12 more | Nov 24 | — | — | — | [Apply](https://careers.kpmg.ca/jobs/38148?icims=1&lang=en-us) |
-| NVIDIA | Finance AI Engineer Intern | 🤖 AI/ML | Canada | Nov 24 | Summer 2027 | — | — | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Finance-AI-Engineering-Intern---Summer-2027_JR2029131) |
 | NVIDIA | Accounting AI Solution Engineer Intern | 🤖 AI/ML | Canada | Nov 24 | Summer 2027 | — | — | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2029155-1) |
 | HME | Development Intern | 💻 Software | St-Bruno-de-Montarville, QC | Nov 20 | — | — | — | [Apply](https://hmeukg.rec.pro.ukg.net/HME1500HMEN/JobBoard/616b8ff0-9933-405d-9892-26f121d3a657/OpportunityDetail?opportunityId=85e04b3e-3362-406f-8d3e-b46fe7b5590f) |
 | Honeywell Aerospace | Artificial Intelligence Engineer Intern | 🤖 AI/ML | Kanata, Ottawa, ON | Nov 20 | — | — | — | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/127878) |
@@ -168,8 +167,6 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Rivian and Volkswagen Group Technologies | Software Engineering Intern - Embedded Platforms (May - December 2027) | 💻 Software | Vancouver, British Columbia | Oct 22 | — | Hybrid | CA$30.00 – CA$33.75 per hour • Eligible for housing stipend | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/c6ae5fc4-ac16-450c-ac07-3efd6f0411a1) |
 | Rivian and Volkswagen Group Technologies | Software Engineering Intern - Applications, Infotainment & Mobile (May - December 2027) | 💻 Software | Vancouver, British Columbia / Toronto, Ontario | Oct 22 | — | Hybrid | CA$30.00 – CA$33.75 per hour • Multiple Ranges | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/b142f138-e300-4e84-8aa5-50ed506d288b) |
 | Rivian and Volkswagen Group Technologies | Software Engineering Intern - Vehicle Controls (May - December 2027) | 💻 Software | Vancouver, British Columbia | Oct 22 | — | Hybrid | CA$30.00 – CA$33.75 per hour • Eligible for housing stipend | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/a4e49f0a-7e3c-40b1-95a1-28fd907526d0) |
-| Aptiv | Linux Intern | 💻 Software | Kanata, Ottawa, ON | Oct 21 | — | — | — | [Apply](https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Linux-Intern_J000704370) |
-| Aptiv | Linux Engineer Intern | 💻 Software | Kanata, Ottawa, ON | Oct 21 | — | — | — | [Apply](https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Linux-Engineering-Intern_J000704371) |
 | Hewlett Packard Enterprise | Software Development Intern - AI-Assisted Development | 💻 Software | Saint-Laurent, Montreal, QC | Oct 20 | Summer 2027 | — | — | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/St-Laurent-Quebec-Canada/Software-Development-Intern--AI-Assisted-Development--Summer-2027------Stagiaire-en-dveloppement-de--logiciel--dveloppement-assist-par-l-IA--t-2027-_1214294-1) |
 | Eclipse Automation | Software Developer Co-op | 💻 Software | Cambridge, ON | Oct 20 | — | — | — | [Apply](https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4225) |
 | Eclipse Automation | Automation Service Solutions Co-op | 💻 Software | Cambridge, ON | Oct 20 | — | — | — | [Apply](https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4220) |
@@ -216,6 +213,7 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Trane Technologies | AI Intern - AI Product Management - AI Controls Integration | 💻 Software | Montreal, QC | Sep 01 | Summer 2027 | — | — | [Apply](https://careers.tranetechnologies.com/global/en/job/JR-7608) |
 | Stripe | Software Engineer, Intern (Summer) | 💻 Software | Toronto | Aug 31 | — | — | — | [Apply](https://stripe.com/jobs/search?gh_jid=8130805) |
 | Huawei | Researcher Co-op - Agentic AI | 🤖 AI/ML | Markham, ON | Aug 27 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/co-op-researcher-agentic-ai) |
+| Elk Valley Resources | Geographic Information Systems Co-op | 🤖 AI/ML | Calgary, AB | Aug 26 | Summer 2027 | — | — | [Apply](https://jobs.lever.co/evr/5e458beb-48ae-4035-b9d2-684047241896/apply) |
 | Huawei | Researcher Co-op - LLM Post-Training & Agentic Coding | 🤖 AI/ML | Edmonton, AB | Aug 21 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/co-op-researcher-llm-post-training-agentic-coding) |
 | Huawei | Researcher Co-op - Machine Learning - Speech & Audio AI | 🤖 AI/ML | Markham, ON | Aug 21 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/co-op-researcher-machine-learning-speech-audio-ai) |
 | Huawei | Researcher Co-op - Video Generation & 3D Computer Vision | 🤖 AI/ML | Markham, ON | Aug 21 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/co-op-researcher-video-generation-3d-computer-vision) |
@@ -244,9 +242,12 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Royal Bank of Canada | Technology & Operations Co-op - Technical Systems Analyst | 📋 Biz Systems | Toronto, ON | Dec 09 | Summer 2027 | — | — | 🔒 |
 | Royal Bank of Canada | Software Developer Co-op | 💻 Software | Montreal, QC / Toronto, ON +3 more | Dec 09 | Summer 2027 | — | — | 🔒 |
 | Royal Bank of Canada | Technology & Operations Intern | 🤖 AI/ML | Toronto, ON / Halifax Regional Municipality, NS | Dec 09 | Summer 2027 | — | — | 🔒 |
+| NVIDIA | Finance AI Engineer Intern | 🤖 AI/ML | Canada | Nov 24 | Summer 2027 | — | — | 🔒 |
 | Method | Engineering Resident Intern | 💻 Software | Remote in | Nov 20 | — | Remote | — | 🔒 |
 | SSI | Software Developer Co-op | 💻 Software | Victoria, BC | Nov 18 | — | — | — | 🔒 |
 | Qualcomm | AI and DSP Applications Engineer Intern | 💻 Software | Markham, ON | Oct 22 | Summer 2027 | — | — | 🔒 |
+| Aptiv | Linux Intern | 💻 Software | Kanata, Ottawa, ON | Oct 21 | — | — | — | 🔒 |
+| Aptiv | Linux Engineer Intern | 💻 Software | Kanata, Ottawa, ON | Oct 21 | — | — | — | 🔒 |
 | Moment Energy | Test Engineering Co-op | 🧪 QA | Surrey, BC | Oct 15 | — | — | — | 🔒 |
 | Lyft | Data Engineer Intern (Summer 2027) | 📊 Data | Toronto | Sep 11 | Summer 2027 | — | — | 🔒 |
 | Sun Life | Associate Software Engineer | 💻 Software | Waterloo, ON | Sep 02 | — | — | — | 🔒 |

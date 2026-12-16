@@ -1747,8 +1747,8 @@
     "board": "simplify",
     "date_posted": "2026-11-24",
     "date_found": "2026-12-12",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-16"
   },
   {
     "id": "simplify:71d0cde7-4449-4c1f-ae52-73544e274b3f",
@@ -2546,8 +2546,8 @@
     "board": "simplify",
     "date_posted": "2026-10-21",
     "date_found": "2026-12-12",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-16"
   },
   {
     "id": "simplify:63c7d7a6-4964-432d-972e-f9f90380aed6",
@@ -2563,8 +2563,8 @@
     "board": "simplify",
     "date_posted": "2026-10-21",
     "date_found": "2026-12-12",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-16"
   },
   {
     "id": "simplify:e719d8fb-c202-4b96-9086-53406bbab0f7",
@@ -3413,6 +3413,23 @@
     "board": "simplify",
     "date_posted": "2026-08-27",
     "date_found": "2026-12-12",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "id": "simplify:38a986fa-b190-4465-b469-3c68fa8f62f4",
+    "company": "Elk Valley Resources",
+    "role": "Geographic Information Systems Co-op",
+    "location": "Calgary, AB",
+    "term": "Summer 2027",
+    "category": "AI & ML",
+    "work_mode": "",
+    "pay": "",
+    "url": "https://jobs.lever.co/evr/5e458beb-48ae-4035-b9d2-684047241896/apply",
+    "source": "simplify",
+    "board": "simplify",
+    "date_posted": "2026-08-26",
+    "date_found": "2026-12-16",
     "status": "open",
     "date_closed": null
   },

@@ -23,13 +23,21 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 ## Internships
 
 <!-- TABLE_START -->
-**206 open** · 17 closed in the last 30 days · updated December 16, 2026
+**213 open** · 18 closed in the last 30 days · updated December 16, 2026
 
-💻 Software 98 · 🧪 QA 0 · 📊 Data 42 · ☁️ Cloud/IT 1 · 📋 Biz Systems 1 · 🤖 AI/ML 64
+💻 Software 97 · 🧪 QA 0 · 📊 Data 45 · ☁️ Cloud/IT 1 · 📋 Biz Systems 3 · 🤖 AI/ML 67
 
 | Company | Role | Type | Location | Posted | Term | Mode | Pay | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | :---: |
+| Synopsys | AI Engineering Intern | 🤖 AI/ML | Mississauga, ON | Dec 16 | Summer 2027 | — | — | [Apply](https://synopsys.avature.net/careers/JobDetail/20043) |
+| Superhuman | Machine Learning Research Intern | 🤖 AI/ML | Hub - Toronto | Dec 16 | — | Hybrid | $55 – $72 per hour • Multiple Ranges | [Apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81) |
+| Royal Bank of Canada | Data Analyst Intern | 📊 Data | Toronto, ON | Dec 15 | Summer 2027 | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027--PH-N--Summer-Data-Analyst--8-months-_R-0000195115) |
+| Royal Bank of Canada | Technical Systems Analyst Co-op | 📋 Biz Systems | Toronto, ON | Dec 15 | Summer 2027 | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-1) |
+| Royal Bank of Canada | Capital Markets Data Analyst Co-op - COO Group | 📊 Data | Toronto, ON | Dec 15 | — | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Capital-Markets--COO-Group--Data-Analyst--8-months-_R-0000195403-1) |
 | Scotiabank | GBM Trade Floor Technology Consultant Full Stack Developer Co-op Intern | 💻 Software | Toronto, ON | Dec 15 | Summer 2027 | — | — | [Apply](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-(12-16-Months)-ON/605898017/?ats=successfactors) |
+| Royal Bank of Canada | Technical Systems Analyst Co-op - Technology & Operations | 📋 Biz Systems | Toronto, ON | Dec 15 | Summer 2027 | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-3) |
+| Superhuman | Machine Learning Research Intern | 🤖 AI/ML | Toronto, ON | Dec 15 | — | — | — | [Apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81/application?embed=true) |
+| Royal Bank of Canada | 2027 Capital Markets Intern - COO Group - Data Analyst | 📊 Data | Toronto, ON | Dec 15 | — | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Capital-Markets--COO-Group--Data-Analyst--8-months-_R-0000195403) |
 | City of Woodstock | GIS Co-op | 🤖 AI/ML | Woodstock, ON | Dec 14 | Summer 2027 | — | — | [Apply](https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies) |
 | Royal Bank of Canada | Procurement Analyst Intern | 📊 Data | Toronto, ON | Dec 14 | Summer 2027 | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer_R-0000194533-1) |
 | PricewaterhouseCoopers (PwC) | Tax Technology Enabled Delivery Co-op - Non-Cpa | 💻 Software | Toronto, ON | Dec 14 | Summer 2027 | — | — | [Apply](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD) |
@@ -193,7 +201,6 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Lyft | Industrialization Engineer Intern (Summer 2027) | 💻 Software | Longueuil | Sep 28 | Summer 2027 | — | — | [Apply](https://app.careerpuck.com/job-board/lyft/job/8817930002?gh_jid=8817930002) |
 | Qualcomm | Firmware Development Intern - PAL | 💻 Software | Markham, ON | Sep 23 | Summer 2027 | — | — | [Apply](https://qualcomm.eightfold.ai/careers/job/446721229661) |
 | Analog Devices | Embedded Software Engineer Intern | 💻 Software | Toronto, ON / Vancouver, BC | Sep 22 | — | — | — | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Embedded-Software-Engineer_R266615) |
-| Multimatic | Application Engineering Co-op | 💻 Software | East Gwillimbury, ON | Sep 20 | — | — | — | [Apply](https://multimatic.wd10.myworkdayjobs.com/MMEC/job/East-Gwillimbury-Ontario/Application-Engineering-Co-op_JR103259) |
 | Amazon | Software Development Engineer Intern - Summer 2027 | 💻 Software | Vancouver, BC | Sep 18 | Summer 2027 / Fall 2027 | — | — | [Apply](https://amazon.jobs/en/jobs/10553947/software-development-engineer-intern-summer-2027-can) |
 | The Brattle Group | Energy Analyst Intern - Economics - Multiple Teams | 📊 Data | Toronto, ON | Sep 18 | Summer 2027 | — | — | [Apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4736066005) |
 | NERv Technology Inc. D.B.A. FluidAI Medical | Data and AI Engineering Associate | 🤖 AI/ML | Kitchener, ON | Sep 18 | — | — | — | [Apply](https://ats.rippling.com/fluidai-medical-careers/jobs/e52b9e0d-0c04-42be-8da6-288203e18e52) |
@@ -249,6 +256,7 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Aptiv | Linux Intern | 💻 Software | Kanata, Ottawa, ON | Oct 21 | — | — | — | 🔒 |
 | Aptiv | Linux Engineer Intern | 💻 Software | Kanata, Ottawa, ON | Oct 21 | — | — | — | 🔒 |
 | Moment Energy | Test Engineering Co-op | 🧪 QA | Surrey, BC | Oct 15 | — | — | — | 🔒 |
+| Multimatic | Application Engineering Co-op | 💻 Software | East Gwillimbury, ON | Sep 20 | — | — | — | 🔒 |
 | Lyft | Data Engineer Intern (Summer 2027) | 📊 Data | Toronto | Sep 11 | Summer 2027 | — | — | 🔒 |
 | Sun Life | Associate Software Engineer | 💻 Software | Waterloo, ON | Sep 02 | — | — | — | 🔒 |
 | Atlassian | Software Engineer Intern | 💻 Software | Burnaby, BC / Vancouver, BC +1 more | Sep 02 | Summer 2027 / Fall 2027 | — | — | 🔒 |

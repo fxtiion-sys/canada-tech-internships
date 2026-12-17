@@ -23,12 +23,14 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 ## Internships
 
 <!-- TABLE_START -->
-**224 open** · 21 closed in the last 30 days · updated December 17, 2026
+**226 open** · 21 closed in the last 30 days · updated December 17, 2026
 
-💻 Software 102 · 🧪 QA 0 · 📊 Data 47 · ☁️ Cloud/IT 2 · 📋 Biz Systems 3 · 🤖 AI/ML 70
+💻 Software 104 · 🧪 QA 0 · 📊 Data 47 · ☁️ Cloud/IT 2 · 📋 Biz Systems 3 · 🤖 AI/ML 70
 
 | Company | Role | Type | Location | Posted | Term | Mode | Pay | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | :---: |
+| Q-Block Computing | Embedded Systems Developer Intern | 💻 Software | Ottawa, ON | Dec 17 | — | — | — | [Apply](https://q-block-computing.breezy.hr/p/6d13d3d6cc7e/apply) |
+| Clarius Mobile Health | Software Development Co-op | 💻 Software | Vancouver, BC | Dec 17 | — | — | — | [Apply](https://www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578) |
 | FanDuel | Research & Insights Co-op | 🤖 AI/ML | Toronto, ON | Dec 16 | Summer 2027 | — | — | [Apply](https://boards.greenhouse.io/embed/job_app?token=8496320) |
 | Synopsys | AI Engineering Intern | 🤖 AI/ML | Mississauga, ON | Dec 16 | Summer 2027 | — | — | [Apply](https://synopsys.avature.net/careers/JobDetail/20043) |
 | Superhuman | Machine Learning Research Intern | 🤖 AI/ML | Hub - Toronto | Dec 16 | — | Hybrid | $55 – $72 per hour • Multiple Ranges | [Apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81) |

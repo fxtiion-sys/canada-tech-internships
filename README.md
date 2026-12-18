@@ -23,9 +23,9 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 ## Internships
 
 <!-- TABLE_START -->
-**226 open** · 23 closed in the last 30 days · updated December 18, 2026
+**225 open** · 24 closed in the last 30 days · updated December 18, 2026
 
-💻 Software 103 · 🧪 QA 0 · 📊 Data 47 · ☁️ Cloud/IT 2 · 📋 Biz Systems 3 · 🤖 AI/ML 71
+💻 Software 103 · 🧪 QA 0 · 📊 Data 46 · ☁️ Cloud/IT 2 · 📋 Biz Systems 3 · 🤖 AI/ML 71
 
 | Company | Role | Type | Location | Posted | Term | Mode | Pay | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | :---: |
@@ -119,7 +119,6 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Kawartha Dairy | Sales Analytics Student Intern - Sales Strategy & Business Analytics | 📊 Data | Kawartha Lakes, ON | Dec 04 | Summer 2027 | — | — | [Apply](https://kawartha.bamboohr.com/careers/694/) |
 | Huawei | Researcher Intern - Physical AI | 🤖 AI/ML | Montreal, QC | Dec 03 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai-1) |
 | Give and Go | Data Analyst Intern | 📊 Data | Etobicoke, ON | Dec 03 | — | — | — | [Apply](https://jobs.dayforcehcm.com/en-US/gnghcm/CANDIDATEPORTAL/jobs/6745) |
-| Manulife Financial | Business Intelligence Analyst Co-op | 📊 Data | Waterloo, ON | Dec 02 | — | — | — | [Apply](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Waterloo-Ontario/Business-Intelligence-Analyst-Co-op_JR26081126) |
 | Qualcomm | AI/ML Research Intern - Autonomous Agents | 🤖 AI/ML | Markham, ON | Dec 02 | Summer 2027 | — | — | [Apply](https://qualcomm.eightfold.ai/careers/job/446722470696) |
 | Rivian and Volkswagen Group Technologies | Data Engineering Intern - AI & Analytics | 🤖 AI/ML | Toronto, ON | Dec 02 | Summer 2027 | — | — | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083/application?embed=true) |
 | Helcim | Software Intern | 💻 Software | Calgary, AB | Dec 02 | Summer 2027 | — | — | [Apply](https://helcim.careers.hibob.com/jobs/dceff776-a311-4c0f-80e4-c93f6a5ab314) |
@@ -263,6 +262,7 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Royal Bank of Canada | Technology & Operations Co-op - Technical Systems Analyst | 📋 Biz Systems | Toronto, ON | Dec 09 | Summer 2027 | — | — | 🔒 |
 | Royal Bank of Canada | Software Developer Co-op | 💻 Software | Montreal, QC / Toronto, ON +3 more | Dec 09 | Summer 2027 | — | — | 🔒 |
 | Royal Bank of Canada | Technology & Operations Intern | 🤖 AI/ML | Toronto, ON / Halifax Regional Municipality, NS | Dec 09 | Summer 2027 | — | — | 🔒 |
+| Manulife Financial | Business Intelligence Analyst Co-op | 📊 Data | Waterloo, ON | Dec 02 | — | — | — | 🔒 |
 | NVIDIA | Finance AI Engineer Intern | 🤖 AI/ML | Canada | Nov 24 | Summer 2027 | — | — | 🔒 |
 | Method | Engineering Resident Intern | 💻 Software | Remote in | Nov 20 | — | Remote | — | 🔒 |
 | Dometic | Product Designer Co-op - Software | 💻 Software | Vancouver, BC | Nov 20 | — | — | — | 🔒 |

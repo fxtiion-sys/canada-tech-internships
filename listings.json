@@ -51,6 +51,23 @@
     "date_closed": null
   },
   {
+    "id": "simplify:c29d50be-dd12-4b90-8c79-29f69406e007",
+    "company": "Royal Bank of Canada",
+    "role": "AI & Data Scientist Intern",
+    "location": "Toronto, ON",
+    "term": "Summer 2027",
+    "category": "AI & ML",
+    "work_mode": "",
+    "pay": "",
+    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718",
+    "source": "simplify",
+    "board": "simplify",
+    "date_posted": "2026-12-16",
+    "date_found": "2026-12-17",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "id": "simplify:b0d2486a-524f-4ad0-b5b7-ccdc23e2a5bb",
     "company": "FanDuel",
     "role": "Research & Insights Co-op",
@@ -3124,8 +3141,8 @@
     "board": "simplify",
     "date_posted": "2026-10-16",
     "date_found": "2026-12-12",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-17"
   },
   {
     "id": "simplify:e32e272c-9c49-42b3-a5f8-28c2581acf78",

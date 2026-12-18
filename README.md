@@ -23,15 +23,16 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 ## Internships
 
 <!-- TABLE_START -->
-**227 open** · 21 closed in the last 30 days · updated December 17, 2026
+**227 open** · 22 closed in the last 30 days · updated December 17, 2026
 
-💻 Software 105 · 🧪 QA 0 · 📊 Data 47 · ☁️ Cloud/IT 2 · 📋 Biz Systems 3 · 🤖 AI/ML 70
+💻 Software 104 · 🧪 QA 0 · 📊 Data 47 · ☁️ Cloud/IT 2 · 📋 Biz Systems 3 · 🤖 AI/ML 71
 
 | Company | Role | Type | Location | Posted | Term | Mode | Pay | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | :---: |
 | Q-Block Computing | Embedded Systems Developer Intern | 💻 Software | Ottawa, ON | Dec 17 | — | — | — | [Apply](https://q-block-computing.breezy.hr/p/6d13d3d6cc7e/apply) |
 | Clarius Mobile Health | Software Development Co-op | 💻 Software | Vancouver, BC | Dec 17 | — | — | — | [Apply](https://www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578) |
 | HUB | Student Programmer Analyst Intern | 💻 Software | Edmonton, AB | Dec 16 | — | — | — | [Apply](https://hubinternational.wd1.myworkdayjobs.com/en-US/HUBInternational/job/Edmonton-AB/Student-Programmer-Analyst_R0040105) |
+| Royal Bank of Canada | AI & Data Scientist Intern | 🤖 AI/ML | Toronto, ON | Dec 16 | Summer 2027 | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718) |
 | FanDuel | Research & Insights Co-op | 🤖 AI/ML | Toronto, ON | Dec 16 | Summer 2027 | — | — | [Apply](https://boards.greenhouse.io/embed/job_app?token=8496320) |
 | Synopsys | AI Engineering Intern | 🤖 AI/ML | Mississauga, ON | Dec 16 | Summer 2027 | — | — | [Apply](https://synopsys.avature.net/careers/JobDetail/20043) |
 | Superhuman | Machine Learning Research Intern | 🤖 AI/ML | Hub - Toronto | Dec 16 | — | Hybrid | $55 – $72 per hour • Multiple Ranges | [Apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81) |
@@ -198,7 +199,6 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Citco | Software Engineer Intern | 💻 Software | Toronto, ON | Oct 19 | — | — | — | [Apply](https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18964) |
 | Eclipse Automation | Software Design Co-op - Nuclear | 💻 Software | Cambridge, ON | Oct 17 | — | — | — | [Apply](https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4199) |
 | Waabi | Safety Methodologies Intern Co-op | 🤖 AI/ML | Toronto, ON | Oct 16 | Summer 2027 | — | — | [Apply](https://jobs.lever.co/waabi/480d9d41-33d0-429a-8883-7f9ec305a30f/apply) |
-| Qualcomm | Automotive Engineering Intern | 💻 Software | Markham, ON | Oct 16 | Summer 2027 | — | — | [Apply](https://qualcomm.eightfold.ai/careers/job/446721615591) |
 | Capital de Recherche Tower | Machine Learning Intern | 🤖 AI/ML | Montreal, QC | Oct 15 | — | — | — | [Apply](https://www.tower-research.ca/postes-vacants/?gh_jid=8286965) |
 | Tower Research Capital | Machine Learning Intern | 🤖 AI/ML | Montreal, QC | Oct 15 | — | — | — | [Apply](https://www.tower-research.com/open-positions/?gh_jid=7077280) |
 | Huawei | Researcher Intern | 🤖 AI/ML | Montreal, QC / Ottawa, ON | Oct 14 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-5) |
@@ -270,6 +270,7 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Qualcomm | AI and DSP Applications Engineer Intern | 💻 Software | Markham, ON | Oct 22 | Summer 2027 | — | — | 🔒 |
 | Aptiv | Linux Intern | 💻 Software | Kanata, Ottawa, ON | Oct 21 | — | — | — | 🔒 |
 | Aptiv | Linux Engineer Intern | 💻 Software | Kanata, Ottawa, ON | Oct 21 | — | — | — | 🔒 |
+| Qualcomm | Automotive Engineering Intern | 💻 Software | Markham, ON | Oct 16 | Summer 2027 | — | — | 🔒 |
 | Moment Energy | Test Engineering Co-op | 🧪 QA | Surrey, BC | Oct 15 | — | — | — | 🔒 |
 | Aptiv | HVP/Cert Engineer Intern | 💻 Software | Kanata, Ottawa, ON | Oct 11 | — | — | — | 🔒 |
 | Multimatic | Application Engineering Co-op | 💻 Software | East Gwillimbury, ON | Sep 20 | — | — | — | 🔒 |

@@ -23,9 +23,9 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 ## Internships
 
 <!-- TABLE_START -->
-**227 open** · 22 closed in the last 30 days · updated December 17, 2026
+**226 open** · 23 closed in the last 30 days · updated December 18, 2026
 
-💻 Software 104 · 🧪 QA 0 · 📊 Data 47 · ☁️ Cloud/IT 2 · 📋 Biz Systems 3 · 🤖 AI/ML 71
+💻 Software 103 · 🧪 QA 0 · 📊 Data 47 · ☁️ Cloud/IT 2 · 📋 Biz Systems 3 · 🤖 AI/ML 71
 
 | Company | Role | Type | Location | Posted | Term | Mode | Pay | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | :---: |
@@ -153,7 +153,6 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Honeywell Aerospace | Embedded Engineer Intern | 💻 Software | Kanata, Ottawa, ON | Nov 20 | — | — | — | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/127880) |
 | Pason Systems | Software Developer Intern - Datahub | 💻 Software | Calgary, AB | Nov 20 | Summer 2027 | — | — | [Apply](https://recruiting.ultipro.ca/PAS5000PASON/JobBoard/736c1025-c469-4ece-a487-4884545272a7/OpportunityDetail?opportunityId=8fa0cb01-1a9f-4b41-9c7e-98649142f8e8) |
 | Huawei | Researcher Intern - Mathematical Foundations of Differentiable World Models | 🤖 AI/ML | Ottawa, ON | Nov 20 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-mathematical-foundations-of-differentiable-world-models) |
-| Dometic | Product Designer Co-op - Software | 💻 Software | Vancouver, BC | Nov 20 | — | — | — | [Apply](https://edometic.rec.pro.ukg.net/DOM1500DOCO/JobBoard/1883c52c-7f1b-4c5d-97a8-113c61f2f7ad/OpportunityDetail?opportunityId=69fda379-1792-4110-8b62-200e8b7e75fe) |
 | Horizon Trading Solutions | Java Developer Intern | 💻 Software | Montreal, QC | Nov 19 | — | — | — | [Apply](https://job-boards.eu.greenhouse.io/horizontradingsolutions/jobs/5011266101) |
 | Georgian | Physical AI & Robotics Intern (2027) | 🤖 AI/ML | Toronto Headquarters | Nov 19 | — | Hybrid | — | [Apply](https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228) |
 | Roblox | Software Engineer Intern - Engine | 💻 Software | Vancouver, BC | Nov 18 | Summer 2027 | — | — | [Apply](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) |
@@ -266,6 +265,7 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Royal Bank of Canada | Technology & Operations Intern | 🤖 AI/ML | Toronto, ON / Halifax Regional Municipality, NS | Dec 09 | Summer 2027 | — | — | 🔒 |
 | NVIDIA | Finance AI Engineer Intern | 🤖 AI/ML | Canada | Nov 24 | Summer 2027 | — | — | 🔒 |
 | Method | Engineering Resident Intern | 💻 Software | Remote in | Nov 20 | — | Remote | — | 🔒 |
+| Dometic | Product Designer Co-op - Software | 💻 Software | Vancouver, BC | Nov 20 | — | — | — | 🔒 |
 | SSI | Software Developer Co-op | 💻 Software | Victoria, BC | Nov 18 | — | — | — | 🔒 |
 | Qualcomm | AI and DSP Applications Engineer Intern | 💻 Software | Markham, ON | Oct 22 | Summer 2027 | — | — | 🔒 |
 | Aptiv | Linux Intern | 💻 Software | Kanata, Ottawa, ON | Oct 21 | — | — | — | 🔒 |

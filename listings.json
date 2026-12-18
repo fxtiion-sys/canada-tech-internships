@@ -2291,8 +2291,8 @@
     "board": "simplify",
     "date_posted": "2026-11-20",
     "date_found": "2026-12-13",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-18"
   },
   {
     "id": "simplify:4b186364-72dd-445a-aa47-b26731004b25",

@@ -23,9 +23,9 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 ## Internships
 
 <!-- TABLE_START -->
-**227 open** · 26 closed in the last 30 days · updated December 19, 2026
+**226 open** · 27 closed in the last 30 days · updated December 19, 2026
 
-💻 Software 105 · 🧪 QA 0 · 📊 Data 47 · ☁️ Cloud/IT 2 · 📋 Biz Systems 3 · 🤖 AI/ML 70
+💻 Software 104 · 🧪 QA 0 · 📊 Data 47 · ☁️ Cloud/IT 2 · 📋 Biz Systems 3 · 🤖 AI/ML 70
 
 | Company | Role | Type | Location | Posted | Term | Mode | Pay | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | :---: |
@@ -231,7 +231,6 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Huawei | Researcher Intern - Multimodal AI & Interaction | 🤖 AI/ML | Markham, ON | Sep 04 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-multimodal-ai-interaction) |
 | Atlassian | Software Engineer Intern, 2027 Canada | 💻 Software | Vancouver, BC | Sep 03 | Summer 2027 / Fall 2027 | Hybrid | CA$40–45/hr | [Apply](https://www.atlassian.com/company/careers/details/26275) |
 | Sun Life | Associate Software Engineer | 💻 Software | Waterloo, ON | Sep 02 | — | — | — | [Apply](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Associate-Software-Engineer--Winter-2027-_JR00127614) |
-| Trane Technologies | AI Intern - AI Product Management - AI Controls Integration | 💻 Software | Montreal, QC | Sep 01 | Summer 2027 | — | — | [Apply](https://careers.tranetechnologies.com/global/en/job/JR-7608) |
 | Stripe | Software Engineer, Intern (Summer) | 💻 Software | Toronto | Aug 31 | — | — | — | [Apply](https://stripe.com/jobs/search?gh_jid=8130805) |
 | Huawei | Researcher Co-op - Agentic AI | 🤖 AI/ML | Markham, ON | Aug 27 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/co-op-researcher-agentic-ai) |
 | Elk Valley Resources | Geographic Information Systems Co-op | 🤖 AI/ML | Calgary, AB | Aug 26 | Summer 2027 | — | — | [Apply](https://jobs.lever.co/evr/5e458beb-48ae-4035-b9d2-684047241896/apply) |
@@ -282,6 +281,7 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Lyft | Software Engineer Intern, Backend (Summer 2027 - Toronto) | 💻 Software | Toronto | Sep 11 | Summer 2027 | — | — | 🔒 |
 | John Deere | Application Engineering Intern - JDPS Application Engineering - Product Engineering | 💻 Software | Waterloo, IA | Sep 02 | — | — | — | 🔒 |
 | Atlassian | Software Engineer Intern | 💻 Software | Burnaby, BC / Vancouver, BC +1 more | Sep 02 | Summer 2027 / Fall 2027 | — | — | 🔒 |
+| Trane Technologies | AI Intern - AI Product Management - AI Controls Integration | 💻 Software | Montreal, QC | Sep 01 | Summer 2027 | — | — | 🔒 |
 
 <!-- TABLE_END -->
 

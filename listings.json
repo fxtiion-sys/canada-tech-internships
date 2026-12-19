@@ -1,5 +1,56 @@
 [
   {
+    "id": "simplify:daca505e-1cf5-47ca-93a8-4d2e84ff658c",
+    "company": "Amazon",
+    "role": "Junior Software Development Engineer Intern - Jr. Developer Program",
+    "location": "Vancouver, BC",
+    "term": "Summer 2027",
+    "category": "Software Development",
+    "work_mode": "",
+    "pay": "",
+    "url": "https://amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program",
+    "source": "simplify",
+    "board": "simplify",
+    "date_posted": "2026-12-18",
+    "date_found": "2026-12-18",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "id": "simplify:b0de6a46-3dab-439b-90d2-2d58aa970133",
+    "company": "Mirego",
+    "role": "Software Developer Intern",
+    "location": "Montreal, QC / Québec City, QC",
+    "term": "Summer 2027",
+    "category": "Software Development",
+    "work_mode": "",
+    "pay": "",
+    "url": "https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf/apply",
+    "source": "simplify",
+    "board": "simplify",
+    "date_posted": "2026-12-18",
+    "date_found": "2026-12-18",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "id": "simplify:5096b88f-8496-4dc0-ba23-0c5f777945ac",
+    "company": "Eaton",
+    "role": "Software Engineering Intern - Research & Development Engineering",
+    "location": "Burlington, ON",
+    "term": "Summer 2027",
+    "category": "Software Development",
+    "work_mode": "",
+    "pay": "",
+    "url": "https://eaton.eightfold.ai/careers/job/687240420337",
+    "source": "simplify",
+    "board": "simplify",
+    "date_posted": "2026-12-18",
+    "date_found": "2026-12-18",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "id": "simplify:b7f3dbd5-0708-4492-a111-ae3130edcc45",
     "company": "Q-Block Computing",
     "role": "Embedded Systems Developer Intern",
@@ -13,6 +64,23 @@
     "board": "simplify",
     "date_posted": "2026-12-17",
     "date_found": "2026-12-17",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "id": "simplify:73ae11ee-ad0a-4b79-9c65-0026805a206c",
+    "company": "Royal Bank of Canada",
+    "role": "Wealth Management Summer Data Analyst Intern",
+    "location": "Richmond Hill, ON",
+    "term": "Summer 2027",
+    "category": "Data & Databases",
+    "work_mode": "",
+    "pay": "",
+    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/RICHMOND-HILL-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Data-Analyst--4-months-_R-0000195332",
+    "source": "simplify",
+    "board": "simplify",
+    "date_posted": "2026-12-17",
+    "date_found": "2026-12-18",
     "status": "open",
     "date_closed": null
   },
@@ -3770,8 +3838,8 @@
     "board": "simplify",
     "date_posted": "2026-09-02",
     "date_found": "2026-12-14",
-    "status": "closed",
-    "date_closed": "2026-12-15"
+    "status": "open",
+    "date_closed": null
   },
   {
     "id": "simplify:7a0bdcf4-53bf-4783-b4b4-4c79dd8fa54a",
@@ -3787,8 +3855,8 @@
     "board": "simplify",
     "date_posted": "2026-09-02",
     "date_found": "2026-12-12",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-18"
   },
   {
     "id": "simplify:7442c66e-fba5-4b94-bb79-4a94282768f2",

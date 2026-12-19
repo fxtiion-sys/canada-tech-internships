@@ -23,13 +23,17 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 ## Internships
 
 <!-- TABLE_START -->
-**225 open** · 24 closed in the last 30 days · updated December 18, 2026
+**229 open** · 24 closed in the last 30 days · updated December 18, 2026
 
-💻 Software 103 · 🧪 QA 0 · 📊 Data 46 · ☁️ Cloud/IT 2 · 📋 Biz Systems 3 · 🤖 AI/ML 71
+💻 Software 106 · 🧪 QA 0 · 📊 Data 47 · ☁️ Cloud/IT 2 · 📋 Biz Systems 3 · 🤖 AI/ML 71
 
 | Company | Role | Type | Location | Posted | Term | Mode | Pay | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | :---: |
+| Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | 💻 Software | Vancouver, BC | Dec 18 | Summer 2027 | — | — | [Apply](https://amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program) |
+| Mirego | Software Developer Intern | 💻 Software | Montreal, QC / Québec City, QC | Dec 18 | Summer 2027 | — | — | [Apply](https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf/apply) |
+| Eaton | Software Engineering Intern - Research & Development Engineering | 💻 Software | Burlington, ON | Dec 18 | Summer 2027 | — | — | [Apply](https://eaton.eightfold.ai/careers/job/687240420337) |
 | Q-Block Computing | Embedded Systems Developer Intern | 💻 Software | Ottawa, ON | Dec 17 | — | — | — | [Apply](https://q-block-computing.breezy.hr/p/6d13d3d6cc7e/apply) |
+| Royal Bank of Canada | Wealth Management Summer Data Analyst Intern | 📊 Data | Richmond Hill, ON | Dec 17 | Summer 2027 | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/RICHMOND-HILL-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Data-Analyst--4-months-_R-0000195332) |
 | Clarius Mobile Health | Software Development Co-op | 💻 Software | Vancouver, BC | Dec 17 | — | — | — | [Apply](https://www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578) |
 | HUB | Student Programmer Analyst Intern | 💻 Software | Edmonton, AB | Dec 16 | — | — | — | [Apply](https://hubinternational.wd1.myworkdayjobs.com/en-US/HUBInternational/job/Edmonton-AB/Student-Programmer-Analyst_R0040105) |
 | Royal Bank of Canada | AI & Data Scientist Intern | 🤖 AI/ML | Toronto, ON | Dec 16 | Summer 2027 | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718) |
@@ -228,7 +232,7 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Lyft | Data Science Intern, Algorithms (Summer 2027 - Toronto) | 📊 Data | Toronto | Sep 11 | Summer 2027 | — | — | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002) |
 | Huawei | Researcher Intern - Multimodal AI & Interaction | 🤖 AI/ML | Markham, ON | Sep 04 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-multimodal-ai-interaction) |
 | Atlassian | Software Engineer Intern, 2027 Canada | 💻 Software | Vancouver, BC | Sep 03 | Summer 2027 / Fall 2027 | Hybrid | CA$40–45/hr | [Apply](https://www.atlassian.com/company/careers/details/26275) |
-| John Deere | Application Engineering Intern - JDPS Application Engineering - Product Engineering | 💻 Software | Waterloo, IA | Sep 02 | — | — | — | [Apply](https://johndeere.eightfold.ai/careers/job/137483157846) |
+| Sun Life | Associate Software Engineer | 💻 Software | Waterloo, ON | Sep 02 | — | — | — | [Apply](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Associate-Software-Engineer--Winter-2027-_JR00127614) |
 | Trane Technologies | AI Intern - AI Product Management - AI Controls Integration | 💻 Software | Montreal, QC | Sep 01 | Summer 2027 | — | — | [Apply](https://careers.tranetechnologies.com/global/en/job/JR-7608) |
 | Stripe | Software Engineer, Intern (Summer) | 💻 Software | Toronto | Aug 31 | — | — | — | [Apply](https://stripe.com/jobs/search?gh_jid=8130805) |
 | Huawei | Researcher Co-op - Agentic AI | 🤖 AI/ML | Markham, ON | Aug 27 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/co-op-researcher-agentic-ai) |
@@ -276,7 +280,7 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Multimatic | Application Engineering Co-op | 💻 Software | East Gwillimbury, ON | Sep 20 | — | — | — | 🔒 |
 | Lyft | Data Engineer Intern (Summer 2027) | 📊 Data | Toronto | Sep 11 | Summer 2027 | — | — | 🔒 |
 | Lyft | Software Engineer Intern, Backend (Summer 2027 - Toronto) | 💻 Software | Toronto | Sep 11 | Summer 2027 | — | — | 🔒 |
-| Sun Life | Associate Software Engineer | 💻 Software | Waterloo, ON | Sep 02 | — | — | — | 🔒 |
+| John Deere | Application Engineering Intern - JDPS Application Engineering - Product Engineering | 💻 Software | Waterloo, IA | Sep 02 | — | — | — | 🔒 |
 | Atlassian | Software Engineer Intern | 💻 Software | Burnaby, BC / Vancouver, BC +1 more | Sep 02 | Summer 2027 / Fall 2027 | — | — | 🔒 |
 
 <!-- TABLE_END -->

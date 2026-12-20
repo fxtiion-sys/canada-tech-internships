@@ -23,9 +23,9 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 ## Internships
 
 <!-- TABLE_START -->
-**226 open** · 27 closed in the last 30 days · updated December 19, 2026
+**225 open** · 28 closed in the last 30 days · updated December 20, 2026
 
-💻 Software 104 · 🧪 QA 0 · 📊 Data 47 · ☁️ Cloud/IT 2 · 📋 Biz Systems 3 · 🤖 AI/ML 70
+💻 Software 103 · 🧪 QA 0 · 📊 Data 47 · ☁️ Cloud/IT 2 · 📋 Biz Systems 3 · 🤖 AI/ML 70
 
 | Company | Role | Type | Location | Posted | Term | Mode | Pay | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | :---: |
@@ -96,7 +96,6 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Huawei | Engineer Intern - Inference Runtime | 🤖 AI/ML | Waterloo, ON | Dec 11 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-inference-runtime) |
 | Huawei | Engineer Intern - GPU Performance | 💻 Software | Waterloo, ON | Dec 11 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-gpu-performance) |
 | Huawei | Engineer Intern - AI Evaluation | 🤖 AI/ML | Waterloo, ON | Dec 11 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-ai-evaluation) |
-| University of Ottawa | Assistant Intern - Au développement d'outils pédagogiques interactifs et d'IA | 💻 Software | Ottawa, ON | Dec 10 | — | — | — | [Apply](https://uottawa.wd3.myworkdayjobs.com/uOttawa_External_Career_Site/job/Ottawa-ON/Assistant-e--au-dveloppement-d-outils-pdagogiques-interactifs-et-d-IA_JR41657) |
 | Elk Valley Resources | Business Administration Co-op - Maintenance Excellence | 🤖 AI/ML | Sparwood, BC | Dec 10 | Summer 2027 | — | — | [Apply](https://jobs.lever.co/evr/8abe681c-83b1-4652-a2fe-b2a7c0c9d0b6/apply) |
 | Mastercard | Software Engineer Intern | 💻 Software | Toronto, ON | Dec 10 | Summer 2027 | — | — | [Apply](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619) |
 | Mackenzie Investments | Summer Intern - Multiple Teams | 🤖 AI/ML | Winnipeg, MB / Toronto, ON | Dec 09 | Summer 2027 | — | — | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6759/job?mobile=true&needsRedirect=false) |
@@ -258,6 +257,7 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Celestica | Supply Chain Management Data Analyst Intern | 📊 Data | Toronto, ON | Dec 14 | Summer 2027 | — | — | 🔒 |
 | Dana | Electrical Design and Embedded Software Engineer Intern | 💻 Software | Boucherville, QC | Dec 11 | — | — | — | 🔒 |
 | Dana | Electrical Design and Embedded Software Intern | 💻 Software | Boucherville, QC | Dec 11 | — | — | — | 🔒 |
+| University of Ottawa | Assistant Intern - Au développement d'outils pédagogiques interactifs et d'IA | 💻 Software | Ottawa, ON | Dec 10 | — | — | — | 🔒 |
 | Royal Bank of Canada | Data Analyst Intern - Commercial Banking | 📊 Data | Toronto, ON | Dec 10 | Summer 2027 | — | — | 🔒 |
 | Asana | Software Engineer Intern | 💻 Software | Vancouver, BC | Dec 10 | Summer 2027 | — | — | 🔒 |
 | Rockwell Automation | Robotics Research Co-op - Computer Vision | 🤖 AI/ML | Waterloo, ON | Dec 09 | Summer 2027 | — | — | 🔒 |

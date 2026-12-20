@@ -1203,8 +1203,8 @@
     "board": "simplify",
     "date_posted": "2026-12-10",
     "date_found": "2026-12-12",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-20"
   },
   {
     "id": "simplify:bf10f932-def2-46c2-9a0f-be6df20713d7",

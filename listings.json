@@ -625,8 +625,8 @@
     "board": "simplify",
     "date_posted": "2026-12-13",
     "date_found": "2026-12-14",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-21"
   },
   {
     "id": "simplify:dcf17323-0656-475d-9893-e4d37fbd3720",
@@ -1492,8 +1492,8 @@
     "board": "simplify",
     "date_posted": "2026-12-09",
     "date_found": "2026-12-12",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-21"
   },
   {
     "id": "simplify:5a9d9971-15e8-4379-87aa-e4a0ba776d05",
@@ -1530,7 +1530,7 @@
     "date_closed": "2026-12-14"
   },
   {
-    "id": "simplify:3a86732d-0760-4bd6-87f0-0f63ecff786f",
+    "id": "simplify:47ce0804-1fc3-4a82-a128-e164f7a67789",
     "company": "Royal Bank of Canada",
     "role": "Wealth Management Data Analyst Intern",
     "location": "Toronto, ON / Vancouver, BC",
@@ -1538,7 +1538,7 @@
     "category": "Data & Databases",
     "work_mode": "",
     "pay": "",
-    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759",
+    "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759-1",
     "source": "simplify",
     "board": "simplify",
     "date_posted": "2026-12-09",
@@ -3498,8 +3498,8 @@
     "board": "greenhouse:stripe",
     "date_posted": "2026-10-01",
     "date_found": "2026-12-12",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-21"
   },
   {
     "id": "greenhouse:lyft:8817930002",

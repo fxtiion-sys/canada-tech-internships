@@ -17,6 +17,23 @@
     "date_closed": null
   },
   {
+    "id": "simplify:7d191815-7db6-4de2-b45f-c91f3f346eb9",
+    "company": "Royal Bank of Canada",
+    "role": "GenAI Engineer Co-op",
+    "location": "Toronto, ON",
+    "term": "Summer 2027",
+    "category": "AI & ML",
+    "work_mode": "",
+    "pay": "",
+    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-GenAI-Engineer-Co-op--4-months-_R-0000195701",
+    "source": "simplify",
+    "board": "simplify",
+    "date_posted": "2026-12-20",
+    "date_found": "2026-12-21",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "id": "simplify:a5cb8f45-0faa-41ca-9868-b2fe30f4acf0",
     "company": "iA Financial Group",
     "role": "Investment Data Management and Governance Analyst Student Intern",
@@ -3464,8 +3481,8 @@
     "board": "simplify",
     "date_posted": "2026-10-08",
     "date_found": "2026-12-12",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-21"
   },
   {
     "id": "simplify:78c1a2d7-459a-4ed3-b63e-c695de70a218",

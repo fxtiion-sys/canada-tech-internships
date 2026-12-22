@@ -23,13 +23,14 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 ## Internships
 
 <!-- TABLE_START -->
-**223 open** · 32 closed in the last 30 days · updated December 21, 2026
+**223 open** · 33 closed in the last 30 days · updated December 21, 2026
 
 💻 Software 103 · 🧪 QA 0 · 📊 Data 47 · ☁️ Cloud/IT 2 · 📋 Biz Systems 3 · 🤖 AI/ML 68
 
 | Company | Role | Type | Location | Posted | Term | Mode | Pay | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | :---: |
 | Keyera | Leak Detection Co-op | 🤖 AI/ML | Calgary, AB | Dec 20 | — | — | — | [Apply](https://keyera.wd10.myworkdayjobs.com/Keyera_Careers/job/Calgary-Suncor-Building/Leak-Detection-Co-op_JR3018) |
+| Royal Bank of Canada | GenAI Engineer Co-op | 🤖 AI/ML | Toronto, ON | Dec 20 | Summer 2027 | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-GenAI-Engineer-Co-op--4-months-_R-0000195701) |
 | iA Financial Group | Investment Data Management and Governance Analyst Student Intern | 📊 Data | Montreal, QC / Québec City, QC | Dec 19 | — | — | — | [Apply](https://ia.wd3.myworkdayjobs.com/Professional/job/Quebec-Quebec/tudiant-e--Analyste--Gestion-et-Gouvernance-de-donnes-d-investissement_JR10028509) |
 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | 💻 Software | Vancouver, BC | Dec 18 | Summer 2027 | — | — | [Apply](https://amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program) |
 | Mirego | Software Developer Intern | 💻 Software | Montreal, QC / Québec City, QC | Dec 18 | Summer 2027 | — | — | [Apply](https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf/apply) |
@@ -208,7 +209,6 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Aptiv | Cloud Software Engineer Intern | 💻 Software | Kanata, Ottawa, ON | Oct 11 | — | — | — | [Apply](https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Cloud-Software-Engineer-Intern_J000704375) |
 | Aptiv | Cloud Engineer Intern | ☁️ Cloud/IT | Kanata, Ottawa, ON | Oct 11 | — | — | — | [Apply](https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Cloud-Engineer-Intern_J000704380) |
 | Tenstorrent | AI Software Intern | 💻 Software | Toronto, ON | Oct 08 | — | — | — | [Apply](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5259347007) |
-| Workday | Machine Learning Engineer Intern | 🤖 AI/ML | Toronto, ON / Vancouver, BC | Oct 08 | Summer 2027 | — | — | [Apply](https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/Canada-BC-Vancouver/Machine-Learning-Engineer-Intern_JR-0110806) |
 | CAE | Data Specialist Intern | 📊 Data | Montreal, QC | Oct 05 | — | — | — | [Apply](https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/Stagiaire---Spcialiste-de-donnes_123901) |
 | Capital One | Data Scientist Intern | 📊 Data | Toronto, ON | Oct 04 | Summer 2027 | — | — | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Scientist---Summer-2027_R1002165-1) |
 | Lyft | Industrialization Engineer Intern (Summer 2027) | 💻 Software | Longueuil | Sep 28 | Summer 2027 | — | — | [Apply](https://app.careerpuck.com/job-board/lyft/job/8817930002?gh_jid=8817930002) |
@@ -276,6 +276,7 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Qualcomm | Automotive Engineering Intern | 💻 Software | Markham, ON | Oct 16 | Summer 2027 | — | — | 🔒 |
 | Moment Energy | Test Engineering Co-op | 🧪 QA | Surrey, BC | Oct 15 | — | — | — | 🔒 |
 | Aptiv | HVP/Cert Engineer Intern | 💻 Software | Kanata, Ottawa, ON | Oct 11 | — | — | — | 🔒 |
+| Workday | Machine Learning Engineer Intern | 🤖 AI/ML | Toronto, ON / Vancouver, BC | Oct 08 | Summer 2027 | — | — | 🔒 |
 | Stripe | Data Analyst, Intern | 📊 Data | Toronto | Oct 01 | — | — | — | 🔒 |
 | Multimatic | Application Engineering Co-op | 💻 Software | East Gwillimbury, ON | Sep 20 | — | — | — | 🔒 |
 | Lyft | Data Engineer Intern (Summer 2027) | 📊 Data | Toronto | Sep 11 | Summer 2027 | — | — | 🔒 |

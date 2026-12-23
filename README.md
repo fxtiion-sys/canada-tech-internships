@@ -23,9 +23,9 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 ## Internships
 
 <!-- TABLE_START -->
-**232 open** · 34 closed in the last 30 days · updated December 22, 2026
+**234 open** · 34 closed in the last 30 days · updated December 23, 2026
 
-💻 Software 105 · 🧪 QA 0 · 📊 Data 50 · ☁️ Cloud/IT 2 · 📋 Biz Systems 3 · 🤖 AI/ML 72
+💻 Software 105 · 🧪 QA 0 · 📊 Data 52 · ☁️ Cloud/IT 2 · 📋 Biz Systems 3 · 🤖 AI/ML 72
 
 | Company | Role | Type | Location | Posted | Term | Mode | Pay | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | :---: |
@@ -33,10 +33,12 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | GVF Group | Junior AgInt Specialist Intern | 🤖 AI/ML | Cambridge, ON | Dec 22 | — | — | — | [Apply](https://gvf.bamboohr.com/careers/251/) |
 | Huawei | Researcher, Digital Agents Intern | 🤖 AI/ML | Montreal, QC / Markham, ON | Dec 22 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-digital-agents-1) |
 | Encepta | Data Architecture Co-op | 📊 Data | Burnaby, BC | Dec 22 | Summer 2027 | — | — | [Apply](https://encepta.bamboohr.com/careers/190/) |
+| Chubb | Summer Intern - Analytics | 📊 Data | Markham, ON | Dec 22 | Summer 2027 | — | — | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746) |
 | Techo-Bloc | Data Management Intern - Operations | 📊 Data | Saint-Hubert, Longueuil, QC | Dec 22 | Summer 2027 | — | — | [Apply](https://jobs.smartrecruiters.com/techo-bloc/744000168564360) |
 | Kepler Communications | Embedded Software Engineering Intern (May 2027) (4 - 12 months) | 💻 Software | Toronto, Ontario | Dec 22 | Summer 2027 · 4–12 mo | Hybrid | — | [Apply](https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7) |
 | Royal Bank of Canada | Financial Crimes Reporting Intern | 🤖 AI/ML | Toronto, ON | Dec 21 | Summer 2027 | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027---GRM--Financial-Crimes-Reporting-Intern--4-months-_R-0000195925-1) |
 | Sun Life | Data Analyst Intern | 📊 Data | Montreal, QC / Toronto, ON +1 more | Dec 21 | Summer 2027 | — | — | [Apply](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313) |
+| Rio Tinto | Data Engineer Intern | 📊 Data | Montreal, QC / Labrador City, NL +1 more | Dec 21 | Summer 2027 | — | — | [Apply](https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Labrador-City/Intern-Data_R73056) |
 | Royal Bank of Canada | Data Analyst Co-op - AI Analytics, Automation | 🤖 AI/ML | Toronto, ON | Dec 21 | Summer 2027 | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Data-Analyst-Treasury-Data--AI-Analytics--and-Automation--8-Months-_R-0000195931) |
 | Keyera | Leak Detection Co-op | 🤖 AI/ML | Calgary, AB | Dec 20 | — | — | — | [Apply](https://keyera.wd10.myworkdayjobs.com/Keyera_Careers/job/Calgary-Suncor-Building/Leak-Detection-Co-op_JR3018) |
 | Royal Bank of Canada | GenAI Engineer Co-op | 🤖 AI/ML | Toronto, ON | Dec 20 | Summer 2027 | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-GenAI-Engineer-Co-op--4-months-_R-0000195701) |

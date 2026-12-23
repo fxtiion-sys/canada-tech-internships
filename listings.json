@@ -68,6 +68,23 @@
     "date_closed": null
   },
   {
+    "id": "simplify:2f69dbba-b8cc-452e-aff5-5b9d0857d3cc",
+    "company": "Chubb",
+    "role": "Summer Intern - Analytics",
+    "location": "Markham, ON",
+    "term": "Summer 2027",
+    "category": "Data & Databases",
+    "work_mode": "",
+    "pay": "",
+    "url": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746",
+    "source": "simplify",
+    "board": "simplify",
+    "date_posted": "2026-12-22",
+    "date_found": "2026-12-23",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "id": "simplify:2b9356fc-646a-46f2-adb4-902f5fcdd4dd",
     "company": "Techo-Bloc",
     "role": "Data Management Intern - Operations",
@@ -132,6 +149,23 @@
     "board": "simplify",
     "date_posted": "2026-12-21",
     "date_found": "2026-12-22",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "id": "simplify:7befe349-be7c-4b78-b42d-f6d92a0f8b03",
+    "company": "Rio Tinto",
+    "role": "Data Engineer Intern",
+    "location": "Montreal, QC / Labrador City, NL +1 more",
+    "term": "Summer 2027",
+    "category": "Data & Databases",
+    "work_mode": "",
+    "pay": "",
+    "url": "https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Labrador-City/Intern-Data_R73056",
+    "source": "simplify",
+    "board": "simplify",
+    "date_posted": "2026-12-21",
+    "date_found": "2026-12-23",
     "status": "open",
     "date_closed": null
   },

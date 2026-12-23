@@ -1,5 +1,56 @@
 [
   {
+    "id": "lever:kepler:d1c514de-bfb2-463b-a87d-f110ba3a8f25",
+    "company": "Kepler Communications",
+    "role": "Systems Verification and Validation Intern (May 2027) (8-16 months)",
+    "location": "Toronto, Ontario",
+    "term": "Summer 2027 · 8–16 mo",
+    "category": "Software Development",
+    "work_mode": "Hybrid",
+    "pay": "",
+    "url": "https://jobs.lever.co/kepler/d1c514de-bfb2-463b-a87d-f110ba3a8f25",
+    "source": "lever",
+    "board": "lever:kepler",
+    "date_posted": "2026-12-23",
+    "date_found": "2026-12-23",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "id": "lever:kepler:0cfe3ce0-5f42-4e77-9c3f-c51146628307",
+    "company": "Kepler Communications",
+    "role": "Guidance, Navigation and Control (GNC) Software Intern (May 2027) (8 months)",
+    "location": "Toronto, Ontario",
+    "term": "Summer 2027 · 8 mo",
+    "category": "Software Development",
+    "work_mode": "Hybrid",
+    "pay": "",
+    "url": "https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307",
+    "source": "lever",
+    "board": "lever:kepler",
+    "date_posted": "2026-12-23",
+    "date_found": "2026-12-23",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "id": "simplify:f317928d-d840-4656-9f49-bd05e31ea766",
+    "company": "BDO Canada",
+    "role": "Technical Consulting Co-op Intern - Multiple Teams",
+    "location": "Toronto, ON / Calgary, AB +4 more",
+    "term": "Summer 2027",
+    "category": "Software Development",
+    "work_mode": "",
+    "pay": "",
+    "url": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558",
+    "source": "simplify",
+    "board": "simplify",
+    "date_posted": "2026-12-22",
+    "date_found": "2026-12-23",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "id": "simplify:efa310c9-f5e3-4e23-ab15-3e031a0fcee5",
     "company": "Rally Assets",
     "role": "Impact Analyst Intern - Two positions available",
@@ -115,8 +166,8 @@
     "board": "lever:kepler",
     "date_posted": "2026-12-22",
     "date_found": "2026-12-22",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-23"
   },
   {
     "id": "simplify:f758614c-4783-462e-8ab8-b2cebc71ab0a",
@@ -1492,8 +1543,8 @@
     "board": "simplify",
     "date_posted": "2026-12-10",
     "date_found": "2026-12-12",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-23"
   },
   {
     "id": "simplify:3d64cb59-0624-49e2-ab52-7465a4f170ca",
@@ -1832,8 +1883,8 @@
     "board": "lever:kepler",
     "date_posted": "2026-12-09",
     "date_found": "2026-12-23",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-23"
   },
   {
     "id": "simplify:b4b127c6-573a-4f6b-9e57-cedf81bdf037",
@@ -3549,8 +3600,8 @@
     "board": "simplify",
     "date_posted": "2026-10-14",
     "date_found": "2026-12-12",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-23"
   },
   {
     "id": "simplify:9980bf28-c8da-43cc-990a-cf5e2fb55015",

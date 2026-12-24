@@ -1,5 +1,39 @@
 [
   {
+    "id": "simplify:b119a47d-d09f-4e50-9650-346a0f33942e",
+    "company": "Connor, Clark & Lunn Financial Group",
+    "role": "Investment Data Architecture Intern",
+    "location": "Vancouver, BC",
+    "term": "Summer 2027",
+    "category": "Data & Databases",
+    "work_mode": "",
+    "pay": "",
+    "url": "https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4566507009",
+    "source": "simplify",
+    "board": "simplify",
+    "date_posted": "2026-12-23",
+    "date_found": "2026-12-23",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "id": "simplify:5036a563-6b1e-46f2-bcb2-441614c14a83",
+    "company": "Kepler Communications",
+    "role": "Guidance, Navigation and Control Software Intern",
+    "location": "Toronto, ON",
+    "term": "Summer 2027",
+    "category": "Software Development",
+    "work_mode": "",
+    "pay": "",
+    "url": "https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307/apply",
+    "source": "simplify",
+    "board": "simplify",
+    "date_posted": "2026-12-23",
+    "date_found": "2026-12-23",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "id": "lever:kepler:d1c514de-bfb2-463b-a87d-f110ba3a8f25",
     "company": "Kepler Communications",
     "role": "Systems Verification and Validation Intern (May 2027) (8-16 months)",
@@ -3277,8 +3311,8 @@
     "board": "simplify",
     "date_posted": "2026-10-22",
     "date_found": "2026-12-12",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-23"
   },
   {
     "id": "ashby:rivianvw.tech:eebfb0d2-b4d7-407b-941e-51f53f5412ec",

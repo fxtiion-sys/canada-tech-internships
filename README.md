@@ -23,12 +23,14 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 ## Internships
 
 <!-- TABLE_START -->
-**231 open** · 41 closed in the last 30 days · updated December 23, 2026
+**232 open** · 42 closed in the last 30 days · updated December 23, 2026
 
-💻 Software 103 · 🧪 QA 0 · 📊 Data 52 · ☁️ Cloud/IT 2 · 📋 Biz Systems 3 · 🤖 AI/ML 71
+💻 Software 104 · 🧪 QA 0 · 📊 Data 53 · ☁️ Cloud/IT 2 · 📋 Biz Systems 3 · 🤖 AI/ML 70
 
 | Company | Role | Type | Location | Posted | Term | Mode | Pay | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | :---: |
+| Connor, Clark & Lunn Financial Group | Investment Data Architecture Intern | 📊 Data | Vancouver, BC | Dec 23 | Summer 2027 | — | — | [Apply](https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4566507009) |
+| Kepler Communications | Guidance, Navigation and Control Software Intern | 💻 Software | Toronto, ON | Dec 23 | Summer 2027 | — | — | [Apply](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307/apply) |
 | Kepler Communications | Systems Verification and Validation Intern (May 2027) (8-16 months) | 💻 Software | Toronto, Ontario | Dec 23 | Summer 2027 · 8–16 mo | Hybrid | — | [Apply](https://jobs.lever.co/kepler/d1c514de-bfb2-463b-a87d-f110ba3a8f25) |
 | Kepler Communications | Guidance, Navigation and Control (GNC) Software Intern (May 2027) (8 months) | 💻 Software | Toronto, Ontario | Dec 23 | Summer 2027 · 8 mo | Hybrid | — | [Apply](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307) |
 | BDO Canada | Technical Consulting Co-op Intern - Multiple Teams | 💻 Software | Toronto, ON / Calgary, AB +4 more | Dec 22 | Summer 2027 | — | — | [Apply](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558) |
@@ -197,7 +199,6 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Aptiv | Engineering Intern | 💻 Software | Kanata, Ottawa, ON | Oct 22 | — | — | — | [Apply](https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Engineering-Intern_J000704367) |
 | Rivian and Volkswagen Group Technologies | Software Engineer Intern - Embedded Platforms | 💻 Software | Vancouver, BC | Oct 22 | — | — | — | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/c6ae5fc4-ac16-450c-ac07-3efd6f0411a1/application?embed=true) |
 | Veeda AI | Software Engineering Intern | 💻 Software | Toronto, ON | Oct 22 | — | — | — | [Apply](https://jobs.ashbyhq.com/veeda-ai/84dfad5c-d790-4c4a-9411-40b676b1abbb/application?embed=true) |
-| Qualcomm | Applied AI Engineering Intern - Hardware Systems | 🤖 AI/ML | Vancouver, BC | Oct 22 | Summer 2027 | — | — | [Apply](https://qualcomm.eightfold.ai/careers/job/446721678733) |
 | Rivian and Volkswagen Group Technologies | Software Engineering Intern - Connected Systems (May - December 2027) | 💻 Software | Vancouver, British Columbia | Oct 22 | — | Hybrid | CA$30.00 – CA$33.75 per hour • Eligible for housing stipend | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/eebfb0d2-b4d7-407b-941e-51f53f5412ec) |
 | Rivian and Volkswagen Group Technologies | Electromechanical Design Engineering Intern (May - December 2027) | 💻 Software | Vancouver, British Columbia | Oct 22 | — | Hybrid | CA$30.00 – CA$33.75 per hour • Eligible for housing stipend | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/d7645387-e536-453b-9b15-61f071a8135b) |
 | Rivian and Volkswagen Group Technologies | Software Engineering Intern - Embedded Platforms (May - December 2027) | 💻 Software | Vancouver, British Columbia | Oct 22 | — | Hybrid | CA$30.00 – CA$33.75 per hour • Eligible for housing stipend | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/c6ae5fc4-ac16-450c-ac07-3efd6f0411a1) |
@@ -284,6 +285,7 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Canadian Solar | Data Engineer Intern | 📊 Data | Kitchener, ON | Nov 18 | — | — | — | 🔒 |
 | SSI | Software Developer Co-op | 💻 Software | Victoria, BC | Nov 18 | — | — | — | 🔒 |
 | Qualcomm | AI and DSP Applications Engineer Intern | 💻 Software | Markham, ON | Oct 22 | Summer 2027 | — | — | 🔒 |
+| Qualcomm | Applied AI Engineering Intern - Hardware Systems | 🤖 AI/ML | Vancouver, BC | Oct 22 | Summer 2027 | — | — | 🔒 |
 | Aptiv | Linux Intern | 💻 Software | Kanata, Ottawa, ON | Oct 21 | — | — | — | 🔒 |
 | Aptiv | Linux Engineer Intern | 💻 Software | Kanata, Ottawa, ON | Oct 21 | — | — | — | 🔒 |
 | Citco | Software Engineer Intern | 💻 Software | Toronto, ON | Oct 19 | — | — | — | 🔒 |

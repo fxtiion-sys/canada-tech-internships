@@ -23,9 +23,9 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 ## Internships
 
 <!-- TABLE_START -->
-**230 open** · 44 closed in the last 30 days · updated December 24, 2026
+**229 open** · 45 closed in the last 30 days · updated December 24, 2026
 
-💻 Software 104 · 🧪 QA 0 · 📊 Data 53 · ☁️ Cloud/IT 2 · 📋 Biz Systems 3 · 🤖 AI/ML 68
+💻 Software 104 · 🧪 QA 0 · 📊 Data 53 · ☁️ Cloud/IT 2 · 📋 Biz Systems 3 · 🤖 AI/ML 67
 
 | Company | Role | Type | Location | Posted | Term | Mode | Pay | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | :---: |
@@ -258,7 +258,6 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Huawei | LLM Researcher Intern - Agentic AI - RL | 🤖 AI/ML | Markham, ON | May 08 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-llms-agentic-ai-and-rl) |
 | Huawei | Physical AI Researcher Intern | 🤖 AI/ML | Markham, ON | May 08 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai) |
 | Huawei | Engineer-Mobile AI Co-op | 💻 Software | Markham, ON | May 08 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/co-op-engineer-mobile-ai) |
-| Huawei | Intern Researcher - AI Foundation Model Training | 🤖 AI/ML | Markham, ON | Apr 28 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-ai-foundation-model-training) |
 | Kepler Communications | Embedded Software Engineering Intern (May 2027) (4 - 12 months) | 💻 Software | Toronto, Ontario | Dec 22 | Summer 2027 · 4–12 mo | Hybrid | — | 🔒 |
 | FanDuel | Research & Insights Co-op | 🤖 AI/ML | Toronto, ON | Dec 16 | Summer 2027 | — | — | 🔒 |
 | Synopsys | AI Engineering Intern | 🤖 AI/ML | Mississauga, ON | Dec 16 | Summer 2027 | — | — | 🔒 |
@@ -303,6 +302,7 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | John Deere | Application Engineering Intern - JDPS Application Engineering - Product Engineering | 💻 Software | Waterloo, IA | Sep 02 | — | — | — | 🔒 |
 | Atlassian | Software Engineer Intern | 💻 Software | Burnaby, BC / Vancouver, BC +1 more | Sep 02 | Summer 2027 / Fall 2027 | — | — | 🔒 |
 | Trane Technologies | AI Intern - AI Product Management - AI Controls Integration | 💻 Software | Montreal, QC | Sep 01 | Summer 2027 | — | — | 🔒 |
+| Huawei | Intern Researcher - AI Foundation Model Training | 🤖 AI/ML | Markham, ON | Apr 28 | — | — | — | 🔒 |
 
 <!-- TABLE_END -->
 

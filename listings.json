@@ -4654,7 +4654,7 @@
     "board": "simplify",
     "date_posted": "2026-04-28",
     "date_found": "2026-12-12",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-24"
   }
 ]

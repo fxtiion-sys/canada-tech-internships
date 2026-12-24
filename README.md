@@ -23,9 +23,9 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 ## Internships
 
 <!-- TABLE_START -->
-**232 open** · 42 closed in the last 30 days · updated December 23, 2026
+**230 open** · 44 closed in the last 30 days · updated December 24, 2026
 
-💻 Software 104 · 🧪 QA 0 · 📊 Data 53 · ☁️ Cloud/IT 2 · 📋 Biz Systems 3 · 🤖 AI/ML 70
+💻 Software 104 · 🧪 QA 0 · 📊 Data 53 · ☁️ Cloud/IT 2 · 📋 Biz Systems 3 · 🤖 AI/ML 68
 
 | Company | Role | Type | Location | Posted | Term | Mode | Pay | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | :---: |
@@ -55,7 +55,6 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Clarius Mobile Health | Software Development Co-op | 💻 Software | Vancouver, BC | Dec 17 | — | — | — | [Apply](https://www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578) |
 | HUB | Student Programmer Analyst Intern | 💻 Software | Edmonton, AB | Dec 16 | — | — | — | [Apply](https://hubinternational.wd1.myworkdayjobs.com/en-US/HUBInternational/job/Edmonton-AB/Student-Programmer-Analyst_R0040105) |
 | Royal Bank of Canada | AI & Data Scientist Intern | 🤖 AI/ML | Toronto, ON | Dec 16 | Summer 2027 | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718) |
-| Synopsys | AI Engineering Intern | 🤖 AI/ML | Mississauga, ON | Dec 16 | Summer 2027 | — | — | [Apply](https://synopsys.avature.net/careers/JobDetail/20043) |
 | Kepler Communications | RF Engineering Intern (May 2027) (8-16 months) | 💻 Software | Toronto, Ontario | Dec 16 | Summer 2027 · 8–16 mo | Hybrid | — | [Apply](https://jobs.lever.co/kepler/ec6697a7-745e-4ed0-90cc-4a812ef50f31) |
 | Superhuman | Machine Learning Research Intern | 🤖 AI/ML | Hub - Toronto | Dec 16 | — | Hybrid | $55 – $72 per hour • Multiple Ranges | [Apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81) |
 | Royal Bank of Canada | Data Analyst Intern | 📊 Data | Toronto, ON | Dec 15 | Summer 2027 | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027--PH-N--Summer-Data-Analyst--8-months-_R-0000195115) |
@@ -143,7 +142,6 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Klick | Associate Analyst Intern | 📊 Data | Toronto, ON | Dec 01 | Summer 2027 | — | — | [Apply](https://jobs.smartrecruiters.com/Klick1/744000164670459) |
 | NVIDIA | Software Engineer Intern - AI Inference Systems | 💻 Software | Canada / Remote in | Dec 01 | Summer 2027 | Remote | — | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447) |
 | Klick | Associate Data Solutions Consultant Intern | 📊 Data | Toronto, ON | Dec 01 | Summer 2027 | — | — | [Apply](https://jobs.smartrecruiters.com/Klick1/744000164669430) |
-| Wayve | Intern, Spatial AI | 🤖 AI/ML | Vancouver | Dec 01 | — | Hybrid | CA$190K | [Apply](https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d) |
 | NVIDIA | Deep Learning Software Engineer Intern | 💻 Software | Toronto, ON / Canada +1 more | Nov 30 | Summer 2027 | Remote | — | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1) |
 | Qualcomm | Embedded Software Engineering Intern - Interim Engineering Intern - Systems | 💻 Software | Markham, ON | Nov 30 | Summer 2027 | — | — | [Apply](https://qualcomm.eightfold.ai/careers/job/446722433802) |
 | Bruce Power | Data Analytics Development Student Intern | 📊 Data | Ontario | Nov 30 | — | — | — | [Apply](https://brucepower.wd3.myworkdayjobs.com/BrucePower/job/Bruce-Power/Data-Analytics-Development-Student_10014343) |
@@ -263,6 +261,7 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Huawei | Intern Researcher - AI Foundation Model Training | 🤖 AI/ML | Markham, ON | Apr 28 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-ai-foundation-model-training) |
 | Kepler Communications | Embedded Software Engineering Intern (May 2027) (4 - 12 months) | 💻 Software | Toronto, Ontario | Dec 22 | Summer 2027 · 4–12 mo | Hybrid | — | 🔒 |
 | FanDuel | Research & Insights Co-op | 🤖 AI/ML | Toronto, ON | Dec 16 | Summer 2027 | — | — | 🔒 |
+| Synopsys | AI Engineering Intern | 🤖 AI/ML | Mississauga, ON | Dec 16 | Summer 2027 | — | — | 🔒 |
 | Celestica | Supply Chain Management Data Analyst Intern | 📊 Data | Toronto, ON | Dec 14 | Summer 2027 | — | — | 🔒 |
 | Rockwell Automation | Robotics Research Co-op - Physical AI | 🤖 AI/ML | Waterloo, ON | Dec 13 | Summer 2027 | — | — | 🔒 |
 | Mastercard | Software Engineer Intern | 💻 Software | Vancouver, BC | Dec 13 | Summer 2027 | — | — | 🔒 |
@@ -279,6 +278,7 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Royal Bank of Canada | Technology & Operations Intern | 🤖 AI/ML | Toronto, ON / Halifax Regional Municipality, NS | Dec 09 | Summer 2027 | — | — | 🔒 |
 | Kepler Communications | Flight Software Engineering Intern (May 2027) (4 months) | 💻 Software | Toronto, Ontario | Dec 09 | Summer 2027 · 4 mo | Hybrid | — | 🔒 |
 | Manulife Financial | Business Intelligence Analyst Co-op | 📊 Data | Waterloo, ON | Dec 02 | — | — | — | 🔒 |
+| Wayve | Intern, Spatial AI | 🤖 AI/ML | Vancouver | Dec 01 | — | Hybrid | CA$190K | 🔒 |
 | NVIDIA | Finance AI Engineer Intern | 🤖 AI/ML | Canada | Nov 24 | Summer 2027 | — | — | 🔒 |
 | Method | Engineering Resident Intern | 💻 Software | Remote in | Nov 20 | — | Remote | — | 🔒 |
 | Dometic | Product Designer Co-op - Software | 💻 Software | Vancouver, BC | Nov 20 | — | — | — | 🔒 |

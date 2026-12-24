@@ -489,8 +489,8 @@
     "board": "simplify",
     "date_posted": "2026-12-16",
     "date_found": "2026-12-16",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-24"
   },
   {
     "id": "lever:kepler:ec6697a7-745e-4ed0-90cc-4a812ef50f31",
@@ -2257,8 +2257,8 @@
     "board": "ashby:wayve",
     "date_posted": "2026-12-01",
     "date_found": "2026-12-13",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-24"
   },
   {
     "id": "simplify:c3c4633b-4ed0-4909-b215-f1f701843bcf",

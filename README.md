@@ -23,21 +23,30 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 ## Internships
 
 <!-- TABLE_START -->
-**241 open** · 45 closed in the last 30 days · updated December 25, 2026
+**248 open** · 47 closed in the last 30 days · updated December 25, 2026
 
-💻 Software 110 · 🧪 QA 0 · 📊 Data 55 · ☁️ Cloud/IT 3 · 📋 Biz Systems 3 · 🤖 AI/ML 70
+💻 Software 113 · 🧪 QA 0 · 📊 Data 57 · ☁️ Cloud/IT 3 · 📋 Biz Systems 3 · 🤖 AI/ML 72
 
 | Company | Role | Type | Location | Posted | Term | Mode | Pay | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | :---: |
+| Deloitte | Technology and Transformation Intern - AI and Data, Data Modernization and Migration | 🤖 AI/ML | Montreal, QC | Dec 25 | Summer 2027 | — | — | [Apply](https://careers.deloitte.ca/job/Montr%C3%A9al,-QC-Tech-et-Transformation-IA-et-Donn%C3%A9es-Modernisation-et-migration-des-donn%C3%A9es-Stage-2027-Montr%C3%A9al-QC-H3B-4T9/1458191400/?ats=successfactors) |
 | IBM | Federal Software Engineer Intern - Software Engineering | 💻 Software | Ottawa, ON | Dec 25 | Summer 2027 | — | — | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148558) |
+| Autodesk | Software Developer Intern - Time Tracking | 💻 Software | Montreal, QC | Dec 25 | Summer 2027 | — | — | [Apply](https://autodesk.eightfold.ai/careers/job/1443154567435) |
 | IBM | Intern Applied AI Specialist - Cloud Full Stack Development | 💻 Software | Bedford, NS | Dec 25 | Summer 2027 | — | — | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=146960) |
 | IBM | AI & Automation Data Scientist Intern | 🤖 AI/ML | Toronto, ON | Dec 25 | Summer 2027 | — | — | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149509) |
+| Autodesk | Software Developer Intern | 💻 Software | Toronto, ON | Dec 25 | Summer 2027 | — | — | [Apply](https://autodesk.eightfold.ai/careers/job/1443153772173) |
 | IBM | Application Developer Intern - Contact Centre Solutions | 💻 Software | Bedford, NS | Dec 25 | Summer 2027 | — | — | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149354) |
+| Autodesk | Cloud Developer Intern - Time Tracking | 💻 Software | Montreal, QC | Dec 25 | Summer 2027 | — | — | [Apply](https://autodesk.eightfold.ai/careers/job/1443154510155) |
 | Township of Springwater | Student – Information Technology/GIS Intern | ☁️ Cloud/IT | Minesing, ON | Dec 25 | Summer 2027 | — | — | [Apply](https://recruiting.ultipro.ca/COR5005CTOS/JobBoard/0978b5bd-56c3-4da2-b794-f846e3f339a3/OpportunityDetail?opportunityId=319d0e0f-6ca8-4703-b4fb-0eae8917a4ad) |
+| Deloitte | Software Engineer Intern - Innovation CoE | 💻 Software | Toronto, ON | Dec 25 | — | — | — | [Apply](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Software-Engineering,-Innovation-CoE-2027-Toronto-ON-M5H-0A9/1457581600/?ats=successfactors) |
+| Deloitte | Analyst Intern - Analytic Insights | 📊 Data | Toronto, ON | Dec 25 | Summer 2027 | — | — | [Apply](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Analytic-Insights-Summer-2027-Toronto-ON-M5H-0A9/1457358100/?ats=successfactors) |
+| Deloitte | Analyst Intern - Regulatory & Compliance Data & Technology Enablement | 📊 Data | Toronto, ON | Dec 25 | Summer 2027 | — | — | [Apply](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Regulatory-&-Compliance-Data-&-Technology-Enablement-Summer-2027-Toronto-ON-M5H-0A9/1461029100/?ats=successfactors) |
 | IBM | Data Services Consultant Intern | 📊 Data | Toronto, ON | Dec 25 | Summer 2027 | — | — | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148574) |
+| Deloitte | Praticien en ingénierie Intern - Eai&D, Ingénierie | 💻 Software | Montreal, QC / Toronto, ON | Dec 25 | Summer 2027 | — | — | [Apply](https://careers.deloitte.ca/job/Montr%C3%A9al,-QC-Technologie-et-Transformation-EAI&D-Ing%C3%A9nierie-Stage-2027-QC-H3B-4T9/1460588000/?ats=successfactors) |
 | IBM | Application Modernization Developer Intern | 💻 Software | Montreal, QC / Toronto, ON | Dec 25 | Summer 2027 | — | — | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148769) |
 | IBM | Microsoft Agentic AI Engineer Intern | 🤖 AI/ML | Toronto, ON | Dec 25 | Summer 2027 | — | — | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148595) |
 | Ipsos | Research Analyst Co-op - Channel Performance | 📊 Data | Toronto, ON | Dec 25 | — | — | — | [Apply](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10335) |
+| Deloitte | Tech & Transformation Intern - AI & Data-Data Modernization & Migration | 🤖 AI/ML | Montreal, QC | Dec 25 | Summer 2027 | — | — | [Apply](https://careers.deloitte.ca/job/Montreal,-QC-Tech-&-Transformation-AI-&-Data-Data-Modernization-&-Migration-Internship-2027-Montreal-QC-H3B-4T9/1458191300/?ats=successfactors) |
 | Co-operators | Full-Stack Developer Co-op | 💻 Software | Kitchener, ON | Dec 25 | — | — | — | [Apply](https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=51db86b9-3b5d-429b-be8e-5c87dc1af94e) |
 | IBM | Customer Experience Developer Intern | 💻 Software | Toronto, ON | Dec 25 | Summer 2027 | — | — | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149047) |
 | Type One Energy | Computational Physicist Intern | 🤖 AI/ML | Vancouver, BC | Dec 24 | Summer 2027 | — | — | [Apply](https://ats.rippling.com/type-one-energy-group/jobs/ac9de477-1d3e-4581-85cb-6b8188da7554) |
@@ -215,9 +224,7 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Rivian and Volkswagen Group Technologies | Software Engineering Intern - Applications, Infotainment & Mobile (May - December 2027) | 💻 Software | Vancouver, British Columbia / Toronto, Ontario | Oct 22 | — | Hybrid | CA$30.00 – CA$33.75 per hour • Multiple Ranges | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/b142f138-e300-4e84-8aa5-50ed506d288b) |
 | Rivian and Volkswagen Group Technologies | Software Engineering Intern - Vehicle Controls (May - December 2027) | 💻 Software | Vancouver, British Columbia | Oct 22 | — | Hybrid | CA$30.00 – CA$33.75 per hour • Eligible for housing stipend | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/a4e49f0a-7e3c-40b1-95a1-28fd907526d0) |
 | Hewlett Packard Enterprise | Software Development Intern - AI-Assisted Development | 💻 Software | Saint-Laurent, Montreal, QC | Oct 20 | Summer 2027 | — | — | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/St-Laurent-Quebec-Canada/Software-Development-Intern--AI-Assisted-Development--Summer-2027------Stagiaire-en-dveloppement-de--logiciel--dveloppement-assist-par-l-IA--t-2027-_1214294-1) |
-| Eclipse Automation | Automation Service Solutions Co-op | 💻 Software | Cambridge, ON | Oct 20 | — | — | — | [Apply](https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4220) |
 | Steel | Software Engineer Intern | 💻 Software | Toronto, ON | Oct 20 | Summer 2027 | — | — | [Apply](https://jobs.ashbyhq.com/steel/5fbdbebf-ddb2-4264-a941-3ab6d475208c/application?embed=true) |
-| Eclipse Automation | Software Design Co-op - Nuclear | 💻 Software | Cambridge, ON | Oct 17 | — | — | — | [Apply](https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4199) |
 | Waabi | Safety Methodologies Intern Co-op | 🤖 AI/ML | Toronto, ON | Oct 16 | Summer 2027 | — | — | [Apply](https://jobs.lever.co/waabi/480d9d41-33d0-429a-8883-7f9ec305a30f/apply) |
 | Capital de Recherche Tower | Machine Learning Intern | 🤖 AI/ML | Montreal, QC | Oct 15 | — | — | — | [Apply](https://www.tower-research.ca/postes-vacants/?gh_jid=8286965) |
 | Tower Research Capital | Machine Learning Intern | 🤖 AI/ML | Montreal, QC | Oct 15 | — | — | — | [Apply](https://www.tower-research.com/open-positions/?gh_jid=7077280) |
@@ -300,7 +307,9 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Aptiv | Linux Intern | 💻 Software | Kanata, Ottawa, ON | Oct 21 | — | — | — | 🔒 |
 | Aptiv | Linux Engineer Intern | 💻 Software | Kanata, Ottawa, ON | Oct 21 | — | — | — | 🔒 |
 | Eclipse Automation | Software Developer Co-op | 💻 Software | Cambridge, ON | Oct 20 | — | — | — | 🔒 |
+| Eclipse Automation | Automation Service Solutions Co-op | 💻 Software | Cambridge, ON | Oct 20 | — | — | — | 🔒 |
 | Citco | Software Engineer Intern | 💻 Software | Toronto, ON | Oct 19 | — | — | — | 🔒 |
+| Eclipse Automation | Software Design Co-op - Nuclear | 💻 Software | Cambridge, ON | Oct 17 | — | — | — | 🔒 |
 | Qualcomm | Automotive Engineering Intern | 💻 Software | Markham, ON | Oct 16 | Summer 2027 | — | — | 🔒 |
 | Moment Energy | Test Engineering Co-op | 🧪 QA | Surrey, BC | Oct 15 | — | — | — | 🔒 |
 | Huawei | Researcher Intern | 🤖 AI/ML | Montreal, QC / Ottawa, ON | Oct 14 | — | — | — | 🔒 |

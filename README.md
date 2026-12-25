@@ -23,12 +23,13 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 ## Internships
 
 <!-- TABLE_START -->
-**230 open** · 44 closed in the last 30 days · updated December 24, 2026
+**231 open** · 44 closed in the last 30 days · updated December 24, 2026
 
-💻 Software 105 · 🧪 QA 0 · 📊 Data 53 · ☁️ Cloud/IT 2 · 📋 Biz Systems 3 · 🤖 AI/ML 67
+💻 Software 105 · 🧪 QA 0 · 📊 Data 53 · ☁️ Cloud/IT 2 · 📋 Biz Systems 3 · 🤖 AI/ML 68
 
 | Company | Role | Type | Location | Posted | Term | Mode | Pay | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | :---: |
+| Type One Energy | Computational Physicist Intern | 🤖 AI/ML | Vancouver, BC | Dec 24 | Summer 2027 | — | — | [Apply](https://ats.rippling.com/type-one-energy-group/jobs/ac9de477-1d3e-4581-85cb-6b8188da7554) |
 | Connor, Clark & Lunn Financial Group | Investment Data Architecture Intern | 📊 Data | Vancouver, BC | Dec 23 | Summer 2027 | — | — | [Apply](https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4566507009) |
 | Kepler Communications | Guidance, Navigation and Control Software Intern | 💻 Software | Toronto, ON | Dec 23 | Summer 2027 | — | — | [Apply](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307/apply) |
 | Kepler Communications | Systems Verification and Validation Intern (May 2027) (8-16 months) | 💻 Software | Toronto, Ontario | Dec 23 | Summer 2027 · 8–16 mo | Hybrid | — | [Apply](https://jobs.lever.co/kepler/d1c514de-bfb2-463b-a87d-f110ba3a8f25) |

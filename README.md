@@ -23,12 +23,23 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 ## Internships
 
 <!-- TABLE_START -->
-**231 open** · 44 closed in the last 30 days · updated December 24, 2026
+**241 open** · 45 closed in the last 30 days · updated December 25, 2026
 
-💻 Software 105 · 🧪 QA 0 · 📊 Data 53 · ☁️ Cloud/IT 2 · 📋 Biz Systems 3 · 🤖 AI/ML 68
+💻 Software 110 · 🧪 QA 0 · 📊 Data 55 · ☁️ Cloud/IT 3 · 📋 Biz Systems 3 · 🤖 AI/ML 70
 
 | Company | Role | Type | Location | Posted | Term | Mode | Pay | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | :---: |
+| IBM | Federal Software Engineer Intern - Software Engineering | 💻 Software | Ottawa, ON | Dec 25 | Summer 2027 | — | — | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148558) |
+| IBM | Intern Applied AI Specialist - Cloud Full Stack Development | 💻 Software | Bedford, NS | Dec 25 | Summer 2027 | — | — | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=146960) |
+| IBM | AI & Automation Data Scientist Intern | 🤖 AI/ML | Toronto, ON | Dec 25 | Summer 2027 | — | — | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149509) |
+| IBM | Application Developer Intern - Contact Centre Solutions | 💻 Software | Bedford, NS | Dec 25 | Summer 2027 | — | — | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149354) |
+| Township of Springwater | Student – Information Technology/GIS Intern | ☁️ Cloud/IT | Minesing, ON | Dec 25 | Summer 2027 | — | — | [Apply](https://recruiting.ultipro.ca/COR5005CTOS/JobBoard/0978b5bd-56c3-4da2-b794-f846e3f339a3/OpportunityDetail?opportunityId=319d0e0f-6ca8-4703-b4fb-0eae8917a4ad) |
+| IBM | Data Services Consultant Intern | 📊 Data | Toronto, ON | Dec 25 | Summer 2027 | — | — | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148574) |
+| IBM | Application Modernization Developer Intern | 💻 Software | Montreal, QC / Toronto, ON | Dec 25 | Summer 2027 | — | — | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148769) |
+| IBM | Microsoft Agentic AI Engineer Intern | 🤖 AI/ML | Toronto, ON | Dec 25 | Summer 2027 | — | — | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148595) |
+| Ipsos | Research Analyst Co-op - Channel Performance | 📊 Data | Toronto, ON | Dec 25 | — | — | — | [Apply](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10335) |
+| Co-operators | Full-Stack Developer Co-op | 💻 Software | Kitchener, ON | Dec 25 | — | — | — | [Apply](https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=51db86b9-3b5d-429b-be8e-5c87dc1af94e) |
+| IBM | Customer Experience Developer Intern | 💻 Software | Toronto, ON | Dec 25 | Summer 2027 | — | — | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149047) |
 | Type One Energy | Computational Physicist Intern | 🤖 AI/ML | Vancouver, BC | Dec 24 | Summer 2027 | — | — | [Apply](https://ats.rippling.com/type-one-energy-group/jobs/ac9de477-1d3e-4581-85cb-6b8188da7554) |
 | Connor, Clark & Lunn Financial Group | Investment Data Architecture Intern | 📊 Data | Vancouver, BC | Dec 23 | Summer 2027 | — | — | [Apply](https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4566507009) |
 | Kepler Communications | Guidance, Navigation and Control Software Intern | 💻 Software | Toronto, ON | Dec 23 | Summer 2027 | — | — | [Apply](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307/apply) |
@@ -204,7 +215,6 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Rivian and Volkswagen Group Technologies | Software Engineering Intern - Applications, Infotainment & Mobile (May - December 2027) | 💻 Software | Vancouver, British Columbia / Toronto, Ontario | Oct 22 | — | Hybrid | CA$30.00 – CA$33.75 per hour • Multiple Ranges | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/b142f138-e300-4e84-8aa5-50ed506d288b) |
 | Rivian and Volkswagen Group Technologies | Software Engineering Intern - Vehicle Controls (May - December 2027) | 💻 Software | Vancouver, British Columbia | Oct 22 | — | Hybrid | CA$30.00 – CA$33.75 per hour • Eligible for housing stipend | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/a4e49f0a-7e3c-40b1-95a1-28fd907526d0) |
 | Hewlett Packard Enterprise | Software Development Intern - AI-Assisted Development | 💻 Software | Saint-Laurent, Montreal, QC | Oct 20 | Summer 2027 | — | — | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/St-Laurent-Quebec-Canada/Software-Development-Intern--AI-Assisted-Development--Summer-2027------Stagiaire-en-dveloppement-de--logiciel--dveloppement-assist-par-l-IA--t-2027-_1214294-1) |
-| Eclipse Automation | Software Developer Co-op | 💻 Software | Cambridge, ON | Oct 20 | — | — | — | [Apply](https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4225) |
 | Eclipse Automation | Automation Service Solutions Co-op | 💻 Software | Cambridge, ON | Oct 20 | — | — | — | [Apply](https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4220) |
 | Steel | Software Engineer Intern | 💻 Software | Toronto, ON | Oct 20 | Summer 2027 | — | — | [Apply](https://jobs.ashbyhq.com/steel/5fbdbebf-ddb2-4264-a941-3ab6d475208c/application?embed=true) |
 | Eclipse Automation | Software Design Co-op - Nuclear | 💻 Software | Cambridge, ON | Oct 17 | — | — | — | [Apply](https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4199) |
@@ -289,6 +299,7 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Qualcomm | Applied AI Engineering Intern - Hardware Systems | 🤖 AI/ML | Vancouver, BC | Oct 22 | Summer 2027 | — | — | 🔒 |
 | Aptiv | Linux Intern | 💻 Software | Kanata, Ottawa, ON | Oct 21 | — | — | — | 🔒 |
 | Aptiv | Linux Engineer Intern | 💻 Software | Kanata, Ottawa, ON | Oct 21 | — | — | — | 🔒 |
+| Eclipse Automation | Software Developer Co-op | 💻 Software | Cambridge, ON | Oct 20 | — | — | — | 🔒 |
 | Citco | Software Engineer Intern | 💻 Software | Toronto, ON | Oct 19 | — | — | — | 🔒 |
 | Qualcomm | Automotive Engineering Intern | 💻 Software | Markham, ON | Oct 16 | Summer 2027 | — | — | 🔒 |
 | Moment Energy | Test Engineering Co-op | 🧪 QA | Surrey, BC | Oct 15 | — | — | — | 🔒 |

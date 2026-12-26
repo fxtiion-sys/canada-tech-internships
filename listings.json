@@ -238,6 +238,23 @@
     "date_closed": null
   },
   {
+    "id": "simplify:58599130-ff62-4450-89ae-8c90f26136ac",
+    "company": "District Municipality of Muskoka",
+    "role": "Summer Student - 911 Verification Intern - Verification",
+    "location": "Bracebridge, ON",
+    "term": "Summer 2027",
+    "category": "AI & ML",
+    "work_mode": "",
+    "pay": "",
+    "url": "https://recruiting.ultipro.ca/DIS5101MDIM/JobBoard/94fe342c-80bc-4a0d-a1a7-2c820290d10d/OpportunityDetail?opportunityId=c1bd7ca7-1bd6-4cf7-bf62-8c5208993d62",
+    "source": "simplify",
+    "board": "simplify",
+    "date_posted": "2026-12-25",
+    "date_found": "2026-12-25",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "id": "simplify:4e43dc35-a5aa-4e80-b5f5-8b47f6bbd29f",
     "company": "IBM",
     "role": "Application Modernization Developer Intern",
@@ -272,6 +289,23 @@
     "date_closed": null
   },
   {
+    "id": "simplify:2fb79678-872e-4c7c-99e1-ab7d681eff2e",
+    "company": "Municipality of Chatham-Kent",
+    "role": "Student Geographic Information Systems Intern - GIS",
+    "location": "Chatham-Kent, ON",
+    "term": "Summer 2027",
+    "category": "AI & ML",
+    "work_mode": "",
+    "pay": "",
+    "url": "https://recruiting.ultipro.ca/cor5101comch/JobBoard/99e5515b-9ffb-4d3b-a84e-95f953a5c0f2/OpportunityDetail?opportunityId=b3f7e1e1-ecb3-43cc-888f-e745381ea32d",
+    "source": "simplify",
+    "board": "simplify",
+    "date_posted": "2026-12-25",
+    "date_found": "2026-12-25",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "id": "simplify:190f0aa4-478d-4898-81df-f6ba5b44a4fa",
     "company": "Ipsos",
     "role": "Research Analyst Co-op - Channel Performance",
@@ -285,8 +319,8 @@
     "board": "simplify",
     "date_posted": "2026-12-25",
     "date_found": "2026-12-25",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-25"
   },
   {
     "id": "simplify:0c34637e-4f68-4077-bf2e-78569e7313fa",

@@ -23,9 +23,9 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 ## Internships
 
 <!-- TABLE_START -->
-**248 open** · 47 closed in the last 30 days · updated December 25, 2026
+**249 open** · 48 closed in the last 30 days · updated December 25, 2026
 
-💻 Software 113 · 🧪 QA 0 · 📊 Data 57 · ☁️ Cloud/IT 3 · 📋 Biz Systems 3 · 🤖 AI/ML 72
+💻 Software 113 · 🧪 QA 0 · 📊 Data 56 · ☁️ Cloud/IT 3 · 📋 Biz Systems 3 · 🤖 AI/ML 74
 
 | Company | Role | Type | Location | Posted | Term | Mode | Pay | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | :---: |
@@ -43,9 +43,10 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Deloitte | Analyst Intern - Regulatory & Compliance Data & Technology Enablement | 📊 Data | Toronto, ON | Dec 25 | Summer 2027 | — | — | [Apply](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Regulatory-&-Compliance-Data-&-Technology-Enablement-Summer-2027-Toronto-ON-M5H-0A9/1461029100/?ats=successfactors) |
 | IBM | Data Services Consultant Intern | 📊 Data | Toronto, ON | Dec 25 | Summer 2027 | — | — | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148574) |
 | Deloitte | Praticien en ingénierie Intern - Eai&D, Ingénierie | 💻 Software | Montreal, QC / Toronto, ON | Dec 25 | Summer 2027 | — | — | [Apply](https://careers.deloitte.ca/job/Montr%C3%A9al,-QC-Technologie-et-Transformation-EAI&D-Ing%C3%A9nierie-Stage-2027-QC-H3B-4T9/1460588000/?ats=successfactors) |
+| District Municipality of Muskoka | Summer Student - 911 Verification Intern - Verification | 🤖 AI/ML | Bracebridge, ON | Dec 25 | Summer 2027 | — | — | [Apply](https://recruiting.ultipro.ca/DIS5101MDIM/JobBoard/94fe342c-80bc-4a0d-a1a7-2c820290d10d/OpportunityDetail?opportunityId=c1bd7ca7-1bd6-4cf7-bf62-8c5208993d62) |
 | IBM | Application Modernization Developer Intern | 💻 Software | Montreal, QC / Toronto, ON | Dec 25 | Summer 2027 | — | — | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148769) |
 | IBM | Microsoft Agentic AI Engineer Intern | 🤖 AI/ML | Toronto, ON | Dec 25 | Summer 2027 | — | — | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148595) |
-| Ipsos | Research Analyst Co-op - Channel Performance | 📊 Data | Toronto, ON | Dec 25 | — | — | — | [Apply](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10335) |
+| Municipality of Chatham-Kent | Student Geographic Information Systems Intern - GIS | 🤖 AI/ML | Chatham-Kent, ON | Dec 25 | Summer 2027 | — | — | [Apply](https://recruiting.ultipro.ca/cor5101comch/JobBoard/99e5515b-9ffb-4d3b-a84e-95f953a5c0f2/OpportunityDetail?opportunityId=b3f7e1e1-ecb3-43cc-888f-e745381ea32d) |
 | Deloitte | Tech & Transformation Intern - AI & Data-Data Modernization & Migration | 🤖 AI/ML | Montreal, QC | Dec 25 | Summer 2027 | — | — | [Apply](https://careers.deloitte.ca/job/Montreal,-QC-Tech-&-Transformation-AI-&-Data-Data-Modernization-&-Migration-Internship-2027-Montreal-QC-H3B-4T9/1458191300/?ats=successfactors) |
 | Co-operators | Full-Stack Developer Co-op | 💻 Software | Kitchener, ON | Dec 25 | — | — | — | [Apply](https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=51db86b9-3b5d-429b-be8e-5c87dc1af94e) |
 | IBM | Customer Experience Developer Intern | 💻 Software | Toronto, ON | Dec 25 | Summer 2027 | — | — | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149047) |
@@ -277,6 +278,7 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Huawei | LLM Researcher Intern - Agentic AI - RL | 🤖 AI/ML | Markham, ON | May 08 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-llms-agentic-ai-and-rl) |
 | Huawei | Physical AI Researcher Intern | 🤖 AI/ML | Markham, ON | May 08 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai) |
 | Huawei | Engineer-Mobile AI Co-op | 💻 Software | Markham, ON | May 08 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/co-op-engineer-mobile-ai) |
+| Ipsos | Research Analyst Co-op - Channel Performance | 📊 Data | Toronto, ON | Dec 25 | — | — | — | 🔒 |
 | Kepler Communications | Embedded Software Engineering Intern (May 2027) (4 - 12 months) | 💻 Software | Toronto, Ontario | Dec 22 | Summer 2027 · 4–12 mo | Hybrid | — | 🔒 |
 | FanDuel | Research & Insights Co-op | 🤖 AI/ML | Toronto, ON | Dec 16 | Summer 2027 | — | — | 🔒 |
 | Synopsys | AI Engineering Intern | 🤖 AI/ML | Mississauga, ON | Dec 16 | Summer 2027 | — | — | 🔒 |

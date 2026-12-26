@@ -23,9 +23,9 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 ## Internships
 
 <!-- TABLE_START -->
-**274 open** · 49 closed in the last 30 days · updated December 26, 2026
+**275 open** · 49 closed in the last 30 days · updated December 26, 2026
 
-💻 Software 124 · 🧪 QA 0 · 📊 Data 59 · ☁️ Cloud/IT 5 · 📋 Biz Systems 3 · 🤖 AI/ML 83
+💻 Software 124 · 🧪 QA 0 · 📊 Data 60 · ☁️ Cloud/IT 5 · 📋 Biz Systems 3 · 🤖 AI/ML 83
 
 | Company | Role | Type | Location | Posted | Term | Mode | Pay | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | :---: |
@@ -50,6 +50,7 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Canadian National Railway | Railcar Productivity Intern - Network Operations | ☁️ Cloud/IT | Canada | Dec 26 | Summer 2027 | — | — | [Apply](https://careers.cn.ca/job/Edmonton-Intern-Productivit%C3%A9-des-wagons-Exploitation-du-r%C3%A9seau-AB-T5L-4X7/608465517/?ats=successfactors) |
 | Trench Group | Artificial Intelligence & Machine Learning Intern - Applied Sciences | 🤖 AI/ML | Scarborough, ON | Dec 26 | — | — | — | [Apply](https://trench.csod.com/ux/ats/careersite/1/requisition/1723/application?c=trench) |
 | Canadian National Railway | Market Analyst Automotive Intern | 📊 Data | Canada | Dec 26 | Summer 2027 | — | — | [Apply](https://careers.cn.ca/job/Troy-Intern-Stage-Market-Analyst-Automotive-Analyste-de-march%C3%A9-Automobile-MI-48083/608482217/?ats=successfactors) |
+| Simon-Kucher | Data Science Intern - Elevate | 📊 Data | Toronto, ON | Dec 26 | Summer 2027 | — | — | [Apply](https://simon-kucher.csod.com/ux/ats/careersite/6/requisition/4235/application?c=simon-kucher) |
 | Canadian National Railway | Engineering Advanced Technology Intern | 🤖 AI/ML | Canada | Dec 26 | — | — | — | [Apply](https://careers.cn.ca/job/Montreal-Est-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-Queb-H1T-5B1/609231117/?ats=successfactors) |
 | Canadian National Railway | Environmental Data Analytics and Dashboards Intern | 📊 Data | Canada | Dec 26 | — | — | — | [Apply](https://careers.cn.ca/job/Toronto-Intern-Environmental-Data-Analytics-and-Dashboards-Indigenous-ON-L7J-2E6/609035917/?ats=successfactors) |
 | Deloitte | Technology and Transformation Intern - AI and Data, Data Modernization and Migration | 🤖 AI/ML | Montreal, QC | Dec 25 | Summer 2027 | — | — | [Apply](https://careers.deloitte.ca/job/Montr%C3%A9al,-QC-Tech-et-Transformation-IA-et-Donn%C3%A9es-Modernisation-et-migration-des-donn%C3%A9es-Stage-2027-Montr%C3%A9al-QC-H3B-4T9/1458191400/?ats=successfactors) |

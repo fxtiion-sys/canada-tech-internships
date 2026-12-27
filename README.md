@@ -23,9 +23,9 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 ## Internships
 
 <!-- TABLE_START -->
-**273 open** · 51 closed in the last 30 days · updated December 27, 2026
+**271 open** · 53 closed in the last 30 days · updated December 27, 2026
 
-💻 Software 124 · 🧪 QA 0 · 📊 Data 59 · ☁️ Cloud/IT 5 · 📋 Biz Systems 3 · 🤖 AI/ML 82
+💻 Software 124 · 🧪 QA 0 · 📊 Data 59 · ☁️ Cloud/IT 5 · 📋 Biz Systems 2 · 🤖 AI/ML 81
 
 | Company | Role | Type | Location | Posted | Term | Mode | Pay | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | :---: |
@@ -200,8 +200,6 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Bank of Montreal | Junior Mainframe Developer Co-op Intern | 💻 Software | Toronto, ON | Nov 29 | Summer 2027 | — | — | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620) |
 | Intercept | Analytics & Intelligence Co-op | 📊 Data | Toronto, ON | Nov 27 | Summer 2027 | — | — | [Apply](https://intercept.bamboohr.com/careers/50/) |
 | Intercept | Solutions Engineer Co-op | 💻 Software | Toronto, ON | Nov 27 | Summer 2027 | — | — | [Apply](https://intercept.bamboohr.com/careers/49/) |
-| Bank of Montreal | Business Analyst Co-op Intern | 📋 Biz Systems | Toronto, ON | Nov 26 | Summer 2027 | — | — | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168-3) |
-| Bank of Montreal | Agile Center of Excellence Co-op Intern - 4 Months | 🤖 AI/ML | Toronto, ON | Nov 26 | Summer 2027 · 4 mo | — | — | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148-3) |
 | KPMG | Junior Risk Analyst Intern | 📊 Data | Toronto, ON / Victoria, BC +12 more | Nov 24 | — | — | — | [Apply](https://careers.kpmg.ca/jobs/38148?icims=1&lang=en-us) |
 | NVIDIA | Accounting AI Solution Engineer Intern | 🤖 AI/ML | Canada | Nov 24 | Summer 2027 | — | — | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2029155-1) |
 | HME | Development Intern | 💻 Software | St-Bruno-de-Montarville, QC | Nov 20 | — | — | — | [Apply](https://hmeukg.rec.pro.ukg.net/HME1500HMEN/JobBoard/616b8ff0-9933-405d-9892-26f121d3a657/OpportunityDetail?opportunityId=85e04b3e-3362-406f-8d3e-b46fe7b5590f) |
@@ -326,6 +324,8 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Wayve | Intern, Spatial AI | 🤖 AI/ML | Vancouver | Dec 01 | — | Hybrid | CA$190K | 🔒 |
 | Bank of Montreal | Data Analyst Intern Co-op | 📊 Data | Toronto, ON | Nov 29 | Summer 2027 | — | — | 🔒 |
 | Bank of Montreal | Data Science Analyst Co-op Intern - Audit AI & Analytics | 🤖 AI/ML | Toronto, ON | Nov 29 | Summer 2027 | — | — | 🔒 |
+| Bank of Montreal | Business Analyst Co-op Intern | 📋 Biz Systems | Toronto, ON | Nov 26 | Summer 2027 | — | — | 🔒 |
+| Bank of Montreal | Agile Center of Excellence Co-op Intern - 4 Months | 🤖 AI/ML | Toronto, ON | Nov 26 | Summer 2027 · 4 mo | — | — | 🔒 |
 | NVIDIA | Finance AI Engineer Intern | 🤖 AI/ML | Canada | Nov 24 | Summer 2027 | — | — | 🔒 |
 | Method | Engineering Resident Intern | 💻 Software | Remote in | Nov 20 | — | Remote | — | 🔒 |
 | Dometic | Product Designer Co-op - Software | 💻 Software | Vancouver, BC | Nov 20 | — | — | — | 🔒 |

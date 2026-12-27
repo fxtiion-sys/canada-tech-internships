@@ -3328,8 +3328,8 @@
     "board": "simplify",
     "date_posted": "2026-11-26",
     "date_found": "2026-12-12",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-27"
   },
   {
     "id": "simplify:bf9299ac-aa72-49a9-ba23-ac1b89596bed",
@@ -3345,8 +3345,8 @@
     "board": "simplify",
     "date_posted": "2026-11-26",
     "date_found": "2026-12-12",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-27"
   },
   {
     "id": "simplify:dc808c2a-8079-4484-8c01-7e5dfd00919c",

@@ -23,9 +23,9 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 ## Internships
 
 <!-- TABLE_START -->
-**275 open** · 49 closed in the last 30 days · updated December 26, 2026
+**273 open** · 51 closed in the last 30 days · updated December 27, 2026
 
-💻 Software 124 · 🧪 QA 0 · 📊 Data 60 · ☁️ Cloud/IT 5 · 📋 Biz Systems 3 · 🤖 AI/ML 83
+💻 Software 124 · 🧪 QA 0 · 📊 Data 59 · ☁️ Cloud/IT 5 · 📋 Biz Systems 3 · 🤖 AI/ML 82
 
 | Company | Role | Type | Location | Posted | Term | Mode | Pay | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | :---: |
@@ -194,9 +194,7 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | KPMG | AI Builder Intern/Co-op | 🤖 AI/ML | Montreal, QC / Toronto, ON +2 more | Nov 30 | Summer 2027 | — | — | [Apply](https://careers.kpmg.ca/jobs/38679?icims=1&lang=en-us) |
 | Bank of Montreal | Data Analyst Co-op Intern | 📊 Data | Toronto, ON | Nov 29 | Summer 2027 | — | — | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707) |
 | Bank of Montreal | Software Developer Co-op Intern | 💻 Software | Toronto, ON | Nov 29 | Summer 2027 | — | — | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597) |
-| Bank of Montreal | Data Analyst Intern Co-op | 📊 Data | Toronto, ON | Nov 29 | Summer 2027 | — | — | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930) |
 | Bank of Montreal | Junior Software Developer Co-op Intern | 💻 Software | Toronto, ON | Nov 29 | Summer 2027 | — | — | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565) |
-| Bank of Montreal | Data Science Analyst Co-op Intern - Audit AI & Analytics | 🤖 AI/ML | Toronto, ON | Nov 29 | Summer 2027 | — | — | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932) |
 | Bank of Montreal | Cloud Business & Strategy Analytics Analyst Co-op Intern | ☁️ Cloud/IT | Toronto, ON | Nov 29 | Summer 2027 | — | — | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621) |
 | Bank of Montreal | Data Scientist Intern Co-op | 📊 Data | Toronto, ON | Nov 29 | Summer 2027 | — | — | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703) |
 | Bank of Montreal | Junior Mainframe Developer Co-op Intern | 💻 Software | Toronto, ON | Nov 29 | Summer 2027 | — | — | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620) |
@@ -326,6 +324,8 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Kepler Communications | Flight Software Engineering Intern (May 2027) (4 months) | 💻 Software | Toronto, Ontario | Dec 09 | Summer 2027 · 4 mo | Hybrid | — | 🔒 |
 | Manulife Financial | Business Intelligence Analyst Co-op | 📊 Data | Waterloo, ON | Dec 02 | — | — | — | 🔒 |
 | Wayve | Intern, Spatial AI | 🤖 AI/ML | Vancouver | Dec 01 | — | Hybrid | CA$190K | 🔒 |
+| Bank of Montreal | Data Analyst Intern Co-op | 📊 Data | Toronto, ON | Nov 29 | Summer 2027 | — | — | 🔒 |
+| Bank of Montreal | Data Science Analyst Co-op Intern - Audit AI & Analytics | 🤖 AI/ML | Toronto, ON | Nov 29 | Summer 2027 | — | — | 🔒 |
 | NVIDIA | Finance AI Engineer Intern | 🤖 AI/ML | Canada | Nov 24 | Summer 2027 | — | — | 🔒 |
 | Method | Engineering Resident Intern | 💻 Software | Remote in | Nov 20 | — | Remote | — | 🔒 |
 | Dometic | Product Designer Co-op - Software | 💻 Software | Vancouver, BC | Nov 20 | — | — | — | 🔒 |

@@ -23,21 +23,28 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 ## Internships
 
 <!-- TABLE_START -->
-**281 open** · 54 closed in the last 30 days · updated December 29, 2026
+**289 open** · 53 closed in the last 30 days · updated December 29, 2026
 
-💻 Software 123 · 🧪 QA 0 · 📊 Data 60 · ☁️ Cloud/IT 7 · 📋 Biz Systems 3 · 🤖 AI/ML 88
+💻 Software 126 · 🧪 QA 0 · 📊 Data 62 · ☁️ Cloud/IT 7 · 📋 Biz Systems 3 · 🤖 AI/ML 91
 
 | Company | Role | Type | Location | Posted | Term | Mode | Pay | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | :---: |
+| Turner & Townsend | Digital Intern Co-op | 🤖 AI/ML | Toronto, ON | Dec 29 | — | — | — | [Apply](https://jobs.smartrecruiters.com/TurnerTownsend/744000169267954) |
+| Co-operators | Systems Developer Intern - Digital Technology | 💻 Software | Guelph, ON | Dec 29 | — | — | — | [Apply](https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=6e3c5421-f00c-4f8e-b09f-46426928bfeb) |
 | Trans Mountain | IT Optimization and Innovation Intern | ☁️ Cloud/IT | Calgary, AB | Dec 28 | Summer 2027 | — | — | [Apply](https://careers.transmountain.com/job/Calgary-Optimisation-IT-et-innovation,-emploi-d'%C3%A9t%C3%A9-Albe/1291874347/?ats=successfactors) |
 | MaRS Discovery District | Content Intern | 🤖 AI/ML | Toronto, ON | Dec 28 | Summer 2027 | — | — | [Apply](https://marsdd.bamboohr.com/careers/141/) |
 | ARC Resources | Information Management Summer Intern | 🤖 AI/ML | Calgary, AB | Dec 28 | Summer 2027 | — | — | [Apply](https://careers.arcresources.com/job/Calgary-Information-Management-Summer-Student-Albe/606071117/?ats=successfactors) |
+| OMERS | Data Analyst Intern - Capital Market Finance | 📊 Data | Toronto, ON | Dec 28 | Summer 2027 | — | — | [Apply](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Analyst---Capital-Market-Finance--Summer-2027--8-Months-_JR-8648) |
 | Lactalis | Category Management and Data Analysis Intern - 8 months | 📊 Data | Longueuil, QC | Dec 28 | Summer 2027 · 8 mo | — | — | [Apply](https://jobs.lactalisexperience.fr/LactalisCanada/job/Longueuil-DC-Stagiaire-en-gestion-des-cat%C3%A9gories-et-analyse-de-donn%C3%A9es-%C3%89t%C3%A9-2027-(8-mois)-Queb-J4G-2V2/1468422433/?ats=successfactors) |
+| OMERS | Full-Stack Developer Intern | 💻 Software | Toronto, ON | Dec 28 | Summer 2027 | — | — | [Apply](https://omers.wd3.myworkdayjobs.com/omers_external/job/Head-Office-Toronto/Student--Full-Stack-Developer--Summer-2027--4-Months-_JR-8654) |
+| OMERS | Investment Data Operations Analyst Intern | 📊 Data | Toronto, ON | Dec 28 | Summer 2027 | — | — | [Apply](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student-Analyst--Investment-Data-Operations--Summer-2027--4-Months-_JR-8649) |
 | Trans Mountain | Student Intern - Indigenous Relations | 🤖 AI/ML | Calgary, AB | Dec 28 | Summer 2027 | — | — | [Apply](https://careers.transmountain.com/job/Calgary-%C3%89tudiant(e)-d'%C3%A9t%C3%A9,-Relations-avec-les-Autochtones-Albe/1291849447/?ats=successfactors) |
 | Lactalis | Category Management & Insights Intern | 🤖 AI/ML | Longueuil, QC | Dec 28 | Summer 2027 | — | — | [Apply](https://jobs.lactalisexperience.fr/LactalisCanada/job/Longueuil-DC-Category-Management-&-Insights-Intern-Summer-2027-8-months-Queb-J4G-2V2/1468422533/?ats=successfactors) |
 | Trans Mountain | IT Enablement & Innovation Intern | ☁️ Cloud/IT | Calgary, AB | Dec 28 | Summer 2027 | — | — | [Apply](https://careers.transmountain.com/job/Calgary-IT-Enablement-&-Innovation,-Summer-Student-Albe/1291874447/?ats=successfactors) |
 | ARC Resources | Enablement and Reporting Summer Student Intern | 🤖 AI/ML | Calgary, AB | Dec 28 | Summer 2027 | — | — | [Apply](https://careers.arcresources.com/job/Calgary-Enablement-and-Reporting-Summer-Student-Albe/606242117/?ats=successfactors) |
 | Trans Mountain | Indigenous Relations Summer Student Intern | 🤖 AI/ML | Calgary, AB | Dec 28 | Summer 2027 | — | — | [Apply](https://careers.transmountain.com/job/Calgary-Indigenous-Relations,-Summer-Student-Albe/1291849547/?ats=successfactors) |
+| OMERS | Data Engineering Student Intern - Analytics & AI, 8 Months | 🤖 AI/ML | Toronto, ON | Dec 28 | Summer 2027 · 8 mo | — | — | [Apply](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Engineering--Analytics---AI--Summer-2027--8-Months-_JR-8653) |
+| OMERS | Software Engineer Co-op | 💻 Software | Toronto, ON | Dec 28 | Summer 2027 | — | — | [Apply](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Software-Engineer--Summer-2027--4-Months-_JR-8655) |
 | Bank of Montreal | Agile Center of Excellence Co-op Intern | 🤖 AI/ML | Toronto, ON | Dec 27 | Summer 2027 | — | — | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148-1) |
 | Bank of Montreal | Business Analyst Co-op Intern - Summer 2027, 4 Months | 📋 Biz Systems | Toronto, ON | Dec 27 | Summer 2027 · 4 mo | — | — | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168-1) |
 | Canadian National Railway | Engineering Intern | 🤖 AI/ML | Canada | Dec 26 | — | — | — | [Apply](https://careers.cn.ca/job/Edmonton-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-AB-T5L-4X7/609217517/?ats=successfactors) |
@@ -204,8 +211,9 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Bruce Power | Data Analytics Development Student Intern | 📊 Data | Ontario | Nov 30 | — | — | — | [Apply](https://brucepower.wd3.myworkdayjobs.com/BrucePower/job/Bruce-Power/Data-Analytics-Development-Student_10014343) |
 | KPMG | AI Builder Intern/Co-op | 🤖 AI/ML | Montreal, QC / Toronto, ON +2 more | Nov 30 | Summer 2027 | — | — | [Apply](https://careers.kpmg.ca/jobs/38679?icims=1&lang=en-us) |
 | Bank of Montreal | Data Analyst Co-op Intern | 📊 Data | Toronto, ON | Nov 29 | Summer 2027 | — | — | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707-2) |
+| Bank of Montreal | Data Science Analyst Co-op Intern - Audit AI & Analytics | 🤖 AI/ML | Toronto, ON | Nov 29 | Summer 2027 | — | — | [Apply](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932-1) |
+| Bank of Montreal | Software Developer Co-op Intern | 💻 Software | Toronto, ON | Nov 29 | Summer 2027 | — | — | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602-2) |
 | Bank of Montreal | Junior Software Developer Co-op Intern | 💻 Software | Toronto, ON | Nov 29 | Summer 2027 | — | — | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565) |
-| Bank of Montreal | Software Developer Co-op Intern | 💻 Software | Toronto, ON | Nov 29 | Summer 2027 | — | — | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568) |
 | Bank of Montreal | Cloud Business & Strategy Analytics Analyst Co-op Intern | ☁️ Cloud/IT | Toronto, ON | Nov 29 | Summer 2027 | — | — | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621-2) |
 | Bank of Montreal | Junior Mainframe Developer Co-op Intern | 💻 Software | Toronto, ON | Nov 29 | Summer 2027 | — | — | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620-2) |
 | Bank of Montreal | Data Scientist Intern Co-op | 📊 Data | Toronto, ON | Nov 29 | Summer 2027 | — | — | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703-2) |
@@ -333,7 +341,6 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Manulife Financial | Business Intelligence Analyst Co-op | 📊 Data | Waterloo, ON | Dec 02 | — | — | — | 🔒 |
 | Wayve | Intern, Spatial AI | 🤖 AI/ML | Vancouver | Dec 01 | — | Hybrid | CA$190K | 🔒 |
 | Bank of Montreal | Data Analyst Intern Co-op | 📊 Data | Toronto, ON | Nov 29 | Summer 2027 | — | — | 🔒 |
-| Bank of Montreal | Data Science Analyst Co-op Intern - Audit AI & Analytics | 🤖 AI/ML | Toronto, ON | Nov 29 | Summer 2027 | — | — | 🔒 |
 | Bank of Montreal | Business Analyst Co-op Intern | 📋 Biz Systems | Toronto, ON | Nov 26 | Summer 2027 | — | — | 🔒 |
 | Bank of Montreal | Agile Center of Excellence Co-op Intern - 4 Months | 🤖 AI/ML | Toronto, ON | Nov 26 | Summer 2027 · 4 mo | — | — | 🔒 |
 | NVIDIA | Finance AI Engineer Intern | 🤖 AI/ML | Canada | Nov 24 | Summer 2027 | — | — | 🔒 |

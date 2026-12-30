@@ -17,6 +17,23 @@
     "date_closed": null
   },
   {
+    "id": "simplify:d59955b0-fde2-4ac8-ba48-2597281b5582",
+    "company": "Royal Bank of Canada",
+    "role": "Data Engineer Intern",
+    "location": "Toronto, ON",
+    "term": "",
+    "category": "Data & Databases",
+    "work_mode": "",
+    "pay": "",
+    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer--RBC-Amplify-2027_R-0000195458",
+    "source": "simplify",
+    "board": "simplify",
+    "date_posted": "2026-12-29",
+    "date_found": "2026-12-30",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "id": "simplify:8241b067-79f7-4f6d-a19b-ed40bae307ef",
     "company": "Turner & Townsend",
     "role": "Digital Intern Co-op",
@@ -1458,8 +1475,8 @@
     "board": "simplify",
     "date_posted": "2026-12-18",
     "date_found": "2026-12-18",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-30"
   },
   {
     "id": "simplify:b0de6a46-3dab-439b-90d2-2d58aa970133",
@@ -4331,8 +4348,8 @@
     "board": "ashby:telus-digital",
     "date_posted": "2026-10-23",
     "date_found": "2026-12-13",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-30"
   },
   {
     "id": "simplify:e7500a2c-bd92-4028-8f01-891cbc833f6a",
@@ -4416,8 +4433,8 @@
     "board": "simplify",
     "date_posted": "2026-10-22",
     "date_found": "2026-12-12",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-30"
   },
   {
     "id": "simplify:40dd1519-1e93-4ce3-bc14-101198366afa",
@@ -5062,8 +5079,8 @@
     "board": "simplify",
     "date_posted": "2026-09-22",
     "date_found": "2026-12-13",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-30"
   },
   {
     "id": "simplify:2fedec52-542e-439e-8763-27df0941a48b",

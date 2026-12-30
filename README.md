@@ -23,13 +23,14 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 ## Internships
 
 <!-- TABLE_START -->
-**291 open** · 53 closed in the last 30 days · updated December 30, 2026
+**288 open** · 57 closed in the last 30 days · updated December 30, 2026
 
-💻 Software 127 · 🧪 QA 0 · 📊 Data 62 · ☁️ Cloud/IT 7 · 📋 Biz Systems 4 · 🤖 AI/ML 91
+💻 Software 123 · 🧪 QA 0 · 📊 Data 63 · ☁️ Cloud/IT 7 · 📋 Biz Systems 4 · 🤖 AI/ML 91
 
 | Company | Role | Type | Location | Posted | Term | Mode | Pay | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | :---: |
 | Bank of Montreal | Business Analyst Co-op Intern - Data and Change Management | 📋 Biz Systems | Toronto, ON | Dec 29 | Summer 2027 | — | — | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Business-Analyst--Data-and-Change-Management--Summer-2027--Co-op-Internship----4-Months_R260035196-1) |
+| Royal Bank of Canada | Data Engineer Intern | 📊 Data | Toronto, ON | Dec 29 | — | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer--RBC-Amplify-2027_R-0000195458) |
 | Turner & Townsend | Digital Intern Co-op | 🤖 AI/ML | Toronto, ON | Dec 29 | — | — | — | [Apply](https://jobs.smartrecruiters.com/TurnerTownsend/744000169267954) |
 | Co-operators | Systems Developer Intern - Digital Technology | 💻 Software | Guelph, ON | Dec 29 | — | — | — | [Apply](https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=6e3c5421-f00c-4f8e-b09f-46426928bfeb) |
 | Trans Mountain | IT Optimization and Innovation Intern | ☁️ Cloud/IT | Calgary, AB | Dec 28 | Summer 2027 | — | — | [Apply](https://careers.transmountain.com/job/Calgary-Optimisation-IT-et-innovation,-emploi-d'%C3%A9t%C3%A9-Albe/1291874347/?ats=successfactors) |
@@ -111,7 +112,6 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Keyera | Leak Detection Co-op | 🤖 AI/ML | Calgary, AB | Dec 20 | — | — | — | [Apply](https://keyera.wd10.myworkdayjobs.com/Keyera_Careers/job/Calgary-Suncor-Building/Leak-Detection-Co-op_JR3018) |
 | Royal Bank of Canada | GenAI Engineer Co-op | 🤖 AI/ML | Toronto, ON | Dec 20 | Summer 2027 | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-GenAI-Engineer-Co-op--4-months-_R-0000195701) |
 | iA Financial Group | Investment Data Management and Governance Analyst Student Intern | 📊 Data | Montreal, QC / Québec City, QC | Dec 19 | — | — | — | [Apply](https://ia.wd3.myworkdayjobs.com/Professional/job/Quebec-Quebec/tudiant-e--Analyste--Gestion-et-Gouvernance-de-donnes-d-investissement_JR10028509) |
-| Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | 💻 Software | Vancouver, BC | Dec 18 | Summer 2027 | — | — | [Apply](https://amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program) |
 | Mirego | Software Developer Intern | 💻 Software | Montreal, QC / Québec City, QC | Dec 18 | Summer 2027 | — | — | [Apply](https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf/apply) |
 | Eaton | Software Engineering Intern - Research & Development Engineering | 💻 Software | Burlington, ON | Dec 18 | Summer 2027 | — | — | [Apply](https://eaton.eightfold.ai/careers/job/687240420337) |
 | Q-Block Computing | Embedded Systems Developer Intern | 💻 Software | Ottawa, ON | Dec 17 | — | — | — | [Apply](https://q-block-computing.breezy.hr/p/6d13d3d6cc7e/apply) |
@@ -253,11 +253,9 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Uber | Software Engineer Intern | 💻 Software | Toronto, ON | Oct 27 | — | — | — | [Apply](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304178) |
 | AtkinsRéalis | Business Intelligence Intern - Digital | 📊 Data | Montreal, QC | Oct 25 | Summer 2027 | — | — | [Apply](https://slihrms.wd3.myworkdayjobs.com/careers/job/CAQCMontral455-boul-Ren-Lvesque-Ouest/Stagiaire-en-intelligence-d-affaires--Digital_R-166691) |
 | John Deere | Software Engineer Intern - Product Engineering | 💻 Software | Waterloo, IA | Oct 23 | — | — | — | [Apply](https://johndeere.eightfold.ai/careers/job/137483990265) |
-| TELUS Digital | Software Engineering Intern/Co-op (Canada) - Summer 2027 | 💻 Software | Vancouver | Oct 23 | Summer 2027 | Hybrid | CA$33 per hour | [Apply](https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2) |
 | Rivian and Volkswagen Group Technologies | Software Engineer Intern - Vehicle Controls | 💻 Software | Vancouver, BC | Oct 22 | Summer 2027 / Fall 2027 | — | — | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/a4e49f0a-7e3c-40b1-95a1-28fd907526d0/application?embed=true) |
 | Rivian and Volkswagen Group Technologies | Software Engineer Intern - Connected Systems | 💻 Software | Vancouver, BC | Oct 22 | Fall 2027 | — | — | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/eebfb0d2-b4d7-407b-941e-51f53f5412ec/application?embed=true) |
 | Rivian and Volkswagen Group Technologies | Software Engineering Intern - Applications, Infotainment & Mobile | 💻 Software | Toronto, ON / Vancouver, BC | Oct 22 | Summer 2027 / Fall 2027 | — | — | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/b142f138-e300-4e84-8aa5-50ed506d288b/application?embed=true) |
-| TELUS Digital | Software Engineering Intern Co-op | 💻 Software | Vancouver, BC | Oct 22 | Summer 2027 | — | — | [Apply](https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2/application?embed=true) |
 | Aptiv | Engineering Intern | 💻 Software | Kanata, Ottawa, ON | Oct 22 | — | — | — | [Apply](https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Engineering-Intern_J000704367) |
 | Rivian and Volkswagen Group Technologies | Software Engineer Intern - Embedded Platforms | 💻 Software | Vancouver, BC | Oct 22 | — | — | — | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/c6ae5fc4-ac16-450c-ac07-3efd6f0411a1/application?embed=true) |
 | Veeda AI | Software Engineering Intern | 💻 Software | Toronto, ON | Oct 22 | — | — | — | [Apply](https://jobs.ashbyhq.com/veeda-ai/84dfad5c-d790-4c4a-9411-40b676b1abbb/application?embed=true) |
@@ -282,7 +280,6 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Capital One | Data Scientist Intern | 📊 Data | Toronto, ON | Oct 04 | Summer 2027 | — | — | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Scientist---Summer-2027_R1002165-1) |
 | Lyft | Industrialization Engineer Intern (Summer 2027) | 💻 Software | Longueuil | Sep 28 | Summer 2027 | — | — | [Apply](https://app.careerpuck.com/job-board/lyft/job/8817930002?gh_jid=8817930002) |
 | Qualcomm | Firmware Development Intern - PAL | 💻 Software | Markham, ON | Sep 23 | Summer 2027 | — | — | [Apply](https://qualcomm.eightfold.ai/careers/job/446721229661) |
-| Analog Devices | Embedded Software Engineer Intern | 💻 Software | Toronto, ON / Vancouver, BC | Sep 22 | — | — | — | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Embedded-Software-Engineer_R266615) |
 | Amazon | Software Development Engineer Intern - Summer 2027 | 💻 Software | Vancouver, BC | Sep 18 | Summer 2027 / Fall 2027 | — | — | [Apply](https://amazon.jobs/en/jobs/10553947/software-development-engineer-intern-summer-2027-can) |
 | The Brattle Group | Energy Analyst Intern - Economics - Multiple Teams | 📊 Data | Toronto, ON | Sep 18 | Summer 2027 | — | — | [Apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4736066005) |
 | NERv Technology Inc. D.B.A. FluidAI Medical | Data and AI Engineering Associate | 🤖 AI/ML | Kitchener, ON | Sep 18 | — | — | — | [Apply](https://ats.rippling.com/fluidai-medical-careers/jobs/e52b9e0d-0c04-42be-8da6-288203e18e52) |
@@ -323,6 +320,7 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Ipsos | Research Analyst Co-op - Channel Performance | 📊 Data | Toronto, ON | Dec 25 | — | — | — | 🔒 |
 | Type One Energy | Computational Physicist Intern | 🤖 AI/ML | Vancouver, BC | Dec 24 | Summer 2027 | — | — | 🔒 |
 | Kepler Communications | Embedded Software Engineering Intern (May 2027) (4 - 12 months) | 💻 Software | Toronto, Ontario | Dec 22 | Summer 2027 · 4–12 mo | Hybrid | — | 🔒 |
+| Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | 💻 Software | Vancouver, BC | Dec 18 | Summer 2027 | — | — | 🔒 |
 | FanDuel | Research & Insights Co-op | 🤖 AI/ML | Toronto, ON | Dec 16 | Summer 2027 | — | — | 🔒 |
 | Synopsys | AI Engineering Intern | 🤖 AI/ML | Mississauga, ON | Dec 16 | Summer 2027 | — | — | 🔒 |
 | Celestica | Supply Chain Management Data Analyst Intern | 📊 Data | Toronto, ON | Dec 14 | Summer 2027 | — | — | 🔒 |
@@ -350,7 +348,9 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Dometic | Product Designer Co-op - Software | 💻 Software | Vancouver, BC | Nov 20 | — | — | — | 🔒 |
 | Canadian Solar | Data Engineer Intern | 📊 Data | Kitchener, ON | Nov 18 | — | — | — | 🔒 |
 | SSI | Software Developer Co-op | 💻 Software | Victoria, BC | Nov 18 | — | — | — | 🔒 |
+| TELUS Digital | Software Engineering Intern/Co-op (Canada) - Summer 2027 | 💻 Software | Vancouver | Oct 23 | Summer 2027 | Hybrid | CA$33 per hour | 🔒 |
 | Qualcomm | AI and DSP Applications Engineer Intern | 💻 Software | Markham, ON | Oct 22 | Summer 2027 | — | — | 🔒 |
+| TELUS Digital | Software Engineering Intern Co-op | 💻 Software | Vancouver, BC | Oct 22 | Summer 2027 | — | — | 🔒 |
 | Qualcomm | Applied AI Engineering Intern - Hardware Systems | 🤖 AI/ML | Vancouver, BC | Oct 22 | Summer 2027 | — | — | 🔒 |
 | Aptiv | Linux Intern | 💻 Software | Kanata, Ottawa, ON | Oct 21 | — | — | — | 🔒 |
 | Aptiv | Linux Engineer Intern | 💻 Software | Kanata, Ottawa, ON | Oct 21 | — | — | — | 🔒 |
@@ -364,6 +364,7 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Aptiv | HVP/Cert Engineer Intern | 💻 Software | Kanata, Ottawa, ON | Oct 11 | — | — | — | 🔒 |
 | Workday | Machine Learning Engineer Intern | 🤖 AI/ML | Toronto, ON / Vancouver, BC | Oct 08 | Summer 2027 | — | — | 🔒 |
 | Stripe | Data Analyst, Intern | 📊 Data | Toronto | Oct 01 | — | — | — | 🔒 |
+| Analog Devices | Embedded Software Engineer Intern | 💻 Software | Toronto, ON / Vancouver, BC | Sep 22 | — | — | — | 🔒 |
 | Multimatic | Application Engineering Co-op | 💻 Software | East Gwillimbury, ON | Sep 20 | — | — | — | 🔒 |
 | Lyft | Data Engineer Intern (Summer 2027) | 📊 Data | Toronto | Sep 11 | Summer 2027 | — | — | 🔒 |
 | Lyft | Software Engineer Intern, Backend (Summer 2027 - Toronto) | 💻 Software | Toronto | Sep 11 | Summer 2027 | — | — | 🔒 |

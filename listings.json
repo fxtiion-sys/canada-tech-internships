@@ -1,5 +1,22 @@
 [
   {
+    "id": "simplify:f67cc59c-d77b-47f2-a7aa-111f07f97956",
+    "company": "Bank of Montreal",
+    "role": "Business Analyst Co-op Intern - Data and Change Management",
+    "location": "Toronto, ON",
+    "term": "Summer 2027",
+    "category": "Business Systems & Tech Analyst",
+    "work_mode": "",
+    "pay": "",
+    "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Business-Analyst--Data-and-Change-Management--Summer-2027--Co-op-Internship----4-Months_R260035196-1",
+    "source": "simplify",
+    "board": "simplify",
+    "date_posted": "2026-12-29",
+    "date_found": "2026-12-30",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "id": "simplify:8241b067-79f7-4f6d-a19b-ed40bae307ef",
     "company": "Turner & Townsend",
     "role": "Digital Intern Co-op",
@@ -5657,6 +5674,23 @@
     "board": "simplify",
     "date_posted": "2026-06-17",
     "date_found": "2026-12-12",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "id": "simplify:ff35d928-bda9-4876-80f6-102b8df3d1e4",
+    "company": "Huawei",
+    "role": "Engineer Co-op - Compiler",
+    "location": "Markham, ON",
+    "term": "",
+    "category": "Software Development",
+    "work_mode": "",
+    "pay": "",
+    "url": "https://huaweicanada.recruitee.com/o/co-op-engineer-compiler-7",
+    "source": "simplify",
+    "board": "simplify",
+    "date_posted": "2026-06-15",
+    "date_found": "2026-12-30",
     "status": "open",
     "date_closed": null
   },

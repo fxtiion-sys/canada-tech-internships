@@ -23,12 +23,13 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 ## Internships
 
 <!-- TABLE_START -->
-**289 open** · 53 closed in the last 30 days · updated December 29, 2026
+**291 open** · 53 closed in the last 30 days · updated December 30, 2026
 
-💻 Software 126 · 🧪 QA 0 · 📊 Data 62 · ☁️ Cloud/IT 7 · 📋 Biz Systems 3 · 🤖 AI/ML 91
+💻 Software 127 · 🧪 QA 0 · 📊 Data 62 · ☁️ Cloud/IT 7 · 📋 Biz Systems 4 · 🤖 AI/ML 91
 
 | Company | Role | Type | Location | Posted | Term | Mode | Pay | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | :---: |
+| Bank of Montreal | Business Analyst Co-op Intern - Data and Change Management | 📋 Biz Systems | Toronto, ON | Dec 29 | Summer 2027 | — | — | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Business-Analyst--Data-and-Change-Management--Summer-2027--Co-op-Internship----4-Months_R260035196-1) |
 | Turner & Townsend | Digital Intern Co-op | 🤖 AI/ML | Toronto, ON | Dec 29 | — | — | — | [Apply](https://jobs.smartrecruiters.com/TurnerTownsend/744000169267954) |
 | Co-operators | Systems Developer Intern - Digital Technology | 💻 Software | Guelph, ON | Dec 29 | — | — | — | [Apply](https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=6e3c5421-f00c-4f8e-b09f-46426928bfeb) |
 | Trans Mountain | IT Optimization and Innovation Intern | ☁️ Cloud/IT | Calgary, AB | Dec 28 | Summer 2027 | — | — | [Apply](https://careers.transmountain.com/job/Calgary-Optimisation-IT-et-innovation,-emploi-d'%C3%A9t%C3%A9-Albe/1291874347/?ats=successfactors) |
@@ -310,6 +311,7 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Huawei | Embodied AI Researcher Intern - Embodied AI | 🤖 AI/ML | Markham, ON | Jun 23 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-1) |
 | Huawei | Engineer Intern - AI | 🤖 AI/ML | Vancouver, BC | Jun 22 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-ai) |
 | Huawei | Software Engineer Co-op - AI Software Engineering | 💻 Software | Markham, ON | Jun 17 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/co-op-engineer-ai-software-engineering) |
+| Huawei | Engineer Co-op - Compiler | 💻 Software | Markham, ON | Jun 15 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/co-op-engineer-compiler-7) |
 | Huawei | Researcher Intern - AI/ML Technology Insight and Planning | 🤖 AI/ML | Vancouver, BC | Jun 15 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-aiml-technology-insight-and-planning) |
 | Huawei | Engineer Intern - RL Post-Training for LLMs | 🤖 AI/ML | Vancouver, BC | Jun 08 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-rl-post-training-for-llms) |
 | Huawei | Intern Engineer - Game Engine System | 💻 Software | Edmonton, AB | Jun 03 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-game-engine-system) |

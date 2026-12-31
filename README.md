@@ -23,12 +23,13 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 ## Internships
 
 <!-- TABLE_START -->
-**291 open** · 60 closed in the last 30 days · updated December 31, 2026
+**292 open** · 60 closed in the last 30 days · updated December 31, 2026
 
-💻 Software 127 · 🧪 QA 0 · 📊 Data 62 · ☁️ Cloud/IT 7 · 📋 Biz Systems 4 · 🤖 AI/ML 91
+💻 Software 127 · 🧪 QA 0 · 📊 Data 63 · ☁️ Cloud/IT 7 · 📋 Biz Systems 4 · 🤖 AI/ML 91
 
 | Company | Role | Type | Location | Posted | Term | Mode | Pay | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | :---: |
+| Loblaw Companies | Master Data Analyst Co-op | 📊 Data | Toronto, ON | Dec 30 | — | — | — | [Apply](https://myview.wd3.myworkdayjobs.com/paradox_careers/job/2-Fraser-Ave-Toronto-ON/Master-Data-Analyst--Co-Op_R2000745437) |
 | Bank of Montreal | Business Analyst Co-op Intern - Data and Change Management | 📋 Biz Systems | Toronto, ON | Dec 29 | Summer 2027 | — | — | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Business-Analyst--Data-and-Change-Management--Summer-2027--Co-op-Internship----4-Months_R260035196-1) |
 | Royal Bank of Canada | Data Engineer Intern | 📊 Data | Toronto, ON | Dec 29 | — | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer--RBC-Amplify-2027_R-0000195458) |
 | Turner & Townsend | Digital Intern Co-op | 🤖 AI/ML | Toronto, ON | Dec 29 | — | — | — | [Apply](https://jobs.smartrecruiters.com/TurnerTownsend/744000169267954) |

@@ -23,9 +23,9 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 ## Internships
 
 <!-- TABLE_START -->
-**293 open** · 58 closed in the last 30 days · updated December 31, 2026
+**291 open** · 60 closed in the last 30 days · updated December 31, 2026
 
-💻 Software 127 · 🧪 QA 0 · 📊 Data 64 · ☁️ Cloud/IT 7 · 📋 Biz Systems 4 · 🤖 AI/ML 91
+💻 Software 127 · 🧪 QA 0 · 📊 Data 62 · ☁️ Cloud/IT 7 · 📋 Biz Systems 4 · 🤖 AI/ML 91
 
 | Company | Role | Type | Location | Posted | Term | Mode | Pay | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | :---: |
@@ -118,7 +118,6 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Activision-Blizzard | UI Programming Intern | 💻 Software | Québec City, QC | Dec 17 | Summer 2027 | — | — | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Quebec/Stage-Beenox-t-2027---Stagiaire-en-programmation-UI_R028423) |
 | Q-Block Computing | Embedded Systems Developer Intern | 💻 Software | Ottawa, ON | Dec 17 | — | — | — | [Apply](https://q-block-computing.breezy.hr/p/6d13d3d6cc7e/apply) |
 | Activision-Blizzard | Software Engineering Co-op - Software Development | 💻 Software | Vancouver, BC | Dec 17 | Summer 2027 | — | — | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Vancouver-_R028404) |
-| Royal Bank of Canada | Wealth Management Summer Data Analyst Intern | 📊 Data | Richmond Hill, ON | Dec 17 | Summer 2027 | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/RICHMOND-HILL-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Data-Analyst--4-months-_R-0000195332) |
 | Activision-Blizzard | Engine Programming Intern | 💻 Software | Montreal, QC | Dec 17 | Summer 2027 | — | — | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Montreal---Activision--Beenox/Beenox-Stage-t-2027---Stagiaire-Programmation-de-Moteur_R028420) |
 | Activision-Blizzard | Gameplay Programmer Intern | 💻 Software | Montreal, QC | Dec 17 | Summer 2027 | — | — | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Montreal---Activision--Beenox/Beenox-Stage-t-2027---Programmation-en-Jouabilit_R028424) |
 | Clarius Mobile Health | Software Development Co-op | 💻 Software | Vancouver, BC | Dec 17 | — | — | — | [Apply](https://www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578) |
@@ -131,7 +130,6 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Royal Bank of Canada | Technical Systems Analyst Co-op | 📋 Biz Systems | Toronto, ON | Dec 15 | Summer 2027 | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-1) |
 | Royal Bank of Canada | Capital Markets Intern - Quantitative Technology Services, Software Developer | 💻 Software | Bedford, NS | Dec 15 | Summer 2027 | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037) |
 | Royal Bank of Canada | Capital Markets Data Analyst Co-op - COO Group | 📊 Data | Toronto, ON | Dec 15 | — | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Capital-Markets--COO-Group--Data-Analyst--8-months-_R-0000195403-1) |
-| Royal Bank of Canada | Data Analyst Intern | 📊 Data | Toronto, ON | Dec 15 | Summer 2027 | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Insurance--Summer-Data-Analyst--4-months-_R-0000195187) |
 | Scotiabank | GBM Trade Floor Technology Consultant Full Stack Developer Co-op Intern | 💻 Software | Toronto, ON | Dec 15 | Summer 2027 | — | — | [Apply](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-(12-16-Months)-ON/605898017/?ats=successfactors) |
 | Royal Bank of Canada | Technical Systems Analyst Co-op - Technology & Operations | 📋 Biz Systems | Toronto, ON | Dec 15 | Summer 2027 | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-3) |
 | Royal Bank of Canada | Capital Markets Co-op - QTS, Software Developer | 💻 Software | Bedford, NS | Dec 15 | Summer 2027 | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037-1) |
@@ -326,8 +324,10 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Type One Energy | Computational Physicist Intern | 🤖 AI/ML | Vancouver, BC | Dec 24 | Summer 2027 | — | — | 🔒 |
 | Kepler Communications | Embedded Software Engineering Intern (May 2027) (4 - 12 months) | 💻 Software | Toronto, Ontario | Dec 22 | Summer 2027 · 4–12 mo | Hybrid | — | 🔒 |
 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | 💻 Software | Vancouver, BC | Dec 18 | Summer 2027 | — | — | 🔒 |
+| Royal Bank of Canada | Wealth Management Summer Data Analyst Intern | 📊 Data | Richmond Hill, ON | Dec 17 | Summer 2027 | — | — | 🔒 |
 | FanDuel | Research & Insights Co-op | 🤖 AI/ML | Toronto, ON | Dec 16 | Summer 2027 | — | — | 🔒 |
 | Synopsys | AI Engineering Intern | 🤖 AI/ML | Mississauga, ON | Dec 16 | Summer 2027 | — | — | 🔒 |
+| Royal Bank of Canada | Data Analyst Intern | 📊 Data | Toronto, ON | Dec 15 | Summer 2027 | — | — | 🔒 |
 | Celestica | Supply Chain Management Data Analyst Intern | 📊 Data | Toronto, ON | Dec 14 | Summer 2027 | — | — | 🔒 |
 | Rockwell Automation | Robotics Research Co-op - Physical AI | 🤖 AI/ML | Waterloo, ON | Dec 13 | Summer 2027 | — | — | 🔒 |
 | Mastercard | Software Engineer Intern | 💻 Software | Vancouver, BC | Dec 13 | Summer 2027 | — | — | 🔒 |

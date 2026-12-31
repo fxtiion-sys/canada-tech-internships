@@ -1594,8 +1594,8 @@
     "board": "simplify",
     "date_posted": "2026-12-17",
     "date_found": "2026-12-18",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-31"
   },
   {
     "id": "simplify:60c3ad1d-cd5f-4abe-8811-0297676946e9",
@@ -1849,8 +1849,8 @@
     "board": "simplify",
     "date_posted": "2026-12-15",
     "date_found": "2026-12-16",
-    "status": "open",
-    "date_closed": null
+    "status": "closed",
+    "date_closed": "2026-12-31"
   },
   {
     "id": "simplify:6c20b20c-144c-45dc-9bab-e5546b386766",

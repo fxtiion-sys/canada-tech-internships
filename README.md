@@ -23,13 +23,12 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 ## Internships
 
 <!-- TABLE_START -->
-**292 open** · 60 closed in the last 30 days · updated December 31, 2026
+**288 open** · 64 closed in the last 30 days · updated January 01, 2027
 
-💻 Software 127 · 🧪 QA 0 · 📊 Data 63 · ☁️ Cloud/IT 7 · 📋 Biz Systems 4 · 🤖 AI/ML 91
+💻 Software 126 · 🧪 QA 0 · 📊 Data 62 · ☁️ Cloud/IT 7 · 📋 Biz Systems 4 · 🤖 AI/ML 89
 
 | Company | Role | Type | Location | Posted | Term | Mode | Pay | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | :---: |
-| Loblaw Companies | Master Data Analyst Co-op | 📊 Data | Toronto, ON | Dec 30 | — | — | — | [Apply](https://myview.wd3.myworkdayjobs.com/paradox_careers/job/2-Fraser-Ave-Toronto-ON/Master-Data-Analyst--Co-Op_R2000745437) |
 | Bank of Montreal | Business Analyst Co-op Intern - Data and Change Management | 📋 Biz Systems | Toronto, ON | Dec 29 | Summer 2027 | — | — | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Business-Analyst--Data-and-Change-Management--Summer-2027--Co-op-Internship----4-Months_R260035196-1) |
 | Royal Bank of Canada | Data Engineer Intern | 📊 Data | Toronto, ON | Dec 29 | — | — | — | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer--RBC-Amplify-2027_R-0000195458) |
 | Turner & Townsend | Digital Intern Co-op | 🤖 AI/ML | Toronto, ON | Dec 29 | — | — | — | [Apply](https://jobs.smartrecruiters.com/TurnerTownsend/744000169267954) |
@@ -59,9 +58,7 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Precision Drilling Corporation | Energy & Emissions Intern | 🤖 AI/ML | Calgary, AB | Dec 26 | Summer 2027 | — | — | [Apply](https://jobs.precisiondrilling.com/job/Calgary-Energy-&-Emissions-Intern-AB-T2P-1G1/1459884900/?ats=successfactors) |
 | Precision Drilling Corporation | Rig Automation Software Engineer Intern | 💻 Software | Nisku, AB | Dec 26 | Summer 2027 | — | — | [Apply](https://jobs.precisiondrilling.com/job/Nisku-Software-Engineering-Intern-AB-T9E-7Z4/1458747500/?ats=successfactors) |
 | Precision Drilling Corporation | Drilling Engineering Intern | 🤖 AI/ML | Calgary, AB | Dec 26 | Summer 2027 | — | — | [Apply](https://jobs.precisiondrilling.com/job/Calgary-Drilling-Engineering-Intern-AB-T2P-1G1/1458751000/?ats=successfactors) |
-| Trench Group | AI & ML Developer Intern | 💻 Software | Scarborough, ON | Dec 26 | — | — | — | [Apply](https://trench.csod.com/ux/ats/careersite/1/requisition/1720/application?c=trench) |
 | Canadian National Railway | Energy Management Intern - Network Operations | ☁️ Cloud/IT | Canada | Dec 26 | — | — | — | [Apply](https://careers.cn.ca/job/Edmonton-Stage-Gestion-de-l'%C3%A9nergie-Exploitation-du-r%C3%A9seau-Autochtone-AB-T5L-4X7/609080417/?ats=successfactors) |
-| Trench Group | AI & Robotics Intern | 🤖 AI/ML | Scarborough, ON | Dec 26 | — | — | — | [Apply](https://trench.csod.com/ux/ats/careersite/1/requisition/1722/application?c=trench) |
 | Canadian National Railway | Onboard and Network Developer Intern | 💻 Software | Canada | Dec 26 | Summer 2027 | — | — | [Apply](https://careers.cn.ca/job/Montreal-Intern-Stage-Onboard-and-Network-Developer-D%C3%A9veloppeur-de-syst%C3%A8mes-de-bord-et-de-r%C3%A9seau-Qu%C3%A9b-H3B-2M9/608482517/?ats=successfactors) |
 | Brim Financial | Engineer Intern | 💻 Software | Remote in | Dec 26 | — | Remote | — | [Apply](https://brim.clearcompany.com/careers/jobs/f0d50b5e-c9ac-6ea3-a8f6-d55672ec547c/apply) |
 | Alstom | Methods and Tools Intern 1 | 🤖 AI/ML | St-Bruno-de-Montarville, QC | Dec 26 | — | — | — | [Apply](https://jobsearch.alstom.com/job/Saint-Bruno-Stagiaire-m%C3%A9thodes-et-outils-1-QC/1459891133/?ats=successfactors) |
@@ -69,7 +66,6 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Precision Drilling Corporation | Data Developer Intern | 💻 Software | Calgary, AB | Dec 26 | Summer 2027 | — | — | [Apply](https://jobs.precisiondrilling.com/job/Calgary-Data-Developer-Intern-AB-T2P-1G1/1458745400/?ats=successfactors) |
 | Canadian National Railway | Software Engineering Intern | 💻 Software | Canada | Dec 26 | Summer 2027 | — | — | [Apply](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608484517/?ats=successfactors) |
 | Canadian National Railway | Railcar Productivity Intern - Network Operations | ☁️ Cloud/IT | Canada | Dec 26 | Summer 2027 | — | — | [Apply](https://careers.cn.ca/job/Edmonton-Intern-Productivit%C3%A9-des-wagons-Exploitation-du-r%C3%A9seau-AB-T5L-4X7/608465517/?ats=successfactors) |
-| Trench Group | Artificial Intelligence & Machine Learning Intern - Applied Sciences | 🤖 AI/ML | Scarborough, ON | Dec 26 | — | — | — | [Apply](https://trench.csod.com/ux/ats/careersite/1/requisition/1723/application?c=trench) |
 | Canadian National Railway | Market Analyst Automotive Intern | 📊 Data | Canada | Dec 26 | Summer 2027 | — | — | [Apply](https://careers.cn.ca/job/Troy-Intern-Stage-Market-Analyst-Automotive-Analyste-de-march%C3%A9-Automobile-MI-48083/608482217/?ats=successfactors) |
 | Simon-Kucher | Data Science Intern - Elevate | 📊 Data | Toronto, ON | Dec 26 | Summer 2027 | — | — | [Apply](https://simon-kucher.csod.com/ux/ats/careersite/6/requisition/4235/application?c=simon-kucher) |
 | Canadian National Railway | Engineering Advanced Technology Intern | 🤖 AI/ML | Canada | Dec 26 | — | — | — | [Apply](https://careers.cn.ca/job/Montreal-Est-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-Queb-H1T-5B1/609231117/?ats=successfactors) |
@@ -321,6 +317,10 @@ Please do not edit the tables by hand. They are rebuilt from `listings.json`.
 | Huawei | LLM Researcher Intern - Agentic AI - RL | 🤖 AI/ML | Markham, ON | May 08 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-llms-agentic-ai-and-rl) |
 | Huawei | Physical AI Researcher Intern | 🤖 AI/ML | Markham, ON | May 08 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai) |
 | Huawei | Engineer-Mobile AI Co-op | 💻 Software | Markham, ON | May 08 | — | — | — | [Apply](https://huaweicanada.recruitee.com/o/co-op-engineer-mobile-ai) |
+| Loblaw Companies | Master Data Analyst Co-op | 📊 Data | Toronto, ON | Dec 30 | — | — | — | 🔒 |
+| Trench Group | AI & ML Developer Intern | 💻 Software | Scarborough, ON | Dec 26 | — | — | — | 🔒 |
+| Trench Group | AI & Robotics Intern | 🤖 AI/ML | Scarborough, ON | Dec 26 | — | — | — | 🔒 |
+| Trench Group | Artificial Intelligence & Machine Learning Intern - Applied Sciences | 🤖 AI/ML | Scarborough, ON | Dec 26 | — | — | — | 🔒 |
 | Ipsos | Research Analyst Co-op - Channel Performance | 📊 Data | Toronto, ON | Dec 25 | — | — | — | 🔒 |
 | Type One Energy | Computational Physicist Intern | 🤖 AI/ML | Vancouver, BC | Dec 24 | Summer 2027 | — | — | 🔒 |
 | Kepler Communications | Embedded Software Engineering Intern (May 2027) (4 - 12 months) | 💻 Software | Toronto, Ontario | Dec 22 | Summer 2027 · 4–12 mo | Hybrid | — | 🔒 |
